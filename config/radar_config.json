@@ -76,7 +76,8 @@
     "contact_url": "https://github.com/ShaunXD2233/alice/issues/new?title=%5B%E5%92%A8%E8%AF%A2%2F%E6%A0%B8%E9%94%80%5D%20Alice%20Radar",
     "wechat_pay_qr": "./assets/wechat-pay.jpg",
     "vip_payment_url_cn": "#wechat-pay-modal",
-    "vip_payment_url_global": "https://github.com/ShaunXD2233/alice/issues/new?title=VIP%20Subscription%20(Global)",
-    "template_product_url": "#wechat-pay-modal"
+    "vip_payment_url_global": "https://crshaon.gumroad.com/l/alice-radar",
+    "template_product_url": "#wechat-pay-modal",
+    "gumroad_product_url": "https://crshaon.gumroad.com/l/alice-radar"
   }
 }

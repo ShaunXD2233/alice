@@ -1,6 +1,7 @@
 # Alice Radar — 零固定成本远程外包 & 美元开源赏金多 AI 协同系统
 
 > **在线实时雷达与微信扫码入口**：https://alice.crshaon01.workers.dev/
+> **海外 Gumroad 购买入口（\$19 / \$39 / \$149）**：https://crshaon.gumroad.com/l/alice-radar
 
 一套代码同时驱动三条变现路线（**1 + 3 + 4**），固定服务器成本 **$0/月**，并通过「纯规则初筛 + 免费层远程 AI 路由 + 高阶模型按需人工放行」把 Token 消耗压到极低：
 

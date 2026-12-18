@@ -26,6 +26,7 @@
     vipCnLink: document.getElementById("vip-cn-link"),
     vipGlobalLink: document.getElementById("vip-global-link"),
     templateLink: document.getElementById("template-link"),
+    templateGumroadLink: document.getElementById("template-gumroad-link"),
     wechatContact: document.getElementById("wechat-contact"),
     serviceIssueLink: document.getElementById("service-issue-link"),
     qrModal: document.getElementById("wechat-pay-modal"),
@@ -83,6 +84,9 @@
     if (m.vip_payment_url_cn) els.vipCnLink.href = m.vip_payment_url_cn;
     if (m.vip_payment_url_global) els.vipGlobalLink.href = m.vip_payment_url_global;
     if (m.template_product_url) els.templateLink.href = m.template_product_url;
+    if (m.gumroad_product_url && els.templateGumroadLink) {
+      els.templateGumroadLink.href = m.gumroad_product_url;
+    }
     if (m.wechat_contact_placeholder) {
       els.wechatContact.textContent = m.wechat_contact_placeholder;
     }
