@@ -9,13 +9,18 @@ import shutil
 import tempfile
 import unittest
 
-from src.llm_router import _parse_triage_json, triage_opportunity
+from src.llm_router import _parse_triage_json, build_rule_fallback_triage, triage_opportunity
 from src.main import run_pipeline
 from src.models import Opportunity
 from src.notifier import send_notifications
 from src.publisher import load_json_file, merge_and_save_archive
 from src.scorer import score_opportunity
-from src.sources import extract_budget
+from src.sources import (
+    _is_blocked_or_aggregator,
+    extract_budget,
+    parse_hn_freelance_hits,
+    parse_remoteok_payload,
+)
 
 
 class TestBudgetExtraction(unittest.TestCase):
@@ -80,6 +85,106 @@ class TestLayer0Scorer(unittest.TestCase):
         )
         scored = score_opportunity(opp, self.config, now=now)
         self.assertLessEqual(scored.score, 20)
+
+    def test_verified_escrow_beats_unverified_bounty(self) -> None:
+        now = datetime.now(timezone.utc)
+        verified = Opportunity(
+            id="v-1",
+            source="github_bounty",
+            title="$200 Algora Bounty: Python AI SDK fix",
+            url="https://github.com/real-org/sdk/issues/10",
+            summary="Fix retry bug via algora.io.",
+            budget_text="$200",
+            budget_usd_est=200.0,
+            tags=["github", "bounty", "verified-escrow"],
+            comments_count=0,
+            created_at=(now - timedelta(hours=3)).isoformat(),
+        )
+        unverified = Opportunity(
+            id="u-1",
+            source="github_bounty",
+            title="$200 Bounty: Python AI SDK fix",
+            url="https://github.com/random-org/repo/issues/10",
+            summary="Fix retry bug.",
+            budget_text="$200",
+            budget_usd_est=200.0,
+            tags=["github", "bounty"],
+            comments_count=0,
+            created_at=(now - timedelta(hours=3)).isoformat(),
+        )
+        s_ver = score_opportunity(verified, self.config, now=now)
+        s_unver = score_opportunity(unverified, self.config, now=now)
+        self.assertGreater(s_ver.score, s_unver.score)
+        triage_unver = build_rule_fallback_triage(s_unver)
+        self.assertIn("未检测到 Algora", triage_unver["red_flags"])
+
+
+class TestV11SourceFilters(unittest.TestCase):
+    def test_blocked_aggregator_repo_filtered(self) -> None:
+        cfg = {"blocked_repos": ["bounty-plaza", "honeypot"]}
+        self.assertTrue(
+            _is_blocked_or_aggregator(
+                "zhangjiayang6835-cyber/bounty-plaza",
+                "[Bounty] [BOUNTY $5000] org/repo#1",
+                "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518",
+                cfg,
+            )
+        )
+        self.assertTrue(
+            _is_blocked_or_aggregator(
+                "someone/mirror",
+                "[Bounty] [BOUNTY $300] org/repo#42 — mirror",
+                "https://github.com/someone/mirror/issues/1",
+                cfg,
+            )
+        )
+        self.assertFalse(
+            _is_blocked_or_aggregator(
+                "cool-ai/agent-sdk",
+                "Add streaming support ($250 bounty)",
+                "https://github.com/cool-ai/agent-sdk/issues/88",
+                cfg,
+            )
+        )
+
+    def test_parse_remoteok_and_hn_freelance(self) -> None:
+        cfg = {"preferred_keywords": ["python", "ai"], "negative_keywords": ["onsite only"]}
+        rok_payload = [
+            {"legal": "RemoteOK API notice"},
+            {
+                "position": "Senior Python AI Automation Engineer",
+                "company": "AcmeAI",
+                "url": "https://remoteok.com/remote-jobs/12345",
+                "description": "<p>Build LLM agents in Python.</p>",
+                "salary_min": 96000,
+                "salary_max": 120000,
+                "tags": ["python", "ai"],
+                "date": "2026-12-18T00:00:00+00:00",
+            },
+        ]
+        rok_items = parse_remoteok_payload(rok_payload, cfg)
+        self.assertEqual(len(rok_items), 1)
+        self.assertEqual(rok_items[0].source, "remoteok")
+        self.assertEqual(rok_items[0].budget_text, "$96,000-$120,000/yr")
+
+        hn_hits = [
+            {
+                "objectID": "999001",
+                "author": "founder1",
+                "comment_text": "SEEKING FREELANCER | Remote | Need Python scraping + MCP tool ($1,500 budget).",
+                "created_at": "2026-12-18T01:00:00Z",
+            },
+            {
+                "objectID": "999002",
+                "author": "dev1",
+                "comment_text": "SEEKING WORK | Full-stack React & Python dev available.",
+                "created_at": "2026-12-18T01:05:00Z",
+            },
+        ]
+        hn_items = parse_hn_freelance_hits(hn_hits, cfg)
+        self.assertEqual(len(hn_items), 1)
+        self.assertEqual(hn_items[0].source, "hn_freelance")
+        self.assertEqual(hn_items[0].budget_text, "$1,500")
 
 
 class TestLLMRouter(unittest.TestCase):

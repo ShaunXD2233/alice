@@ -66,6 +66,8 @@
   function sourceLabel(src) {
     const map = {
       github_bounty: "GitHub 赏金",
+      hn_freelance: "HN 自由职业",
+      remoteok: "RemoteOK",
       v2ex: "V2EX",
       eleduck: "电鸭社区",
       reddit_forhire: "Reddit Hiring",

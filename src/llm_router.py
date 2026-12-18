@@ -224,18 +224,18 @@ def build_rule_fallback_triage(opp: Opportunity) -> dict[str, Any]:
             f"Hi! I've reviewed `{opp.title}` and reproduced the scope locally. "
             "If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours."
         )
-    elif opp.source == "reddit_forhire":
+    elif opp.source in ("reddit_forhire", "hn_freelance", "remoteok"):
         difficulty = "Medium"
         hours = "3-8h"
         action_plan = (
             "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n"
             "2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n"
-            "3. 确认 30%-50% 定金（PayPal/Wise/Stripe Link）后开始交付。"
+            "3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。"
         )
         pitch_draft = (
-            f"Hi! I saw your post '{opp.title}'. I specialize in Python/TypeScript AI automation, "
-            "API integrations, and lightweight serverless dashboards (Cloudflare/Vercel). "
-            "I can deliver a working prototype within 24-48h. Happy to share a quick demo and fixed quote!"
+            f"Hi! Regarding '{opp.title}' — I'm a remote Python/TypeScript engineer focused on "
+            "AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). "
+            "I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!"
         )
     else:
         difficulty = "Easy-Medium"
@@ -251,7 +251,9 @@ def build_rule_fallback_triage(opp: Opportunity) -> dict[str, Any]:
         )
 
     red_flags = "低风险"
-    if opp.comments_count >= 5:
+    if opp.source == "github_bounty" and "verified-escrow" not in opp.tags:
+        red_flags = "未检测到 Algora/Polar 等第三方托管标识，动手前请先确认仓库信誉与结算方式"
+    elif opp.comments_count >= 5:
         red_flags = "评论数较多，注意先确认是否已被其他人认领/接单"
     elif opp.budget_usd_est == 0:
         red_flags = "未明确标注预算，沟通时需先确认报价区间避免白忙"

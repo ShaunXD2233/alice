@@ -93,7 +93,18 @@ def score_opportunity(
         score += pts
         reasons.append(f"+{pts} skill match ({', '.join(matched[:4])})")
 
-    # 5. Negative / honeypot / low-quality penalties
+    # 5. Escrow / source trust & negative / honeypot penalties
+    if "verified-escrow" in opp.tags:
+        score += 15
+        reasons.append("+15 verified escrow (Algora/Polar/Opire)")
+    elif opp.source == "github_bounty":
+        score -= 15
+        reasons.append("-15 unverified bounty repo")
+
+    if opp.source == "hn_freelance":
+        score += 10
+        reasons.append("+10 direct HN founder seeking freelancer")
+
     neg_hits = [kw for kw in negative if kw in haystack]
     if neg_hits:
         score -= 40

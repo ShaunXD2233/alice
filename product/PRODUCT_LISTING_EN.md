@@ -1,6 +1,8 @@
 # Global Digital Product Listing (Gumroad / X / Indie Hackers)
 
 > Designed for instant USD revenue settled to a Hong Kong bank account via Gumroad.
+> - Live demo URL placeholder: `[替换为你刚部署的 Cloudflare Pages / Vercel 网址]`
+> - Repo / fulfillment link: `https://github.com/ShaunXD2233/alice`
 
 ---
 
@@ -17,8 +19,8 @@ Stop burning expensive AI tokens scraping job boards. Deploy a $0/mo multi-AI ra
 Most "autonomous AI agents" burn API credits in infinite loops and return $0.
 **Alice Radar** flips the architecture into a lean, deterministic **3-stage funnel** with **zero server bills** and **near-zero token spend**:
 
-1. **Zero-Dependency Python 3.12 Collector (`src/sources.py`)**
-   - Polls open unassigned GitHub cash bounties (`Algora` / `bounty` labels), Reddit `r/forhire` `[Hiring]` RSS, V2EX, and Eleduck.
+1. **Zero-Dependency Python 3.12 Collector Across 6 Live Channels (`src/sources.py`)**
+   - Polls open unassigned GitHub cash bounties (prioritizing verified `Algora` / `Polar` / `Opire` escrow and filtering out aggregator/honeypot spam), **Hacker News `Seeking Freelancer`**, **RemoteOK**, **Reddit `r/forhire`**, **V2EX**, and **Eleduck**.
 2. **Layer 0 Deterministic Scorer (0 LLM Tokens)**
    - Scores every lead 0–100 by explicit budget size, freshness (<24h), competition (0–2 comments), and negative/spam filtering before calling any LLM.
 3. **Layer 1 Multi-Provider Free AI Router (`src/llm_router.py`)**
@@ -46,4 +48,4 @@ Most "autonomous AI agents" burn API credits in infinite loops and return $0.
 > Instead of letting an LLM burn tokens looping 24/7, it uses deterministic rules to filter out 90% of noise first, and only uses free-tier AI on high-value GitHub bounties & `[Hiring]` leads before pinging my phone with a ready-to-send pitch.
 >
 > Zero VPS. Zero npm dependencies. Live dashboard on Cloudflare Pages.
-> Grab the template or try the live feed here: `<YOUR_LINK>`
+> Grab the template or try the live feed here: `[替换为你刚部署的 Cloudflare Pages / Vercel 网址]` (Repo: `https://github.com/ShaunXD2233/alice`)

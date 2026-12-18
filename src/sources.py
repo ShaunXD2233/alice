@@ -1,4 +1,4 @@
-"""Zero-dependency fetchers for GitHub bounties, V2EX, Eleduck, and Reddit."""
+"""Zero-dependency fetchers for GitHub bounties, HN Freelance, RemoteOK, V2EX, Eleduck, and Reddit."""
 
 from __future__ import annotations
 
@@ -30,6 +30,8 @@ _RMB_PATTERNS = [
     re.compile(r"[¥￥]\s*(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*([kKwW万])?", re.IGNORECASE),
     re.compile(r"(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*([kKwW万])?\s*(?:RMB|CNY|元|块)", re.IGNORECASE),
 ]
+
+_MIRRORED_REPO_ISSUE_RE = re.compile(r"[a-z0-9_-]+/[a-z0-9_.-]+#\d+", re.IGNORECASE)
 
 
 def _clean_text(text: str, max_len: int = 1200) -> str:
@@ -68,7 +70,6 @@ def extract_budget(text: str) -> tuple[str, float, str]:
                 usd_values.append((val, match.group(0).strip()))
 
     if usd_values:
-        # Prefer the highest explicit bounty/budget mentioned in a realistic range
         best_val, best_raw = max(usd_values, key=lambda x: x[0])
         display = f"${int(best_val):,}" if best_val.is_integer() else f"${best_val:,.2f}"
         if best_raw.startswith("$"):
@@ -119,17 +120,43 @@ def _contains_negative(text: str, negative_keywords: list[str]) -> bool:
     return any(kw.lower() in lowered for kw in negative_keywords)
 
 
+def _is_blocked_or_aggregator(
+    repo_name: str,
+    title: str,
+    url: str,
+    config: dict[str, Any],
+) -> bool:
+    """Filter out known spam aggregator repos, honeypots, and mirrored bounty spam."""
+    blocked = [str(b).lower() for b in config.get("blocked_repos", []) if b]
+    target_hay = f"{repo_name} {url}".lower()
+    if any(b in target_hay for b in blocked):
+        return True
+
+    title_lower = title.lower()
+    if title_lower.count("bounty") >= 2 and _MIRRORED_REPO_ISSUE_RE.search(title):
+        return True
+    return False
+
+
 def fetch_github_bounties(
     token: str | None = None,
     config: dict[str, Any] | None = None,
     timeout: int = 15,
 ) -> list[Opportunity]:
-    """Fetch open unassigned GitHub issues with Algora/bounty labels."""
+    """Fetch open unassigned GitHub issues with Algora/escrow & bounty signals."""
     cfg = config or {}
     neg_kws = cfg.get("negative_keywords", [])
+    verified_signals = [
+        str(s).lower()
+        for s in cfg.get(
+            "verified_bounty_signals",
+            ["algora.io", "/bounty", "💎 bounty", "opire.dev", "issuehunt.io", "polar.sh"],
+        )
+    ]
     queries = [
+        '"algora.io" is:issue is:open no:assignee',
         'label:"💎 Bounty" is:issue is:open no:assignee',
-        'label:bounty is:issue is:open no:assignee',
+        "label:bounty is:issue is:open no:assignee",
     ]
     headers = {
         "Accept": "application/vnd.github+json",
@@ -157,21 +184,30 @@ def fetch_github_bounties(
             html_url = str(item.get("html_url", ""))
             if not html_url or html_url in seen_urls:
                 continue
-            seen_urls.add(html_url)
 
             title = str(item.get("title", "")).strip()
+            repo_url = str(item.get("repository_url", ""))
+            repo_name = "/".join(repo_url.split("/")[-2:]) if "/" in repo_url else ""
+            if _is_blocked_or_aggregator(repo_name, title, html_url, cfg):
+                continue
+
             body = str(item.get("body", "") or "")
             combined = f"{title}\n{body}"
             if _contains_negative(combined, neg_kws):
                 continue
 
+            seen_urls.add(html_url)
             labels = [str(lb.get("name", "")) for lb in item.get("labels", []) if lb.get("name")]
-            repo_url = str(item.get("repository_url", ""))
-            repo_name = "/".join(repo_url.split("/")[-2:]) if "/" in repo_url else ""
+            signal_hay = f"{title} {' '.join(labels)} {body[:1200]}".lower()
+            is_verified_escrow = any(sig in signal_hay for sig in verified_signals)
+
             budget_text, budget_usd, currency = extract_budget(
                 f"{title} {' '.join(labels)} {body[:600]}"
             )
-            tags = ["github", "bounty"] + [lb for lb in labels[:4]]
+            tags = ["github", "bounty"]
+            if is_verified_escrow:
+                tags.append("verified-escrow")
+            tags.extend(lb for lb in labels[:4])
             if repo_name:
                 tags.append(repo_name)
 
@@ -188,10 +224,183 @@ def fetch_github_bounties(
                     tags=tags,
                     comments_count=int(item.get("comments", 0) or 0),
                     created_at=str(item.get("created_at", "")),
-                    raw_meta={"repo": repo_name, "number": item.get("number")},
+                    raw_meta={
+                        "repo": repo_name,
+                        "number": item.get("number"),
+                        "verified_escrow": is_verified_escrow,
+                    },
                 )
             )
     return results
+
+
+def parse_remoteok_payload(
+    items: list[dict[str, Any]],
+    config: dict[str, Any] | None = None,
+) -> list[Opportunity]:
+    """Parse RemoteOK JSON API payload into Opportunity objects."""
+    cfg = config or {}
+    neg_kws = cfg.get("negative_keywords", [])
+    pref_kws = [str(k).lower() for k in cfg.get("preferred_keywords", [])]
+    results: list[Opportunity] = []
+
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        position = str(item.get("position", "") or "").strip()
+        job_url = str(item.get("url", "") or "").strip()
+        if not position or not job_url:
+            continue
+
+        company = str(item.get("company", "") or "").strip()
+        desc = str(item.get("description", "") or "")
+        tags_raw = [str(t) for t in (item.get("tags", []) or []) if t]
+        combined = f"{position} {company} {' '.join(tags_raw)} {desc}"
+        if _contains_negative(combined, neg_kws):
+            continue
+
+        salary_min = float(item.get("salary_min") or 0)
+        salary_max = float(item.get("salary_max") or 0)
+        lowered = combined.lower()
+        has_pref_match = any(kw in lowered for kw in pref_kws) if pref_kws else True
+        if not has_pref_match and salary_min <= 0 and salary_max <= 0:
+            continue
+
+        if salary_max > 0 or salary_min > 0:
+            low = int(salary_min or salary_max)
+            high = int(salary_max or salary_min)
+            budget_text = f"${low:,}-${high:,}/yr" if high > low else f"${high:,}/yr"
+            # Convert annual comp estimate to conservative project/monthly anchor for ranking
+            budget_usd = round(max(100.0, high / 12.0), 2) if high >= 12000 else float(high)
+        else:
+            budget_text, budget_usd, _ = extract_budget(desc[:800])
+
+        title = f"{position} @ {company}" if company else position
+        epoch = item.get("epoch")
+        created_iso = str(item.get("date", "") or "")
+        if not created_iso and epoch:
+            created_iso = datetime.fromtimestamp(int(epoch), tz=timezone.utc).isoformat()
+
+        results.append(
+            Opportunity(
+                id=stable_opportunity_id("remoteok", job_url, title),
+                source="remoteok",
+                title=title,
+                url=job_url,
+                summary=_clean_text(desc, max_len=900) or title,
+                budget_text=budget_text,
+                budget_usd_est=budget_usd,
+                currency="USD",
+                tags=["remoteok", "remote"] + tags_raw[:4],
+                comments_count=0,
+                created_at=created_iso,
+                raw_meta={"company": company},
+            )
+        )
+        if len(results) >= 15:
+            break
+    return results
+
+
+def fetch_remoteok_jobs(
+    config: dict[str, Any] | None = None,
+    timeout: int = 15,
+) -> list[Opportunity]:
+    """Fetch remote engineering/AI roles from RemoteOK public API."""
+    url = "https://remoteok.com/api"
+    try:
+        payload = _http_get_json(url, headers={"Accept": "application/json"}, timeout=timeout)
+    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
+        print(f"[sources] RemoteOK fetch skipped ({exc})")
+        return []
+    if not isinstance(payload, list):
+        return []
+    return parse_remoteok_payload(payload, config=config)
+
+
+def parse_hn_freelance_hits(
+    hits: list[dict[str, Any]],
+    config: dict[str, Any] | None = None,
+) -> list[Opportunity]:
+    """Parse Algolia HN comment hits from 'Seeking freelancer?' thread."""
+    cfg = config or {}
+    neg_kws = cfg.get("negative_keywords", [])
+    results: list[Opportunity] = []
+
+    for hit in hits:
+        if not isinstance(hit, dict):
+            continue
+        raw_text = str(hit.get("comment_text", "") or "")
+        cleaned = _clean_text(raw_text, max_len=900)
+        lowered = cleaned.lower()
+        if "seeking freelancer" not in lowered:
+            continue
+        if _contains_negative(cleaned, neg_kws):
+            continue
+
+        obj_id = str(hit.get("objectID", "") or "").strip()
+        if not obj_id:
+            continue
+        item_url = f"https://news.ycombinator.com/item?id={obj_id}"
+        author = str(hit.get("author", "hn-user") or "hn-user")
+        first_line = cleaned.split(".")[0][:110].strip()
+        title = f"[HN] {first_line}" if first_line else f"[HN] Seeking Freelancer ({author})"
+        budget_text, budget_usd, currency = extract_budget(cleaned[:800])
+
+        results.append(
+            Opportunity(
+                id=stable_opportunity_id("hn_freelance", item_url, title),
+                source="hn_freelance",
+                title=title,
+                url=item_url,
+                summary=cleaned,
+                budget_text=budget_text,
+                budget_usd_est=budget_usd,
+                currency=currency,
+                tags=["hn", "seeking-freelancer", "remote"],
+                comments_count=0,
+                created_at=str(hit.get("created_at", "") or ""),
+                raw_meta={"author": author, "objectID": obj_id},
+            )
+        )
+    return results
+
+
+def fetch_hn_freelance(
+    config: dict[str, Any] | None = None,
+    timeout: int = 15,
+) -> list[Opportunity]:
+    """Fetch 'SEEKING FREELANCER' leads from the latest Hacker News freelance thread."""
+    story_search_url = (
+        "https://hn.algolia.com/api/v1/search_by_date"
+        "?query=Seeking+freelancer&tags=story&hitsPerPage=5"
+    )
+    try:
+        story_payload = _http_get_json(story_search_url, timeout=timeout)
+    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
+        print(f"[sources] HN freelance story lookup skipped ({exc})")
+        return []
+
+    story_id = None
+    for hit in story_payload.get("hits", []):
+        title = str(hit.get("title", "") or "").lower()
+        if "freelancer" in title:
+            story_id = hit.get("objectID")
+            break
+    if not story_id:
+        return []
+
+    comments_url = (
+        f"https://hn.algolia.com/api/v1/search_by_date"
+        f"?tags=comment,story_{story_id}&hitsPerPage=25"
+    )
+    try:
+        comments_payload = _http_get_json(comments_url, timeout=timeout)
+    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
+        print(f"[sources] HN freelance comments skipped ({exc})")
+        return []
+
+    return parse_hn_freelance_hits(comments_payload.get("hits", []), config=config)
 
 
 def fetch_v2ex_jobs(
@@ -333,23 +542,71 @@ def fetch_reddit_forhire(
     config: dict[str, Any] | None = None,
     timeout: int = 15,
 ) -> list[Opportunity]:
-    """Fetch [Hiring] posts from r/forhire Atom/RSS feed."""
+    """Fetch [Hiring] posts from r/forhire via JSON search with RSS fallback."""
     cfg = config or {}
     neg_kws = cfg.get("negative_keywords", [])
-    url = "https://www.reddit.com/r/forhire/new.rss"
+
+    # 1. Try JSON flair search first
+    search_json_url = (
+        "https://www.reddit.com/r/forhire/search.json"
+        "?q=flair%3AHiring&restrict_sr=1&sort=new&limit=20"
+    )
     try:
-        xml_text = _http_get_text(url, timeout=timeout)
+        payload = _http_get_json(search_json_url, timeout=timeout)
+        children = payload.get("data", {}).get("children", [])
+        results: list[Opportunity] = []
+        for child in children:
+            post = child.get("data", {})
+            title = str(post.get("title", "")).strip()
+            if "[for hire]" in title.lower():
+                continue
+            permalink = str(post.get("permalink", "")).strip()
+            link = f"https://www.reddit.com{permalink}" if permalink else str(post.get("url", ""))
+            body = str(post.get("selftext", "") or "")
+            combined = f"{title}\n{body}"
+            if not link or _contains_negative(combined, neg_kws):
+                continue
+
+            budget_text, budget_usd, currency = extract_budget(_clean_text(combined, 1000))
+            created_utc = post.get("created_utc")
+            created_iso = (
+                datetime.fromtimestamp(float(created_utc), tz=timezone.utc).isoformat()
+                if created_utc
+                else ""
+            )
+            results.append(
+                Opportunity(
+                    id=stable_opportunity_id("reddit_forhire", link, title),
+                    source="reddit_forhire",
+                    title=title,
+                    url=link,
+                    summary=_clean_text(body, max_len=900) or title,
+                    budget_text=budget_text,
+                    budget_usd_est=budget_usd,
+                    currency=currency,
+                    tags=["reddit", "forhire", "hiring"],
+                    comments_count=int(post.get("num_comments", 0) or 0),
+                    created_at=created_iso,
+                )
+            )
+        if results:
+            return results
+    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
+        print(f"[sources] Reddit r/forhire JSON skipped ({exc}), trying RSS...")
+
+    # 2. Fallback to old.reddit.com RSS
+    rss_url = "https://old.reddit.com/r/forhire/new/.rss"
+    try:
+        xml_text = _http_get_text(rss_url, timeout=timeout)
         root = ET.fromstring(xml_text)
     except (HTTPError, URLError, TimeoutError, ET.ParseError) as exc:
-        print(f"[sources] Reddit r/forhire fetch skipped ({exc})")
+        print(f"[sources] Reddit r/forhire RSS skipped ({exc})")
         return []
 
     ns = {"atom": "http://www.w3.org/2005/Atom"}
-    entries = root.findall("atom:entry", ns)
-    if not entries:
-        entries = root.findall(".//item")
+    entries = root.findall("atom:entry", ns) or root.findall(".//item")
 
-    results: list[Opportunity] = []
+    rss_results: list[Opportunity] = []
     for entry in entries[:25]:
         title_el = entry.find("atom:title", ns) or entry.find("title")
         link_el = entry.find("atom:link", ns) or entry.find("link")
@@ -375,7 +632,7 @@ def fetch_reddit_forhire(
         budget_text, budget_usd, currency = extract_budget(_clean_text(combined, 1000))
         updated = (updated_el.text or "").strip() if updated_el is not None else ""
 
-        results.append(
+        rss_results.append(
             Opportunity(
                 id=stable_opportunity_id("reddit_forhire", link, title),
                 source="reddit_forhire",
@@ -390,18 +647,18 @@ def fetch_reddit_forhire(
                 created_at=updated,
             )
         )
-    return results
+    return rss_results
 
 
 def load_demo_opportunities() -> list[Opportunity]:
-    """Return realistic sample opportunities across all 4 sources for demo/testing."""
+    """Return realistic sample opportunities for offline demo/testing."""
     now = datetime.now(timezone.utc)
     t1 = (now - timedelta(hours=3)).replace(microsecond=0).isoformat()
     t2 = (now - timedelta(hours=8)).replace(microsecond=0).isoformat()
     t3 = (now - timedelta(hours=16)).replace(microsecond=0).isoformat()
     t4 = (now - timedelta(hours=28)).replace(microsecond=0).isoformat()
 
-    samples = [
+    return [
         Opportunity(
             id="demo-gh-bounty-01",
             source="github_bounty",
@@ -409,16 +666,16 @@ def load_demo_opportunities() -> list[Opportunity]:
             url="https://github.com/example-org/agent-toolkit/issues/142",
             summary=(
                 "We need a clean TypeScript/Python adapter for Cloudflare Workers AI REST API "
-                "with exponential backoff, streaming support, and unit tests. Reward: $250 via Algora."
+                "with exponential backoff, streaming support, and unit tests. Reward: $250 via algora.io."
             ),
             budget_text="$250",
             budget_usd_est=250.0,
             currency="USD",
-            tags=["github", "bounty", "💎 Bounty", "typescript", "cloudflare", "ai"],
+            tags=["github", "bounty", "verified-escrow", "💎 Bounty", "typescript", "cloudflare", "ai"],
             comments_count=0,
             created_at=t1,
             fetched_at=utc_now_iso(),
-            raw_meta={"demo": True, "repo": "example-org/agent-toolkit"},
+            raw_meta={"demo": True, "repo": "example-org/agent-toolkit", "verified_escrow": True},
         ),
         Opportunity(
             id="demo-v2ex-02",
@@ -475,7 +732,6 @@ def load_demo_opportunities() -> list[Opportunity]:
             raw_meta={"demo": True},
         ),
     ]
-    return samples
 
 
 def collect_all_sources(
@@ -492,6 +748,10 @@ def collect_all_sources(
 
     if src_cfg.get("github_bounties", True):
         all_items.extend(fetch_github_bounties(token=github_token, config=config))
+    if src_cfg.get("hn_freelance", True):
+        all_items.extend(fetch_hn_freelance(config=config))
+    if src_cfg.get("remoteok_jobs", True):
+        all_items.extend(fetch_remoteok_jobs(config=config))
     if src_cfg.get("v2ex_jobs", True):
         all_items.extend(fetch_v2ex_jobs(config=config))
     if src_cfg.get("eleduck_posts", True):
@@ -499,7 +759,6 @@ def collect_all_sources(
     if src_cfg.get("reddit_forhire", True):
         all_items.extend(fetch_reddit_forhire(config=config))
 
-    # Deduplicate within the same run by ID
     unique: dict[str, Opportunity] = {}
     for opp in all_items:
         if opp.id not in unique:

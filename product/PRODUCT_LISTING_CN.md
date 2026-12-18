@@ -1,6 +1,8 @@
 # 国内平台商品上架文案（闲鱼 / 小红书 / 爱发电）
 
 > 使用方法：直接复制下面的标题、正文和定价阶梯上架，配 3 张截图（雷达网页暗色看板、微信/飞书推送截图、GitHub Actions 绿色定时运行截图）。
+> - 在线演示站占位：`[替换为你刚部署的 Cloudflare Pages / Vercel 网址]`
+> - 开源仓库/售后核销地址：`https://github.com/ShaunXD2233/alice`
 
 ---
 
@@ -18,8 +20,8 @@
 
 这套 **Alice Radar** 是真正**零固定成本（$0/月）**的远程自动化情报与变现系统，全部采用 **Python 3.12 原生标准库 + GitHub Actions 云端定时 + Cloudflare Workers AI / Gemini 免费层路由** 搭建，Fork 即可跑，无需买 VPS、无需配复杂环境。
 
-### 它帮你解决什么问题？
-1. **自动全网扫单（省时间）**：每 2 小时自动抓取 **GitHub 美元现金赏金（Algora / Bounty）**、**V2EX 远程/外包**、**电鸭社区**、**Reddit r/forhire** 最新需求。
+### 它帮你解决什么问题？（V1.1 精选强化版）
+1. **6 大海内外渠道自动扫单 + 反蜜罐过滤（省时间）**：每 2 小时自动抓取 **GitHub 美元赏金（Algora/Polar/Opire 托管加权）**、**Hacker News 官方 `Seeking Freelancer` 直招**、**RemoteOK 海外远程**、**Reddit `r/forhire`**、**V2EX 远程/外包**、**电鸭社区**，自动屏蔽聚合刷屏库和假赏金蜜罐。
 2. **三级漏斗极省 Token（不烧钱）**：
    - **第 0 层（0 Token）**：纯 Python 规则按预算、时效、评论竞争度、关键词打分，先筛掉 90% 垃圾单和驻场内卷单；
    - **第 1 层（免费/白菜价模型）**：自动按顺序调度 Cloudflare Workers AI 免费层 → Gemini 免费层 → OpenRouter 免费模型 → DeepSeek → 规则兜底，生成中文摘要、工时评估、避坑提示和**可直接发送的自荐/PR 话术**；

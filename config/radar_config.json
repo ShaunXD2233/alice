@@ -4,6 +4,20 @@
   "min_score_for_notify": 60,
   "public_feed_limit": 30,
   "archive_limit": 200,
+  "blocked_repos": [
+    "bounty-plaza",
+    "bounty-board",
+    "bounty-aggregator",
+    "honeypot"
+  ],
+  "verified_bounty_signals": [
+    "algora.io",
+    "/bounty",
+    "💎 bounty",
+    "opire.dev",
+    "issuehunt.io",
+    "polar.sh"
+  ],
   "preferred_keywords": [
     "python",
     "typescript",
@@ -50,7 +64,9 @@
     "github_bounties": true,
     "v2ex_jobs": true,
     "eleduck_posts": true,
-    "reddit_forhire": true
+    "reddit_forhire": true,
+    "remoteok_jobs": true,
+    "hn_freelance": true
   },
   "monetization": {
     "site_title": "Alice Radar",
