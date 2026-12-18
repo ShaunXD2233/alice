@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-18T16:13:22+00:00"
+    "generated_at": "2026-12-18T20:30:57+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -20,56 +20,18 @@
     "high_score_count": 4,
     "estimated_pool_usd": 2105.2,
     "source_breakdown": {
-      "eleduck": 9,
       "v2ex": 13,
+      "eleduck": 9,
       "github_bounty": 3,
       "remoteok": 5
     },
-    "updated_utc": "2026-12-18T16:13:22+00:00",
-    "updated_cst": "2026-12-19 00:13 CST",
+    "updated_utc": "2026-12-18T20:30:57+00:00",
+    "updated_cst": "2026-12-19 04:30 CST",
     "last_run_fetched": 49,
-    "last_run_new": 6,
-    "last_run_triaged": 1
+    "last_run_new": 2,
+    "last_run_triaged": 0
   },
   "items": [
-    {
-      "id": "c83c8e55d80f3837",
-      "source": "eleduck",
-      "title": "海外远程兼职：tk招募代理",
-      "url": "https://eleduck.com/posts/x0fmYB",
-      "summary": "目前我们目前正在哈萨克斯坦、白俄罗斯及俄语市场搭建海外团队； 招募数名会俄语（会哈语加分）的中国留学生做远程兼职代理； 协助我们在TIKTOK平台上寻找并对接达人合作伙伴。 【地点】远程，在家可做 【时间】每天 1–2 小时，学生可根据课表灵活安排 【薪资】按结果付费（每确认 5 名达人付 75 美元+提成） 【结算】首月按周结，次月起每半月结一次",
-      "budget_text": "$75",
-      "budget_usd_est": 75.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "线上兼职",
-        "其它",
-        "海外",
-        "内容/媒体"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-18T16:24:21.788+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
-      "score": 68,
-      "score_reasons": [
-        "+18 verified micro-budget ($75)",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (远程, 兼职)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 $75，当前评论 0 条，初筛评分 68/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「海外远程兼职：tk招募代理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
-    },
     {
       "id": "bd1bec65b3d491f4",
       "source": "v2ex",
@@ -85,7 +47,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T04:29:42+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -119,7 +81,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -139,6 +101,44 @@
       }
     },
     {
+      "id": "c83c8e55d80f3837",
+      "source": "eleduck",
+      "title": "海外远程兼职：tk招募代理",
+      "url": "https://eleduck.com/posts/x0fmYB",
+      "summary": "目前我们目前正在哈萨克斯坦、白俄罗斯及俄语市场搭建海外团队； 招募数名会俄语（会哈语加分）的中国留学生做远程兼职代理； 协助我们在TIKTOK平台上寻找并对接达人合作伙伴。 【地点】远程，在家可做 【时间】每天 1–2 小时，学生可根据课表灵活安排 【薪资】按结果付费（每确认 5 名达人付 75 美元+提成） 【结算】首月按周结，次月起每半月结一次",
+      "budget_text": "$75",
+      "budget_usd_est": 75.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "其它",
+        "海外",
+        "内容/媒体"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-18T16:24:21.788+08:00",
+      "fetched_at": "2026-12-18T20:30:57+00:00",
+      "score": 60,
+      "score_reasons": [
+        "+18 verified micro-budget ($75)",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 $75，当前评论 0 条，初筛评分 68/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「海外远程兼职：tk招募代理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "9a22da5b4c302749",
       "source": "v2ex",
       "title": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
@@ -153,7 +153,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 60,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -169,44 +169,6 @@
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "b56a2ace68553585",
-      "source": "eleduck",
-      "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
-      "url": "https://eleduck.com/posts/W9fpYR",
-      "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
-      "budget_text": "¥1,000",
-      "budget_usd_est": 138.0,
-      "currency": "CNY",
-      "tags": [
-        "eleduck",
-        "remote",
-        "企业直招",
-        "设计",
-        "内容/媒体",
-        "全职远程"
-      ],
-      "comments_count": 3,
-      "created_at": "2026-12-18T04:15:06.558+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
-      "score": 58,
-      "score_reasons": [
-        "+28 solid budget (¥1,000)",
-        "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
-        "+5 skill match (远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
         "provider": "rule-fallback"
       }
     },
@@ -227,7 +189,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-18T16:13:17+00:00",
+      "fetched_at": "2026-12-18T20:30:51+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -263,7 +225,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -297,7 +259,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -331,7 +293,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-16T10:12:55+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 54,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -356,7 +318,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -382,7 +344,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -408,13 +370,80 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+12 posted <72h ago",
         "+20 zero comments (early mover)",
         "+15 skill match (react, ai, agent)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "b56a2ace68553585",
+      "source": "eleduck",
+      "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
+      "url": "https://eleduck.com/posts/W9fpYR",
+      "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
+      "budget_text": "¥1,000",
+      "budget_usd_est": 138.0,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "设计",
+        "内容/媒体",
+        "全职远程"
+      ],
+      "comments_count": 5,
+      "created_at": "2026-12-18T04:15:06.558+08:00",
+      "fetched_at": "2026-12-18T20:30:57+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+28 solid budget (¥1,000)",
+        "+12 posted <72h ago",
+        "+5 moderate competition (5 comments)",
+        "+5 skill match (远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "bef0845b87b3fd77",
+      "source": "eleduck",
+      "title": "招募技术负责人及核心研发成员｜AI + 数字健康",
+      "url": "https://eleduck.com/posts/1nfAmD",
+      "summary": "大家好，我们是 GravityX，一家专注于人工智能与数字健康领域的公司。 目前，我们正在组建自己的核心技术团队， 一、关于我们 GravityX Pte. Ltd. AI Solutions & Digital Health 我们希望通过人工智能技术，让个人与家庭能够更加轻松地管理健康，让身处异地的子女也能够更好地关心父母，让每个人都拥有属于自己的智能健康助手。 公司目前正在推进一款面向国际市",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "企业直招",
+        "AI工程师",
+        "AI/人工智能"
+      ],
+      "comments_count": 2,
+      "created_at": "2026-12-19T01:27:28.885+08:00",
+      "fetched_at": "2026-12-18T20:30:57+00:00",
+      "score": 47,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (2 comments)",
+        "+10 skill match (ai, 兼职)"
       ],
       "ai_triage": null
     },
@@ -433,7 +462,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:57:13+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -458,7 +487,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-18T07:09:45+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -483,7 +512,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -508,7 +537,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -537,7 +566,7 @@
       ],
       "comments_count": 30,
       "created_at": "2026-12-16T12:26:06.600+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "fetched_at": "2026-12-18T20:30:57+00:00",
       "score": 45,
       "score_reasons": [
         "+28 solid budget (¥800)",
@@ -566,7 +595,7 @@
       ],
       "comments_count": 5,
       "created_at": "2026-12-18T20:39:03.393+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "fetched_at": "2026-12-18T20:30:57+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -592,7 +621,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T08:40:07+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 42,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -617,7 +646,7 @@
       ],
       "comments_count": 5,
       "created_at": "2026-12-12T06:56:43+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -646,7 +675,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-15T16:00:22+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -671,7 +700,7 @@
       ],
       "comments_count": 3,
       "created_at": "2026-12-18T10:01:11+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -698,7 +727,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T09:22:14Z",
-      "fetched_at": "2026-12-18T16:13:18+00:00",
+      "fetched_at": "2026-12-18T20:30:51+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -726,7 +755,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T13:29:06Z",
-      "fetched_at": "2026-12-18T16:13:18+00:00",
+      "fetched_at": "2026-12-18T20:30:51+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -756,7 +785,7 @@
       ],
       "comments_count": 53,
       "created_at": "2026-12-07T10:31:27.435+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "fetched_at": "2026-12-18T20:30:57+00:00",
       "score": 37,
       "score_reasons": [
         "+35 high explicit budget (¥11,000)",
@@ -785,13 +814,38 @@
       ],
       "comments_count": 5,
       "created_at": "2026-12-17T00:32:01.515+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "fetched_at": "2026-12-18T20:30:57+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+12 posted <72h ago",
         "+5 moderate competition (5 comments)",
         "+15 skill match (外包, 远程, 兼职)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "a08d83c330c0bd13",
+      "source": "v2ex",
+      "title": "纯远程工作招聘｜AI 安全工程师（全远程）",
+      "url": "https://www.v2ex.com/t/1263950",
+      "summary": "薪资：23K+ / 月，根据个人能力及工作经验具体面议。 公司及招聘背景 Webist 是一家软件开发公司。随着 AI 技术的快速发展，网络攻击手段日益多样化、智能化和自动化。过去一年，公司面临的网络攻击频率、复杂程度及攻击深度显著增加，对客户的资产安全、数据安全及业务稳定性构成了较大威胁。 因此，我们希望引入专业的网络安全人才，结合传统安全技术与 AI 工具，建立更加全面、主动、持续的安全防御体系。 岗位职责 代码安全审计： 利用 AI 及专业安全工具，对开发人员提交的代码进行审查，识别安全漏洞、业务逻辑缺陷及潜在资金风险。 系统架构安全分析： 对客户的系统架构、网络拓扑、服务通信、权限体系及数据存储进行全面安全评估。 云服务器安",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-11T08:35:59+00:00",
+      "fetched_at": "2026-12-18T20:30:55+00:00",
+      "score": 37,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "-8 stale (>7d)",
+        "+20 zero comments (early mover)",
+        "+20 skill match (ai, agent, 远程, 自动化)"
       ],
       "ai_triage": null
     },
@@ -825,31 +879,6 @@
       "ai_triage": null
     },
     {
-      "id": "a08d83c330c0bd13",
-      "source": "v2ex",
-      "title": "纯远程工作招聘｜AI 安全工程师（全远程）",
-      "url": "https://www.v2ex.com/t/1263950",
-      "summary": "薪资：23K+ / 月，根据个人能力及工作经验具体面议。 公司及招聘背景 Webist 是一家软件开发公司。随着 AI 技术的快速发展，网络攻击手段日益多样化、智能化和自动化。过去一年，公司面临的网络攻击频率、复杂程度及攻击深度显著增加，对客户的资产安全、数据安全及业务稳定性构成了较大威胁。 因此，我们希望引入专业的网络安全人才，结合传统安全技术与 AI 工具，建立更加全面、主动、持续的安全防御体系。 岗位职责 代码安全审计： 利用 AI 及专业安全工具，对开发人员提交的代码进行审查，识别安全漏洞、业务逻辑缺陷及潜在资金风险。 系统架构安全分析： 对客户的系统架构、网络拓扑、服务通信、权限体系及数据存储进行全面安全评估。 云服务器安",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-11T08:35:59+00:00",
-      "fetched_at": "2026-12-18T16:13:19+00:00",
-      "score": 37,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "-8 stale (>7d)",
-        "+20 zero comments (early mover)",
-        "+20 skill match (ai, agent, 远程, 自动化)"
-      ],
-      "ai_triage": null
-    },
-    {
       "id": "e76380231d10884d",
       "source": "eleduck",
       "title": "【志愿者发布】招聘兼职/中国区销售助理",
@@ -868,42 +897,13 @@
       ],
       "comments_count": 3,
       "created_at": "2026-12-18T12:48:26.950+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "fetched_at": "2026-12-18T20:30:57+00:00",
       "score": 35,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+5 moderate competition (3 comments)",
         "+5 skill match (兼职)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "76f9d89e289b83ab",
-      "source": "eleduck",
-      "title": "【Unity AR 空间锚定与3D特效开发｜技术合伙人招募｜远程】",
-      "url": "https://eleduck.com/posts/yGfZza",
-      "summary": "一、项目介绍 我们正在推进一个面向澳大利亚教育市场的 AR 互动教学项目，通过 Unity AR 技术，将火焰、烟雾、水流、电力故障等3D视觉特效叠加到真实的模型上，实现虚拟特效与实体场景的互动。 项目已有一定开发基础，CMS 管理系统已完成并通过测试，目前重点是完善 Unity AR 空间定位、特效呈现及系统联动。 二、主要开发内容 AR 空间锚定：将3D特效准确固定在实体建筑的指定位置，确保",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "企业直招",
-        "开发",
-        "海外"
-      ],
-      "comments_count": 3,
-      "created_at": "2026-12-18T07:43:25.209+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
-      "score": 35,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
-        "+5 skill match (远程)"
       ],
       "ai_triage": null
     }
