@@ -1,0 +1,74 @@
+name: Alice Radar Remote Automation
+
+on:
+  schedule:
+    # Runs every 2 hours at minute 15 UTC (zero fixed server cost)
+    - cron: "15 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      demo:
+        description: "Run with demo sample data instead of live fetching"
+        required: false
+        default: "false"
+      dry_run:
+        description: "Preview notifications without sending webhooks"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  radar-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Alice Radar Pipeline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_AI_MODEL: ${{ secrets.CF_AI_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENAI_COMPAT_BASE_URL: ${{ secrets.OPENAI_COMPAT_BASE_URL }}
+          OPENAI_COMPAT_API_KEY: ${{ secrets.OPENAI_COMPAT_API_KEY }}
+          OPENAI_COMPAT_MODEL: ${{ secrets.OPENAI_COMPAT_MODEL }}
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          WECOM_WEBHOOK_URL: ${{ secrets.WECOM_WEBHOOK_URL }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          ARGS=""
+          if [ "${{ github.event.inputs.demo }}" = "true" ]; then
+            ARGS="$ARGS --demo"
+          fi
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python -m src.main $ARGS
+
+      - name: Commit updated radar feed and digest
+        run: |
+          git config user.name "alice-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ site/data/ reports/latest_digest.md
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore(radar): update remote feed & digest [skip ci]"
+            git push
+          else
+            echo "No changes to commit."
+          fi

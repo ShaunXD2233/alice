@@ -1,0 +1,13 @@
+name = "alice-radar-worker"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+FEED_URL = "https://raw.githubusercontent.com/ShaunXD2233/alice/main/site/data/public_feed.json"
+CF_AI_MODEL = "@cf/meta/llama-3.1-8b-instruct"
+
+# Optional secret to protect POST /api/triage:
+# Run: npx wrangler secret put TRIAGE_SECRET

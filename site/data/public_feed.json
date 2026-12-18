@@ -1,0 +1,991 @@
+{
+  "meta": {
+    "version": "1.0",
+    "generated_at": "2026-12-18T09:27:57+00:00"
+  },
+  "monetization": {
+    "site_title": "Alice Radar",
+    "site_tagline": "远程外包 & 美元开源赏金实时雷达 · Zero-Cost AI Triage",
+    "wechat_contact_placeholder": "扫码付款备注邮箱或 GitHub ID · GitHub Issue 极速对接",
+    "contact_url": "https://github.com/ShaunXD2233/alice/issues/new?title=%5B%E5%92%A8%E8%AF%A2%2F%E6%A0%B8%E9%94%80%5D%20Alice%20Radar",
+    "wechat_pay_qr": "./assets/wechat-pay.jpg",
+    "vip_payment_url_cn": "#wechat-pay-modal",
+    "vip_payment_url_global": "https://github.com/ShaunXD2233/alice/issues/new?title=VIP%20Subscription%20(Global)",
+    "template_product_url": "#wechat-pay-modal"
+  },
+  "stats": {
+    "total_items": 30,
+    "high_score_count": 12,
+    "estimated_pool_usd": 8035.2,
+    "source_breakdown": {
+      "github_bounty": 11,
+      "eleduck": 8,
+      "v2ex": 11
+    },
+    "updated_utc": "2026-12-18T09:27:57+00:00",
+    "updated_cst": "2026-12-18 17:27 CST",
+    "last_run_fetched": 46,
+    "last_run_new": 46,
+    "last_run_triaged": 8
+  },
+  "items": [
+    {
+      "id": "06cfdbc2026d3d81",
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518",
+      "summary": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/55 ### 漏洞描述 / Description [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Bounty: $5000 Language: Python Score: 10885.4 Li",
+      "budget_text": "$5,000",
+      "budget_usd_est": 5000.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "real",
+        "zhangjiayang6835-cyber/bounty-plaza"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-17T15:55:04Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 77,
+      "score_reasons": [
+        "+35 high explicit budget ($5,000)",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $5,000，当前评论 1 条，初筛评分 77/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "f7e716a255241c77",
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430]",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516",
+      "summary": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/57 ### 漏洞描述 / Description [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-1 Bounty: $430 Language: Python Score: 936.1 Link:",
+      "budget_text": "$430",
+      "budget_usd_est": 430.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "real",
+        "zhangjiayang6835-cyber/bounty-plaza"
+      ],
+      "comments_count": 2,
+      "created_at": "2026-12-17T15:55:03Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 77,
+      "score_reasons": [
+        "+35 high explicit budget ($430)",
+        "+20 posted <24h ago",
+        "+12 low competition (2 comments)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $430，当前评论 2 条，初筛评分 77/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430]` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "7c1b6553aee65cf8",
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300]",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "summary": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/48 ### 漏洞描述 / Description [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground Bounty: $300 Language: Python Score: 653.2 Link:",
+      "budget_text": "$300",
+      "budget_usd_est": 300.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "real",
+        "zhangjiayang6835-cyber/bounty-plaza"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T09:19:11Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 77,
+      "score_reasons": [
+        "+35 high explicit budget ($300)",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $300，当前评论 0 条，初筛评分 77/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300]` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "c24800e59c3442d2",
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200]",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
+      "summary": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/49 ### 漏洞描述 / Description [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall Bounty: $200 Language: Python Score: 435.4 Link:",
+      "budget_text": "$200",
+      "budget_usd_est": 200.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "real",
+        "zhangjiayang6835-cyber/bounty-plaza"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T09:19:11Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 70,
+      "score_reasons": [
+        "+28 solid budget ($200)",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $200，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200]` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "c83c8e55d80f3837",
+      "source": "eleduck",
+      "title": "海外远程兼职：tk招募代理",
+      "url": "https://eleduck.com/posts/x0fmYB",
+      "summary": "目前我们目前正在哈萨克斯坦、白俄罗斯及俄语市场搭建海外团队； 招募数名会俄语（会哈语加分）的中国留学生做远程兼职代理； 协助我们在TIKTOK平台上寻找并对接达人合作伙伴。 【地点】远程，在家可做 【时间】每天 1–2 小时，学生可根据课表灵活安排 【薪资】按结果付费（每确认 5 名达人付 75 美元+提成） 【结算】首月按周结，次月起每半月结一次",
+      "budget_text": "$75",
+      "budget_usd_est": 75.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "其它",
+        "海外",
+        "内容/媒体"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T16:24:21.788+08:00",
+      "fetched_at": "2026-12-18T09:27:57+00:00",
+      "score": 68,
+      "score_reasons": [
+        "+18 verified micro-budget ($75)",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 $75，当前评论 0 条，初筛评分 68/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「海外远程兼职：tk招募代理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "b56a2ace68553585",
+      "source": "eleduck",
+      "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
+      "url": "https://eleduck.com/posts/W9fpYR",
+      "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
+      "budget_text": "¥1,000",
+      "budget_usd_est": 138.0,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "设计",
+        "内容/媒体",
+        "全职远程"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-18T04:15:06.558+08:00",
+      "fetched_at": "2026-12-18T09:27:57+00:00",
+      "score": 65,
+      "score_reasons": [
+        "+28 solid budget (¥1,000)",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+5 skill match (远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "bd1bec65b3d491f4",
+      "source": "v2ex",
+      "title": "远程 AI 效能工程师",
+      "url": "https://www.v2ex.com/t/1265418",
+      "summary": "远程居家：AI 效能工程师（全栈工程师偏后端） 薪资范围：18-25K ———— 岗位职责 负责业务系统的全栈研发，覆盖前端页面、后端服务、数据库设计、接口联调及部署上线，推动需求从技术方案到实际交付。 负责项目运行环境的搭建与维护，完善 CI/CD、容器化部署、监控告警、日志分析、备份恢复及发布回滚流程，提升交付效率和系统稳定性。 搭建组件化研发体系，沉淀可复用的工程标准、开发脚手架、技术组件与最佳实践，支持新产品快速组合、验证和上线。 负责通用业务能力的研发与沉淀，建设可配置、可复用的业务组件，包括 IM 即时通讯、评论、抽奖、签到、支付、会员、消息推送等模块。 深度应用 Cursor、Codex、Claude Code 等 A",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T04:29:42+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 62,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, typescript, javascript, react)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「远程 AI 效能工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "73d7520aa17cc86c",
+      "source": "v2ex",
+      "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
+      "url": "https://www.v2ex.com/t/1265242",
+      "summary": "AI 视频内容工程师（AI 短剧/AIGC） 薪资范围：12-20k 岗位 JD 描述 负责 AI 短剧镜头生成，根据锁定剧本、角色资产、场景设定及分镜要求完成 AI 视频画面制作，保证人物与场景一致性、动作和镜头逻辑基本自然，按审核反馈完成返工，并对合格产出、一次通过率及算力使用效率负责。 一、岗位职责 1、根据剧本、角色资产、场景设定及分镜要求完成 AI 视频镜头生成。 2、控制人物脸型、服饰、发型、场景、道具及整体视觉风格的一致性。 3、处理人物漂移、肢体异常、动作不自然、场景跳变、构图失衡等常见 AI 生成问题。 4、根据镜头审核结果完成修改和重新生成，确保不合格镜头不流入后续剪辑。 5、合理控制生成次数、废片率及算力消耗，",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-16T09:31:26+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 62,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, ai, api, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "afa10fe825ff6a0d",
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519",
+      "summary": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/61 ### 漏洞描述 / Description [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go pa Bounty: $50 Language: Python Score: 108.9 Link: h",
+      "budget_text": "$50",
+      "budget_usd_est": 50.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "real",
+        "zhangjiayang6835-cyber/bounty-plaza"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-17T20:24:46Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 60,
+      "score_reasons": [
+        "+18 verified micro-budget ($50)",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $50，当前评论 1 条，初筛评分 60/100。",
+        "difficulty": "Easy",
+        "estimated_hours": "1-3h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "23ca7070003b728f",
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517",
+      "summary": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/56 ### 漏洞描述 / Description [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (E Bounty: $50 Language: Python Score: 108.9 Link: h",
+      "budget_text": "$50",
+      "budget_usd_est": 50.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "real",
+        "zhangjiayang6835-cyber/bounty-plaza"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-17T15:55:03Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 60,
+      "score_reasons": [
+        "+18 verified micro-budget ($50)",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $50，当前评论 1 条，初筛评分 60/100。",
+        "difficulty": "Easy",
+        "estimated_hours": "1-3h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "5935e837a3818304",
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514",
+      "summary": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/59 ### 漏洞描述 / Description [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov Bounty: $50 Language: Python Score: 108.9 Link: https:",
+      "budget_text": "$50",
+      "budget_usd_est": 50.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "real",
+        "zhangjiayang6835-cyber/bounty-plaza"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-17T15:55:01Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 60,
+      "score_reasons": [
+        "+18 verified micro-budget ($50)",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $50，当前评论 1 条，初筛评分 60/100。",
+        "difficulty": "Easy",
+        "estimated_hours": "1-3h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "737582d23bf95abf",
+      "source": "v2ex",
+      "title": "北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。",
+      "url": "https://www.v2ex.com/t/1265522",
+      "summary": "北京做广告、ai 营销的朋友看过来。 有一家拿过结果的，ai 营销平台公司， 年底有 hc，后端开发 Java 广告归因方向；ai 营销方向 agent 研发 tech lead；ai 广告研发技术负责人。 本科以上学历，做过广告业务，归因、增长、ai。需要独立自主实现技术目标。学生思维不可取。 有兴趣的朋友欢迎随时联系。 15201197086 手机微信同号。 每天消息很多，miss 信息勿怪啊，多 call 我几下。 希望加好友后直击主题，我们高效些。",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T09:52:24+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 60,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+15 skill match (ai, agent, 微信)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "6e571d6db8a188ef",
+      "source": "github_bounty",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515",
+      "summary": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/73 ### 漏洞描述 / Description [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package coverage by statement count Bounty: $50 Language: Go Score: 118.8 Link: https://github.com/NoFxAiOS/nofx/issu",
+      "budget_text": "$50",
+      "budget_usd_est": 50.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "real",
+        "zhangjiayang6835-cyber/bounty-plaza"
+      ],
+      "comments_count": 2,
+      "created_at": "2026-12-17T15:55:02Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+18 verified micro-budget ($50)",
+        "+20 posted <24h ago",
+        "+12 low competition (2 comments)",
+        "+5 skill match (ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $50，当前评论 2 条，初筛评分 55/100。",
+        "difficulty": "Easy",
+        "estimated_hours": "1-3h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "b2bfe1481a2f6ee7",
+      "source": "github_bounty",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package coverage by statement count",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/73",
+      "summary": "Bounty: $50 Language: Go Score: 118.8 Link: https://github.com/NoFxAiOS/nofx/issues/1578 --- Comment `/claim` on this issue to claim it. Broker fee: 10%.",
+      "budget_text": "$50",
+      "budget_usd_est": 50.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "open",
+        "lang:go",
+        "digitopia376-sketch/bounty-board"
+      ],
+      "comments_count": 2,
+      "created_at": "2026-12-17T14:13:42Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+18 verified micro-budget ($50)",
+        "+20 posted <24h ago",
+        "+12 low competition (2 comments)",
+        "+5 skill match (ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $50，当前评论 2 条，初筛评分 55/100。",
+        "difficulty": "Easy",
+        "estimated_hours": "1-3h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package coverage by statement count` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "cce8ec916cb9a8bb",
+      "source": "github_bounty",
+      "title": "[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/12",
+      "summary": "### Terms By accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties). ### Upstream issue https://github.com/sidan-lab/vodka (upstream issue pending) ### Maintainer confirmation _No response_ ### Problem Proposed bounty. The [Mocktail API docs](https://",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "alwaystrueio/devx-bounties"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T09:22:14Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, api)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy",
+        "estimated_hours": "1-3h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "316405ad46b1de93",
+      "source": "v2ex",
+      "title": "招<远程>高级 Web 前端开发工程师（Nuxt 方向）",
+      "url": "https://www.v2ex.com/t/1264681",
+      "summary": "岗位：高级 Web 前端开发工程师（Nuxt 方向） 薪资：面议 [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端渲染吞吐量及",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-14T14:18:12+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (typescript, javascript, api, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招<远程>高级 Web 前端开发工程师（Nuxt 方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "3dd4452bca3ae847",
+      "source": "v2ex",
+      "title": "[北京五道口] AI 公司求运维 SRE",
+      "url": "https://www.v2ex.com/t/1265254",
+      "summary": "职位描述 1.负责公司阿里云、AWS 等公有云基础设施的日常管理、稳定性保障及持续优化，参与业务系统稳定性建设，通过自动化和工程化手段提升云资源管理效率与系统可靠性。 2.与研发团队协作，深入理解业务架构和核心链路，参与线上故障处理、稳定性治理及技术方案优化，保障业务系统稳定运行。 工作职责 1.负责公有云资源管理、容量规划、运行维护及成本优化，推动云资源规范化和自动化管理。 2.参与业务系统稳定性建设，完善监控告警、故障响应、风险识别及问题闭环机制。 3.使用 Python、Go 或 AI 辅助开发工具，推动日常运维工作的自动化和效率提升。 4.与研发团队协作，参与业务架构分析和技术方案评审，推动系统可靠性及运行效率优化。 职位要",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 2,
+      "created_at": "2026-12-16T10:12:55+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 54,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+12 low competition (2 comments)",
+        "+25 skill match (python, ai, agent, 自动化)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "a74da09e47c82df7",
+      "source": "v2ex",
+      "title": "寻找 AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）",
+      "url": "https://www.v2ex.com/t/1265385",
+      "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模型（可提供 ONNX / PyTorch）编译并运行在 NPU 上。模型对算力和内存有要求，芯片侧需至少 4MB 级别 SRAM（或等效内存）。 底层硬件与音频通路：PCBA 设计打样（小尺寸、带麦克风输入、音频输出、烧录接口），以及 I2S/",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T02:57:13+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 47,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "ae03c918a17f9a69",
+      "source": "v2ex",
+      "title": "招数值策划（18-35K）",
+      "url": "https://www.v2ex.com/t/1265716",
+      "summary": "我们是一个专注于游戏产品研发的团队，目前业务发展稳定，现招募一名中高级数值策划加入。本岗位支持全职远程办公，工作时间六天制，具体如下： [岗位名称] 中高级数值（20-35K） [岗位职责] 负责概率游戏的数值体系、公式和流程设计； 建立游戏数据结构、数学模型、数值框架及操作流程，并不断完善； 能够运用常用的数值设计与实现工具，进行有效的数值模拟和实践； 负责大型场景游戏中扑克、电子等游戏数学建模设计。 [任职要求] 本科及以上学历，数学相关专业，精通机率计算，了解统计方法； 有游戏数值策划经验，或担任过几率工程师等相关工作优先； 具备优秀的逻辑思维能力和数据分析能力，善于口头和文案等表达； 能以编程语言（Python、C++、Go",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-18T07:09:45+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 47,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (python, 远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "828c2619435a0150",
+      "source": "v2ex",
+      "title": "远程办公「客服质检专员」 Crypto 交易所线上工单客服质检",
+      "url": "https://www.v2ex.com/t/1265376",
+      "summary": "远程办公 欢迎自荐推荐 TG: @AriaWanax VX: Aurora_Wanax email: evelyn.hr@kcex.com 岗位要求： - 学历要求：大专及以上学历，专业不限。 - 工作经验：具备 2 年及以上客服相关工作经验，其中至少 1 年为专职客服质检经验。 - 英文能力：英文读写熟练，具备良好的口头沟通能力，能够独立审核英文客服对谈、理解业务流程，识别回复中的表达不当、理解偏差及答非所问等问题，并用英文撰写质检反馈。 - 质检能力：熟悉客服质检流程及评分标准，能够从业务准确性、问题解决情况、沟通表达、服务态度及流程执行等维度进行客观评价，明确说明扣分依据，并参与评分标准统一及质检申诉复核。 - 问题分析与改善",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T02:48:16+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 47,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "fc5793a61d851164",
+      "source": "v2ex",
+      "title": "远程线上办公（岗位长期稳定）\r\n高级 Web 前端开发工程师（Nuxt 方向）\r\n薪资范围 30-50k",
+      "url": "https://www.v2ex.com/t/1264692",
+      "summary": "远程 高级 Web 前端开发工程师（Nuxt 方向） 薪资范围 30-50k [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-14T15:30:06+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 47,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+12 low competition (1 comments)",
+        "+25 skill match (typescript, javascript, api, 远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "b8f3e4eb0cbec9d9",
+      "source": "eleduck",
+      "title": "远程兼职｜AutoCAD 二次开发（C#/.NET）｜先付费试手 800 元 / 5 天",
+      "url": "https://eleduck.com/posts/dDfpk8",
+      "summary": "我们做酒店设计和施工图（清域控股（苏州）有限公司），正在把图纸上的重复活做成插件：图签提取、目录生成、批量出图，最终目标是能直接生成施工图。 岗位：AutoCAD 二次开发（远程兼职，可长期合作） 要求 - 熟悉 AutoCAD 二次开发，C#/.NET 优先，AutoLISP 熟也行 - 做过图签、块属性、布局出图这类图纸处理的更好 - 每周能投入 10 小时左右，能长期配合 报酬 - 先做付费",
+      "budget_text": "¥800",
+      "budget_usd_est": 110.4,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "苏州",
+        "其他",
+        "线上兼职",
+        "企业直招"
+      ],
+      "comments_count": 27,
+      "created_at": "2026-12-16T12:26:06.600+08:00",
+      "fetched_at": "2026-12-18T09:27:57+00:00",
+      "score": 45,
+      "score_reasons": [
+        "+28 solid budget (¥800)",
+        "+12 posted <72h ago",
+        "-10 crowded (27 comments)",
+        "+15 skill match (远程, 兼职, 插件)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "e76380231d10884d",
+      "source": "eleduck",
+      "title": "【志愿者发布】招聘兼职/中国区销售助理",
+      "url": "https://eleduck.com/posts/2Lfxo7",
+      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "其他",
+        "企业直招",
+        "运营"
+      ],
+      "comments_count": 2,
+      "created_at": "2026-12-18T12:48:26.950+08:00",
+      "fetched_at": "2026-12-18T09:27:57+00:00",
+      "score": 42,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (2 comments)",
+        "+5 skill match (兼职)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "a20bd513ea3384f6",
+      "source": "github_bounty",
+      "title": "[Bounty] `native there` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6787",
+      "summary": "# [Bounty] `native there` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be wr",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "Ikalus1988/MisakaNet"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-17T13:56:19Z",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 42,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+5 skill match (ai)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "e4a2f5a7c17104b4",
+      "source": "v2ex",
+      "title": "招个前端 remote 有流式对话经验的",
+      "url": "https://www.v2ex.com/t/1264113",
+      "summary": "ai 开发工程师（前端/全栈通用） 1. 负责公司 PC、移动端 Web 产品及后台管理系统、AI 交互平台的前端开发、通用组件封装、功能迭代与日常维护，保障多终端兼容、页面加载性能与优质用户交互体验。 2. 基于 Vue3/React+TypeScript 技术栈搭建、迭代业务系统，落地前端工程化体系，熟练运用 Vite、Webpack、Monorepo、CI/CD 等工具，推进团队代码规范、自动化构建、项目性能优化与存量代码重构。 3. 对接后端开发、算法团队，完成 RESTful、GraphQL 接口联调；独立实现大模型流式对话、智能内容生成、向量检索、Function Calling、Agent 交互等 AI 核心前端逻辑，",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 5,
+      "created_at": "2026-12-12T06:56:43+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 40,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+5 moderate competition (5 comments)",
+        "+25 skill match (typescript, react, ai, agent)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "bee901d622dc0aa8",
+      "source": "eleduck",
+      "title": "【长期外包项目】英文商品资料采集、AI图片处理及数据库录入｜6000–11000元/月｜按件结算",
+      "url": "https://eleduck.com/posts/N0fnr1",
+      "summary": "一、关于我们 我们是一家位于加拿大多伦多的零售公司，拥有本地仓储及运营团队。因业务发展需要，现面向南京地区招募若干名远程兼职合作人员，负责商品信息整理、图片处理及内部数据库上传工作，希望建立长期、稳定的合作关系。 商品实物质检、拍照及功能测试均由加拿大团队完成，无需接触实物，全程通过电脑远程操作。 二、工作内容 根据加拿大团队提供的商品实拍图片及质检记录，核对商品品牌、型号、规格及相关信息；",
+      "budget_text": "¥11,000",
+      "budget_usd_est": 1518.0,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "外包零活",
+        "南京",
+        "运营"
+      ],
+      "comments_count": 53,
+      "created_at": "2026-12-07T10:31:27.435+08:00",
+      "fetched_at": "2026-12-18T09:27:57+00:00",
+      "score": 37,
+      "score_reasons": [
+        "+35 high explicit budget (¥11,000)",
+        "-8 stale (>7d)",
+        "-10 crowded (53 comments)",
+        "+20 skill match (ai, 外包, 远程, 兼职)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "413c4f04d41c12b0",
+      "source": "eleduck",
+      "title": "【远程兼职】Hanashi 日本达人招募 / 欧美用户增长｜试单100元＋提成，周结",
+      "url": "https://eleduck.com/posts/DjfyRl",
+      "summary": "你好，我是 Hanashi 的创始人 Isaac，目前在香港。 我们想让一个完全不会日语的人，也能跟日本人聊上半小时。两个人各说自己的语言，屏幕上会实时显示翻译字幕。有人想在出发前问问当地人京都怎么玩，也有人单纯想聊音乐、工作和生活。 我也在亲自做招募和推广。这次想找伙伴直接和我合作。比起发了多少条消息，我更看重你为什么选这个人、第一句话会怎么写。下面两个方向可以任选，也可以都申请。 7 天付费试",
+      "budget_text": "¥100",
+      "budget_usd_est": 13.8,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "外包零活",
+        "运营",
+        "跨境/出海"
+      ],
+      "comments_count": 5,
+      "created_at": "2026-12-17T00:32:01.515+08:00",
+      "fetched_at": "2026-12-18T09:27:57+00:00",
+      "score": 37,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+5 moderate competition (5 comments)",
+        "+15 skill match (外包, 远程, 兼职)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "7d48614a0895aa63",
+      "source": "eleduck",
+      "title": "寻找AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）深圳/远程",
+      "url": "https://eleduck.com/posts/b2fAQW",
+      "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "外包零活",
+        "AI工程师",
+        "深圳",
+        "AI/人工智能"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-17T11:06:28.045+08:00",
+      "fetched_at": "2026-12-18T09:27:57+00:00",
+      "score": 37,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+5 moderate competition (3 comments)",
+        "+15 skill match (ai, 外包, 远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "a08d83c330c0bd13",
+      "source": "v2ex",
+      "title": "纯远程工作招聘｜AI 安全工程师（全远程）",
+      "url": "https://www.v2ex.com/t/1263950",
+      "summary": "薪资：23K+ / 月，根据个人能力及工作经验具体面议。 公司及招聘背景 Webist 是一家软件开发公司。随着 AI 技术的快速发展，网络攻击手段日益多样化、智能化和自动化。过去一年，公司面临的网络攻击频率、复杂程度及攻击深度显著增加，对客户的资产安全、数据安全及业务稳定性构成了较大威胁。 因此，我们希望引入专业的网络安全人才，结合传统安全技术与 AI 工具，建立更加全面、主动、持续的安全防御体系。 岗位职责 代码安全审计： 利用 AI 及专业安全工具，对开发人员提交的代码进行审查，识别安全漏洞、业务逻辑缺陷及潜在资金风险。 系统架构安全分析： 对客户的系统架构、网络拓扑、服务通信、权限体系及数据存储进行全面安全评估。 云服务器安",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-11T08:35:59+00:00",
+      "fetched_at": "2026-12-18T09:27:56+00:00",
+      "score": 37,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "-8 stale (>7d)",
+        "+20 zero comments (early mover)",
+        "+20 skill match (ai, agent, 远程, 自动化)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "76f9d89e289b83ab",
+      "source": "eleduck",
+      "title": "【Unity AR 空间锚定与3D特效开发｜技术合伙人招募｜远程】",
+      "url": "https://eleduck.com/posts/yGfZza",
+      "summary": "一、项目介绍 我们正在推进一个面向澳大利亚教育市场的 AR 互动教学项目，通过 Unity AR 技术，将火焰、烟雾、水流、电力故障等3D视觉特效叠加到真实的模型上，实现虚拟特效与实体场景的互动。 项目已有一定开发基础，CMS 管理系统已完成并通过测试，目前重点是完善 Unity AR 空间定位、特效呈现及系统联动。 二、主要开发内容 AR 空间锚定：将3D特效准确固定在实体建筑的指定位置，确保",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "全职远程",
+        "企业直招",
+        "开发",
+        "海外"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-18T07:43:25.209+08:00",
+      "fetched_at": "2026-12-18T09:27:57+00:00",
+      "score": 35,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+5 skill match (远程)"
+      ],
+      "ai_triage": null
+    }
+  ]
+}

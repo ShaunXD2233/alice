@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alice Radar — 远程外包 &amp; 美元开源赏金实时雷达</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1 id="site-title">Alice Radar</h1>
+          <p id="site-tagline">远程外包 &amp; 美元开源赏金实时雷达 · Zero-Cost AI Triage</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a href="#monetization" class="btn btn-primary btn-sm">开通 VIP 秒级推送</a>
+        <button id="theme-toggle" class="btn btn-ghost btn-sm" type="button" aria-label="切换明暗主题">
+          浅色模式
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Summary Bar -->
+    <section class="kpi-grid" aria-label="核心指标">
+      <article class="kpi-card">
+        <span class="kpi-label">精选机会数</span>
+        <strong class="kpi-value" id="kpi-total">--</strong>
+        <span class="kpi-sub" id="kpi-sources">多源自动去重聚合</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">高胜率精选 (&ge;60分)</span>
+        <strong class="kpi-value accent" id="kpi-high">--</strong>
+        <span class="kpi-sub">已过 Layer 0 + AI 预研</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">活跃估值赏金池</span>
+        <strong class="kpi-value" id="kpi-pool">--</strong>
+        <span class="kpi-sub">含 GitHub 美元赏金 &amp; 外包预算</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">最近自动巡检</span>
+        <strong class="kpi-value kpi-time" id="kpi-updated">--</strong>
+        <span class="kpi-sub">GitHub Actions 每 2 小时自动刷新</span>
+      </article>
+    </section>
+
+    <!-- File:// notice or runtime error banner -->
+    <div id="feed-alert" class="alert-banner hidden" role="status"></div>
+
+    <!-- Filter Controls -->
+    <section class="controls" aria-label="筛选与搜索">
+      <div class="source-tabs" id="source-tabs" role="tablist">
+        <button class="tab active" data-source="all" type="button">全部渠道</button>
+        <button class="tab" data-source="github_bounty" type="button">GitHub 美元赏金</button>
+        <button class="tab" data-source="v2ex" type="button">V2EX 远程/外包</button>
+        <button class="tab" data-source="eleduck" type="button">电鸭社区</button>
+        <button class="tab" data-source="reddit_forhire" type="button">Reddit Hiring</button>
+      </div>
+
+      <div class="filter-row">
+        <div class="pill-group" aria-label="最低评分筛选">
+          <span class="filter-label">最低评分:</span>
+          <button class="pill active" data-min-score="0" type="button">全部</button>
+          <button class="pill" data-min-score="60" type="button">60+ 精选</button>
+          <button class="pill" data-min-score="75" type="button">75+ 必看</button>
+        </div>
+
+        <div class="search-sort">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="搜索关键词（如 python, cloudflare, 爬虫, mcp）..."
+            aria-label="搜索关键词"
+          />
+          <select id="sort-select" aria-label="排序方式">
+            <option value="score">按胜率评分排序</option>
+            <option value="budget">按预算金额排序</option>
+            <option value="newest">按最新发布排序</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opportunities Feed -->
+    <section id="feed-list" class="feed-list" aria-live="polite"></section>
+
+    <!-- Route 3 & Route 4 Monetization Conversion Sections -->
+    <section id="monetization" class="monetization-section">
+      <div class="section-head">
+        <h2>更快拿到高薪单 &amp; 拥有自己的自动化情报雷达</h2>
+        <p>免费版网页展示延迟缓存数据；解锁实时微信推送或直接买走全套源码部署赚钱。</p>
+      </div>
+
+      <div class="offer-grid">
+        <article class="offer-card featured">
+          <span class="offer-badge">Route 3 · VIP 实时情报</span>
+          <h3>微信 / 飞书秒级推送会员</h3>
+          <p class="offer-desc">
+            热门美元赏金和低竞争外包往往在发出后 1 小时内被抢走。VIP 享全量无延迟推送 + AI 拆解好的可直接发送自荐/PR方案。
+          </p>
+          <ul class="offer-list">
+            <li>GitHub / V2EX / 电鸭 / Reddit 高分单第一时间微信直达</li>
+            <li>附带 AI 预研工时评估、避坑提示与中英文报价话术</li>
+            <li>支持微信支付 / 爱发电（¥29/月）或 Gumroad（$6/月）</li>
+          </ul>
+          <div class="offer-actions">
+            <a id="vip-cn-link" href="#wechat-pay-modal" data-open-qr="vip" class="btn btn-primary">
+              微信扫码开通 VIP
+            </a>
+            <a id="vip-global-link" href="https://github.com/ShaunXD2233/alice/issues/new?title=VIP%20Subscription%20(Global)" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              海外咨询 / 预约
+            </a>
+          </div>
+        </article>
+
+        <article class="offer-card">
+          <span class="offer-badge">Route 4 · 数字商品源码包</span>
+          <h3>同款 0 成本自动化雷达源码模板</h3>
+          <p class="offer-desc">
+            零外部依赖 Python 3.12 + GitHub Actions + Cloudflare Workers AI 免费层路由。10 分钟 Fork 即可自己跑通，也可二开卖给垂直行业客户。
+          </p>
+          <ul class="offer-list">
+            <li>含多源采集器、0-Token 规则评分器、多模型降级路由</li>
+            <li>含企业微信/Server酱/飞书/TG 推送与静态展示站</li>
+            <li>附中英文上架文案与 10 分钟买家部署手册</li>
+          </ul>
+          <div class="offer-actions">
+            <a id="template-link" href="#wechat-pay-modal" data-open-qr="template" class="btn btn-outline">
+              微信扫码获取源码模板
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <aside class="service-banner">
+        <div>
+          <h3>需要定制企业级 AI 自动化脚本 / 爬虫监控 / Cloudflare 全栈外包？</h3>
+          <p>
+            基于这套轻量化架构，48 小时内可交付高性价比自动化工作流、数据看板或私域情报机器人。
+          </p>
+        </div>
+        <div class="service-contact">
+          <code id="wechat-contact">扫码付款备注邮箱或 GitHub ID · GitHub Issue 极速对接</code>
+          <button id="open-qr-btn" class="btn btn-primary btn-sm" type="button" data-open-qr="freelance">
+            微信扫码 / GitHub 预约
+          </button>
+          <a id="service-issue-link" href="https://github.com/ShaunXD2233/alice/issues/new?title=%5B%E5%92%A8%E8%AF%A2%2F%E6%A0%B8%E9%94%80%5D%20Alice%20Radar" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            直接提 Issue
+          </a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      Alice Radar · Zero-Fixed-Cost Stack (Python Stdlib + GitHub Actions + Cloudflare Workers AI + Static Web)
+    </p>
+  </footer>
+
+  <!-- WeChat Pay QR Modal -->
+  <div id="wechat-pay-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-card">
+      <button id="modal-close-btn" class="modal-close" type="button" aria-label="关闭弹窗">&times;</button>
+      <span class="offer-badge">微信扫码直付 · 0 手续费</span>
+      <h3 id="qr-modal-title">Alice Radar 微信扫码订阅 / 获取源码</h3>
+      <p class="modal-desc">
+        扫码付款时请务必<strong>备注你的接收邮箱或 GitHub ID</strong>，付款后点击下方按钮提交核销 Issue，通常当天内自动开通或发货。
+      </p>
+      <div class="qr-frame">
+        <img id="qr-img" class="qr-image" src="./assets/wechat-pay.jpg" alt="微信收款码" />
+      </div>
+      <div class="modal-pricing">
+        <span>VIP 实时推送 <strong>¥29/月</strong></span>
+        <span>源码模板 <strong>¥39</strong></span>
+        <span>全配版 <strong>¥99</strong></span>
+        <span>外包定制 <strong>面议</strong></span>
+      </div>
+      <div class="modal-actions">
+        <a id="qr-fulfill-link" href="https://github.com/ShaunXD2233/alice/issues/new?title=%5B%E4%BB%98%E6%AC%BE%E6%A0%B8%E9%94%80%5D%20Alice%20Radar" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          已付款，提交核销 / 联系 Issue
+        </a>
+        <button class="btn btn-outline" type="button" data-close-modal="true">
+          稍后再说
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
