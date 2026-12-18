@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-18T09:54:45+00:00"
+    "generated_at": "2026-12-18T16:13:22+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -20,16 +20,16 @@
     "high_score_count": 4,
     "estimated_pool_usd": 2105.2,
     "source_breakdown": {
-      "eleduck": 8,
-      "v2ex": 12,
-      "github_bounty": 2,
-      "remoteok": 8
+      "eleduck": 9,
+      "v2ex": 13,
+      "github_bounty": 3,
+      "remoteok": 5
     },
-    "updated_utc": "2026-12-18T09:54:45+00:00",
-    "updated_cst": "2026-12-18 17:54 CST",
-    "last_run_fetched": 47,
-    "last_run_new": 47,
-    "last_run_triaged": 7
+    "updated_utc": "2026-12-18T16:13:22+00:00",
+    "updated_cst": "2026-12-19 00:13 CST",
+    "last_run_fetched": 49,
+    "last_run_new": 6,
+    "last_run_triaged": 1
   },
   "items": [
     {
@@ -51,7 +51,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T16:24:21.788+08:00",
-      "fetched_at": "2026-12-18T09:54:43+00:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
       "score": 68,
       "score_reasons": [
         "+18 verified micro-budget ($75)",
@@ -71,44 +71,6 @@
       }
     },
     {
-      "id": "b56a2ace68553585",
-      "source": "eleduck",
-      "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
-      "url": "https://eleduck.com/posts/W9fpYR",
-      "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
-      "budget_text": "¥1,000",
-      "budget_usd_est": 138.0,
-      "currency": "CNY",
-      "tags": [
-        "eleduck",
-        "remote",
-        "企业直招",
-        "设计",
-        "内容/媒体",
-        "全职远程"
-      ],
-      "comments_count": 1,
-      "created_at": "2026-12-18T04:15:06.558+08:00",
-      "fetched_at": "2026-12-18T09:54:43+00:00",
-      "score": 65,
-      "score_reasons": [
-        "+28 solid budget (¥1,000)",
-        "+20 posted <24h ago",
-        "+12 low competition (1 comments)",
-        "+5 skill match (远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "bd1bec65b3d491f4",
       "source": "v2ex",
       "title": "远程 AI 效能工程师",
@@ -123,7 +85,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T04:29:42+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -157,7 +119,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -173,6 +135,78 @@
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "9a22da5b4c302749",
+      "source": "v2ex",
+      "title": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
+      "url": "https://www.v2ex.com/t/1265829",
+      "summary": "帮朋友发一个内推, 简历直接给面试官 坐标：深圳留仙洞 公司：Momcozy 路特创新 岗位：P5-P6 DBA 岗，onsite 不支持远程 简历发：aXRrY2MyMDE1QG91dGxvb2suY29t 邮箱主题：{姓名}-{Momcozy DBA}-{手机号码} 下面是 JD 内容： ``` # 中高级数据库工程师（DBA） ### 岗位职责 1. 负责 MySQL、MongoDB、PostgreSQL、Redis、Elasticsearch（ES）等数据库的日常运维及稳定性保障。 2. 负责数据库性能优化、慢查询治理、SQL 审核及索引优化。 3. 负责数据库高可用建设、备份恢复、容灾演练及容量规划。 4. 负责数据库迁移",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T14:43:41+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "score": 60,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+15 skill match (python, 远程, 自动化)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "b56a2ace68553585",
+      "source": "eleduck",
+      "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
+      "url": "https://eleduck.com/posts/W9fpYR",
+      "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
+      "budget_text": "¥1,000",
+      "budget_usd_est": 138.0,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "设计",
+        "内容/媒体",
+        "全职远程"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-18T04:15:06.558+08:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "score": 58,
+      "score_reasons": [
+        "+28 solid budget (¥1,000)",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+5 skill match (远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
         "provider": "rule-fallback"
       }
     },
@@ -193,7 +227,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-18T09:54:37+00:00",
+      "fetched_at": "2026-12-18T16:13:17+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -229,7 +263,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-18T09:54:41+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -263,7 +297,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -297,7 +331,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-16T10:12:55+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 54,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -322,7 +356,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -348,7 +382,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-18T09:54:41+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -374,7 +408,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-18T09:54:41+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -399,7 +433,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:57:13+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -424,7 +458,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-18T07:09:45+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -449,7 +483,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -474,42 +508,13 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+5 posted <7d ago",
         "+12 low competition (1 comments)",
         "+25 skill match (typescript, javascript, api, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "df0860a6befdf20d",
-      "source": "remoteok",
-      "title": "Staff Engineer AI Native Commerce @ Reign",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-      "summary": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own terms. We set out to build the \"Shopify o",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "marketing",
-        "ops",
-        "engineer",
-        "ecommerce"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-15T16:00:22+00:00",
-      "fetched_at": "2026-12-18T09:54:41+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, agent)"
       ],
       "ai_triage": null
     },
@@ -530,44 +535,44 @@
         "线上兼职",
         "企业直招"
       ],
-      "comments_count": 27,
+      "comments_count": 30,
       "created_at": "2026-12-16T12:26:06.600+08:00",
-      "fetched_at": "2026-12-18T09:54:43+00:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
       "score": 45,
       "score_reasons": [
         "+28 solid budget (¥800)",
         "+12 posted <72h ago",
-        "-10 crowded (27 comments)",
+        "-10 crowded (30 comments)",
         "+15 skill match (远程, 兼职, 插件)"
       ],
       "ai_triage": null
     },
     {
-      "id": "e76380231d10884d",
+      "id": "5aba9d111514662a",
       "source": "eleduck",
-      "title": "【志愿者发布】招聘兼职/中国区销售助理",
-      "url": "https://eleduck.com/posts/2Lfxo7",
-      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
+      "title": "寻找长期技术合伙人｜SEO优化、网络安全、软件开发｜前期资金支持＋项目分红",
+      "url": "https://eleduck.com/posts/QZfjy7",
+      "summary": "【项目介绍】 目前正在开展互联网技术服务相关项目，主要涉及SEO优化、网站开发、网络安全及流量数据分析等方向，希望结识几位技术能力过硬、有创业想法的朋友，共同发展。 【招募方向】 SEO优化及搜索引擎研究 网络安全及授权安全测试 PHP、Python、Java等开发 网站建设及服务器运维 数据分析及自动化开发 擅长其中一个方向即可。 【合作模式】 本人负责市场拓展、商务洽谈、运",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
         "eleduck",
         "remote",
-        "线上兼职",
-        "其他",
-        "企业直招",
-        "运营"
+        "线下兼职",
+        "组队合伙",
+        "开发",
+        "其他"
       ],
-      "comments_count": 2,
-      "created_at": "2026-12-18T12:48:26.950+08:00",
-      "fetched_at": "2026-12-18T09:54:43+00:00",
-      "score": 42,
+      "comments_count": 5,
+      "created_at": "2026-12-18T20:39:03.393+08:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
-        "+12 low competition (2 comments)",
-        "+5 skill match (兼职)"
+        "+5 moderate competition (5 comments)",
+        "+15 skill match (python, 兼职, 自动化)"
       ],
       "ai_triage": null
     },
@@ -587,7 +592,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T08:40:07+00:00",
-      "fetched_at": "2026-12-18T09:54:41+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 42,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -612,13 +617,67 @@
       ],
       "comments_count": 5,
       "created_at": "2026-12-12T06:56:43+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+5 posted <7d ago",
         "+5 moderate competition (5 comments)",
         "+25 skill match (typescript, react, ai, agent)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "df0860a6befdf20d",
+      "source": "remoteok",
+      "title": "Staff Engineer AI Native Commerce @ Reign",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+      "summary": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own terms. We set out to build the \"Shopify o",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "marketing",
+        "ops",
+        "engineer",
+        "ecommerce"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-15T16:00:22+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "score": 40,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, agent)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "4a8c6bd428f58f25",
+      "source": "v2ex",
+      "title": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推",
+      "url": "https://www.v2ex.com/t/1265782",
+      "summary": "我来帮几个团队捞简历：简历直达用人部门，流程进度我帮你盯。 公司是做什么的 地瓜机器人（ D-Robotics ），2024 年从地平线（ Horizon Robotics ）拆分独立，做机器人「母生态」：给机器人行业提供芯片、底层系统软件和开发者套件（ RDK 系列），思路是做机器人产业的基础设施 400+ 人，base 北京为主，上海 / 深圳 / 西安/南京都有团队 正处在芯片量产和开发者生态扩张的阶段，这批岗位都是公司重点急招，流程走得快 热招岗位（ 多个方向，工程师到总监职级都有需求，高级别尤其急） 本次主推：AI Infra / 云平台方向 8 岗（全部 base 北京，社招） 1. AI Infra 交付解决方案架构师",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-18T10:01:11+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
+      "score": 40,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+10 skill match (ai, bot)"
       ],
       "ai_triage": null
     },
@@ -639,13 +698,41 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T09:22:14Z",
-      "fetched_at": "2026-12-18T09:54:38+00:00",
+      "fetched_at": "2026-12-18T16:13:18+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
         "+10 skill match (ai, api)",
+        "-15 unverified bounty repo"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "9db84cfb36b1bd88",
+      "source": "github_bounty",
+      "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
+      "summary": "# [Bounty] `native path supported there` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answ",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "bounty",
+        "Ikalus1988/MisakaNet"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T13:29:06Z",
+      "fetched_at": "2026-12-18T16:13:18+00:00",
+      "score": 40,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, agent)",
         "-15 unverified bounty repo"
       ],
       "ai_triage": null
@@ -669,7 +756,7 @@
       ],
       "comments_count": 53,
       "created_at": "2026-12-07T10:31:27.435+08:00",
-      "fetched_at": "2026-12-18T09:54:43+00:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
       "score": 37,
       "score_reasons": [
         "+35 high explicit budget (¥11,000)",
@@ -698,7 +785,7 @@
       ],
       "comments_count": 5,
       "created_at": "2026-12-17T00:32:01.515+08:00",
-      "fetched_at": "2026-12-18T09:54:43+00:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -727,7 +814,7 @@
       ],
       "comments_count": 3,
       "created_at": "2026-12-17T11:06:28.045+08:00",
-      "fetched_at": "2026-12-18T09:54:43+00:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -752,13 +839,42 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-11T08:35:59+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
+      "fetched_at": "2026-12-18T16:13:19+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "-8 stale (>7d)",
         "+20 zero comments (early mover)",
         "+20 skill match (ai, agent, 远程, 自动化)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "e76380231d10884d",
+      "source": "eleduck",
+      "title": "【志愿者发布】招聘兼职/中国区销售助理",
+      "url": "https://eleduck.com/posts/2Lfxo7",
+      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "其他",
+        "企业直招",
+        "运营"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-18T12:48:26.950+08:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "score": 35,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+5 skill match (兼职)"
       ],
       "ai_triage": null
     },
@@ -781,116 +897,13 @@
       ],
       "comments_count": 3,
       "created_at": "2026-12-18T07:43:25.209+08:00",
-      "fetched_at": "2026-12-18T09:54:43+00:00",
+      "fetched_at": "2026-12-18T16:13:22+00:00",
       "score": 35,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+5 moderate competition (3 comments)",
         "+5 skill match (远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "fd95f6e93f18f5b9",
-      "source": "remoteok",
-      "title": "Senior Forward Deployed Engineer, Post-Training @ NVIDIA",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
-      "summary": "Do you want to help the world build custom AI? We're hiring a Senior Forward Deployed Engineer to drive technical engagement with partners and customers across NVIDIA's open model portfolio, including NVIDIA Nemotron and NVIDIA Cosmos. The mission is to turn open models into production-ready AI tuned to a specific doma",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-15T08:20:21+00:00",
-      "fetched_at": "2026-12-18T09:54:41+00:00",
-      "score": 35,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "364f633c6f24b061",
-      "source": "remoteok",
-      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem @ GitLab",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust G",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-14T00:00:09+00:00",
-      "fetched_at": "2026-12-18T09:54:41+00:00",
-      "score": 35,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "34e41faef187c240",
-      "source": "remoteok",
-      "title": "Senior IT Systems Engineer @ Pantheon Systems, Inc",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
-      "summary": "About Pantheon Pantheon brings together exceptional builders who take ownership, drive meaningful impact, and shape whatâs next for the web. We help professionals create, run, and evolve the sites that matter across teams and frameworks through our WebOps operating model. Our governed platform is built for AI-era spe",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-13T00:40:09+00:00",
-      "fetched_at": "2026-12-18T09:54:41+00:00",
-      "score": 35,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "9722785fed7770e2",
-      "source": "v2ex",
-      "title": "武汉招聘｜我们团队 100% AI Coding，寻找真正懂产品、能独立交付的工程师",
-      "url": "https://www.v2ex.com/t/1265202",
-      "summary": "大家好，我们是武汉锂钠氪锶科技有限公司，一家成立于 2019 年的科技公司，目前在武汉光谷。 下个月要开始放**15 天的春节假期**了，在放假前我们想招一位有独立项目交付能力的**应用交付工程师**（简历邮箱：**hr@linakesi.com**） **一、我们在做什么** “懒猫微服”是锂钠氪锶旗下主打品牌，致力于做高端的家庭 AI 私有云。公司一直秉承“科技改变生活，创新提高生产力”的理念来研发产品。我们希望通过技术，让用户拥有更自由、更安全、更智能的数字生活。请点击[产品网站](https://lazycat.cloud) **二、我们需要什么样的伙伴** **应用交付工程师** 1、3 年以上古法编程经验，经历过公司或个",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 2,
-      "created_at": "2026-12-16T07:54:45+00:00",
-      "fetched_at": "2026-12-18T09:54:42+00:00",
-      "score": 34,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+12 low competition (2 comments)",
-        "+5 skill match (ai)"
       ],
       "ai_triage": null
     }
