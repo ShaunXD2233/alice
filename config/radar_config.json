@@ -71,6 +71,7 @@
   "monetization": {
     "site_title": "Alice Radar",
     "site_tagline": "远程外包 & 美元开源赏金实时雷达 · Zero-Cost AI Triage",
+    "site_url": "https://alice.crshaon01.workers.dev/",
     "wechat_contact_placeholder": "扫码付款备注邮箱或 GitHub ID · GitHub Issue 极速对接",
     "contact_url": "https://github.com/ShaunXD2233/alice/issues/new?title=%5B%E5%92%A8%E8%AF%A2%2F%E6%A0%B8%E9%94%80%5D%20Alice%20Radar",
     "wechat_pay_qr": "./assets/wechat-pay.jpg",

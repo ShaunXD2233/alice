@@ -152,6 +152,16 @@ class TestV11SourceFilters(unittest.TestCase):
         rok_payload = [
             {"legal": "RemoteOK API notice"},
             {
+                "position": "Senior Deal Desk Manager",
+                "company": "ClickHouse",
+                "location": "(US)",
+                "url": "https://remoteok.com/remote-jobs/99999",
+                "description": "<p>Deal desk revenue ops role.</p>",
+                "salary_min": 150000,
+                "salary_max": 200000,
+                "tags": ["sales", "ops"],
+            },
+            {
                 "position": "Senior Python AI Automation Engineer",
                 "company": "AcmeAI",
                 "url": "https://remoteok.com/remote-jobs/12345",
@@ -166,6 +176,7 @@ class TestV11SourceFilters(unittest.TestCase):
         self.assertEqual(len(rok_items), 1)
         self.assertEqual(rok_items[0].source, "remoteok")
         self.assertEqual(rok_items[0].budget_text, "$96,000-$120,000/yr")
+        self.assertEqual(rok_items[0].budget_usd_est, 0.0)
 
         hn_hits = [
             {

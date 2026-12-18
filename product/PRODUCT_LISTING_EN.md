@@ -1,7 +1,7 @@
 # Global Digital Product Listing (Gumroad / X / Indie Hackers)
 
 > Designed for instant USD revenue settled to a Hong Kong bank account via Gumroad.
-> - Live demo URL placeholder: `[替换为你刚部署的 Cloudflare Pages / Vercel 网址]`
+> - Live demo URL: `https://alice.crshaon01.workers.dev/`
 > - Repo / fulfillment link: `https://github.com/ShaunXD2233/alice`
 
 ---
@@ -48,4 +48,4 @@ Most "autonomous AI agents" burn API credits in infinite loops and return $0.
 > Instead of letting an LLM burn tokens looping 24/7, it uses deterministic rules to filter out 90% of noise first, and only uses free-tier AI on high-value GitHub bounties & `[Hiring]` leads before pinging my phone with a ready-to-send pitch.
 >
 > Zero VPS. Zero npm dependencies. Live dashboard on Cloudflare Pages.
-> Grab the template or try the live feed here: `[替换为你刚部署的 Cloudflare Pages / Vercel 网址]` (Repo: `https://github.com/ShaunXD2233/alice`)
+> Grab the template or try the live feed here: https://alice.crshaon01.workers.dev/ (Repo: `https://github.com/ShaunXD2233/alice`)

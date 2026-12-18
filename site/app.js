@@ -35,7 +35,8 @@
   };
 
   function escapeHtml(str) {
-    return String(str || "")
+    const text = str === null || str === undefined ? "" : String(str);
+    return text
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")

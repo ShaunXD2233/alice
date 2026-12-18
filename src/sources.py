@@ -33,6 +33,21 @@ _RMB_PATTERNS = [
 
 _MIRRORED_REPO_ISSUE_RE = re.compile(r"[a-z0-9_-]+/[a-z0-9_.-]+#\d+", re.IGNORECASE)
 
+_REMOTEOK_DEV_TITLE_RE = re.compile(
+    r"\b(?:engineer|developer|dev|full[\s-]?stack|fullstack|frontend|backend|"
+    r"python|typescript|javascript|node(?:\.js)?|react|ai|ml|llm|data|"
+    r"automation|devops|sre|architect|software|contract|freelance|bot|"
+    r"scraper|web3|rust|go|golang|mobile|ios|android|qa|sde)\b",
+    re.IGNORECASE,
+)
+
+_REMOTEOK_EXCLUDE_TITLE_RE = re.compile(
+    r"(?:\bdeal\s+desk\b|\baccount\s+executive\b|\bsales\b|\brecruiter\b|"
+    r"\btalent\b|\bhr\b|\bmarketing\b|\blegal\b|\bcounsel\b|\bfinance\b|"
+    r"\baccounting\b|\bcustomer\s+success\b|\(us\)|\bus\s+only\b|\busa\s+only\b)",
+    re.IGNORECASE,
+)
+
 
 def _clean_text(text: str, max_len: int = 1200) -> str:
     """Strip HTML tags and normalize whitespace."""
@@ -238,10 +253,9 @@ def parse_remoteok_payload(
     items: list[dict[str, Any]],
     config: dict[str, Any] | None = None,
 ) -> list[Opportunity]:
-    """Parse RemoteOK JSON API payload into Opportunity objects."""
+    """Parse RemoteOK JSON API payload into tech/dev/AI Opportunity objects."""
     cfg = config or {}
     neg_kws = cfg.get("negative_keywords", [])
-    pref_kws = [str(k).lower() for k in cfg.get("preferred_keywords", [])]
     results: list[Opportunity] = []
 
     for item in items:
@@ -255,23 +269,26 @@ def parse_remoteok_payload(
         company = str(item.get("company", "") or "").strip()
         desc = str(item.get("description", "") or "")
         tags_raw = [str(t) for t in (item.get("tags", []) or []) if t]
+        location = str(item.get("location", "") or "").strip()
+        title_and_loc = f"{position} {location}"
+
+        if _REMOTEOK_EXCLUDE_TITLE_RE.search(title_and_loc):
+            continue
+        if not _REMOTEOK_DEV_TITLE_RE.search(position):
+            continue
+
         combined = f"{position} {company} {' '.join(tags_raw)} {desc}"
         if _contains_negative(combined, neg_kws):
             continue
 
         salary_min = float(item.get("salary_min") or 0)
         salary_max = float(item.get("salary_max") or 0)
-        lowered = combined.lower()
-        has_pref_match = any(kw in lowered for kw in pref_kws) if pref_kws else True
-        if not has_pref_match and salary_min <= 0 and salary_max <= 0:
-            continue
-
         if salary_max > 0 or salary_min > 0:
             low = int(salary_min or salary_max)
             high = int(salary_max or salary_min)
             budget_text = f"${low:,}-${high:,}/yr" if high > low else f"${high:,}/yr"
-            # Convert annual comp estimate to conservative project/monthly anchor for ranking
-            budget_usd = round(max(100.0, high / 12.0), 2) if high >= 12000 else float(high)
+            # Do not inflate cash bounty/project pool with annual full-time salaries
+            budget_usd = 0.0
         else:
             budget_text, budget_usd, _ = extract_budget(desc[:800])
 

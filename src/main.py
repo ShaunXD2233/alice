@@ -104,7 +104,13 @@ def run_pipeline(
         },
     )
     save_json_file(site_data_dir / "public_feed.json", feed_payload)
-    write_digest_markdown(reports_dir / "latest_digest.md", archive, feed_payload["stats"])
+    site_url = str(config.get("monetization", {}).get("site_url", "") or "").strip()
+    write_digest_markdown(
+        reports_dir / "latest_digest.md",
+        archive,
+        feed_payload["stats"],
+        site_url=site_url,
+    )
 
     summary = {
         "fetched": len(fetched),

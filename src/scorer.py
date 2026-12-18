@@ -51,6 +51,9 @@ def score_opportunity(
     elif opp.budget_usd_est >= 30:
         score += 18
         reasons.append(f"+18 verified micro-budget ({opp.budget_text})")
+    elif "/yr" in opp.budget_text:
+        score += 18
+        reasons.append(f"+18 explicit remote salary ({opp.budget_text})")
     else:
         score += 5
         reasons.append("+5 budget negotiable/unspecified")

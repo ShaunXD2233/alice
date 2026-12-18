@@ -1,7 +1,7 @@
 # 国内平台商品上架文案（闲鱼 / 小红书 / 爱发电）
 
 > 使用方法：直接复制下面的标题、正文和定价阶梯上架，配 3 张截图（雷达网页暗色看板、微信/飞书推送截图、GitHub Actions 绿色定时运行截图）。
-> - 在线演示站占位：`[替换为你刚部署的 Cloudflare Pages / Vercel 网址]`
+> - 在线演示站：`https://alice.crshaon01.workers.dev/`
 > - 开源仓库/售后核销地址：`https://github.com/ShaunXD2233/alice`
 
 ---

@@ -152,6 +152,7 @@ def write_digest_markdown(
     report_path: Path,
     opportunities: list[Opportunity],
     stats: dict[str, Any],
+    site_url: str = "",
 ) -> None:
     """Write a clean Markdown digest report for human action or newsletter distribution."""
     report_path.parent.mkdir(parents=True, exist_ok=True)
@@ -160,10 +161,10 @@ def write_digest_markdown(
         "",
         f"- 更新时间: `{stats.get('updated_cst', '')}` (`{stats.get('updated_utc', '')}`)",
         f"- 精选条数: **{stats.get('total_items', 0)}** | 高胜率机会(>=60分): **{stats.get('high_score_count', 0)}** | 估值资金池: **${stats.get('estimated_pool_usd', 0):,.2f}**",
-        "",
-        "---",
-        "",
     ]
+    if site_url:
+        lines.append(f"- 在线实时看板: {site_url}")
+    lines.extend(["", "---", ""])
 
     top = sorted(opportunities, key=lambda o: (o.score, o.budget_usd_est), reverse=True)[:15]
     for idx, opp in enumerate(top, start=1):
