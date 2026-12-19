@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-19T01:14:21+00:00"
+    "generated_at": "2026-12-19T07:49:10+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -18,17 +18,17 @@
   "stats": {
     "total_items": 30,
     "high_score_count": 4,
-    "estimated_pool_usd": 2105.2,
+    "estimated_pool_usd": 2091.4,
     "source_breakdown": {
-      "v2ex": 13,
-      "eleduck": 9,
+      "v2ex": 12,
+      "eleduck": 6,
       "github_bounty": 3,
-      "remoteok": 5
+      "remoteok": 9
     },
-    "updated_utc": "2026-12-19T01:14:21+00:00",
-    "updated_cst": "2026-12-19 09:14 CST",
-    "last_run_fetched": 47,
-    "last_run_new": 2,
+    "updated_utc": "2026-12-19T07:49:10+00:00",
+    "updated_cst": "2026-12-19 15:49 CST",
+    "last_run_fetched": 51,
+    "last_run_new": 5,
     "last_run_triaged": 0
   },
   "items": [
@@ -47,7 +47,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T04:29:42+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -81,7 +81,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -119,7 +119,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-18T16:24:21.788+08:00",
-      "fetched_at": "2026-12-19T01:14:21+00:00",
+      "fetched_at": "2026-12-19T07:49:10+00:00",
       "score": 60,
       "score_reasons": [
         "+18 verified micro-budget ($75)",
@@ -153,7 +153,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 60,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -189,7 +189,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-19T01:14:17+00:00",
+      "fetched_at": "2026-12-19T07:49:05+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -225,7 +225,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -259,7 +259,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -293,7 +293,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-16T10:12:55+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 54,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -318,7 +318,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -344,7 +344,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -370,7 +370,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -379,44 +379,6 @@
         "+15 skill match (react, ai, agent)"
       ],
       "ai_triage": null
-    },
-    {
-      "id": "b56a2ace68553585",
-      "source": "eleduck",
-      "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
-      "url": "https://eleduck.com/posts/W9fpYR",
-      "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
-      "budget_text": "¥1,000",
-      "budget_usd_est": 138.0,
-      "currency": "CNY",
-      "tags": [
-        "eleduck",
-        "remote",
-        "企业直招",
-        "设计",
-        "内容/媒体",
-        "全职远程"
-      ],
-      "comments_count": 5,
-      "created_at": "2026-12-18T04:15:06.558+08:00",
-      "fetched_at": "2026-12-19T01:14:21+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+28 solid budget (¥1,000)",
-        "+12 posted <72h ago",
-        "+5 moderate competition (5 comments)",
-        "+5 skill match (远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
     },
     {
       "id": "a74da09e47c82df7",
@@ -433,38 +395,13 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:57:13+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+12 posted <72h ago",
         "+20 zero comments (early mover)",
         "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "ae03c918a17f9a69",
-      "source": "v2ex",
-      "title": "招数值策划（18-35K）",
-      "url": "https://www.v2ex.com/t/1265716",
-      "summary": "我们是一个专注于游戏产品研发的团队，目前业务发展稳定，现招募一名中高级数值策划加入。本岗位支持全职远程办公，工作时间六天制，具体如下： [岗位名称] 中高级数值（20-35K） [岗位职责] 负责概率游戏的数值体系、公式和流程设计； 建立游戏数据结构、数学模型、数值框架及操作流程，并不断完善； 能够运用常用的数值设计与实现工具，进行有效的数值模拟和实践； 负责大型场景游戏中扑克、电子等游戏数学建模设计。 [任职要求] 本科及以上学历，数学相关专业，精通机率计算，了解统计方法； 有游戏数值策划经验，或担任过几率工程师等相关工作优先； 具备优秀的逻辑思维能力和数据分析能力，善于口头和文案等表达； 能以编程语言（Python、C++、Go",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 1,
-      "created_at": "2026-12-18T07:09:45+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+12 low competition (1 comments)",
-        "+10 skill match (python, 远程)"
       ],
       "ai_triage": null
     },
@@ -483,7 +420,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -508,7 +445,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -519,31 +456,54 @@
       "ai_triage": null
     },
     {
-      "id": "b8f3e4eb0cbec9d9",
-      "source": "eleduck",
-      "title": "远程兼职｜AutoCAD 二次开发（C#/.NET）｜先付费试手 800 元 / 5 天",
-      "url": "https://eleduck.com/posts/dDfpk8",
-      "summary": "我们做酒店设计和施工图（清域控股（苏州）有限公司），正在把图纸上的重复活做成插件：图签提取、目录生成、批量出图，最终目标是能直接生成施工图。 岗位：AutoCAD 二次开发（远程兼职，可长期合作） 要求 - 熟悉 AutoCAD 二次开发，C#/.NET 优先，AutoLISP 熟也行 - 做过图签、块属性、布局出图这类图纸处理的更好 - 每周能投入 10 小时左右，能长期配合 报酬 - 先做付费",
-      "budget_text": "¥800",
-      "budget_usd_est": 110.4,
-      "currency": "CNY",
+      "id": "bf56faaa817f3828",
+      "source": "remoteok",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services @ GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust G",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
       "tags": [
-        "eleduck",
+        "remoteok",
         "remote",
-        "苏州",
-        "其他",
-        "线上兼职",
-        "企业直招"
+        "programming"
       ],
-      "comments_count": 31,
-      "created_at": "2026-12-16T12:26:06.600+08:00",
-      "fetched_at": "2026-12-19T01:14:21+00:00",
-      "score": 45,
+      "comments_count": 0,
+      "created_at": "2026-12-18T03:20:06+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
+      "score": 47,
       "score_reasons": [
-        "+28 solid budget (¥800)",
+        "+5 budget negotiable/unspecified",
         "+12 posted <72h ago",
-        "-10 crowded (31 comments)",
-        "+15 skill match (远程, 兼职, 插件)"
+        "+20 zero comments (early mover)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "a7ab9b0af8c7f389",
+      "source": "remoteok",
+      "title": "Data Ctr Operations Support @ Unisys",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+      "summary": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard mainte",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "customer support"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-16T08:40:07+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
+      "score": 42,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (ai)"
       ],
       "ai_triage": null
     },
@@ -577,66 +537,11 @@
       "ai_triage": null
     },
     {
-      "id": "a7ab9b0af8c7f389",
-      "source": "remoteok",
-      "title": "Data Ctr Operations Support @ Unisys",
-      "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
-      "summary": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard mainte",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "customer support"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-16T08:40:07+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
-      "score": 42,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "bef0845b87b3fd77",
-      "source": "eleduck",
-      "title": "招募技术负责人及核心研发成员｜AI + 数字健康",
-      "url": "https://eleduck.com/posts/1nfAmD",
-      "summary": "大家好，我们是 GravityX，一家专注于人工智能与数字健康领域的公司。 目前，我们正在组建自己的核心技术团队， 一、关于我们 GravityX Pte. Ltd. AI Solutions & Digital Health 我们希望通过人工智能技术，让个人与家庭能够更加轻松地管理健康，让身处异地的子女也能够更好地关心父母，让每个人都拥有属于自己的智能健康助手。 公司目前正在推进一款面向国际市",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "线上兼职",
-        "企业直招",
-        "AI工程师",
-        "AI/人工智能"
-      ],
-      "comments_count": 3,
-      "created_at": "2026-12-19T01:27:28.885+08:00",
-      "fetched_at": "2026-12-19T01:14:21+00:00",
-      "score": 40,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
-        "+10 skill match (ai, 兼职)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "e4a2f5a7c17104b4",
+      "id": "4a8c6bd428f58f25",
       "source": "v2ex",
-      "title": "招个前端 remote 有流式对话经验的",
-      "url": "https://www.v2ex.com/t/1264113",
-      "summary": "ai 开发工程师（前端/全栈通用） 1. 负责公司 PC、移动端 Web 产品及后台管理系统、AI 交互平台的前端开发、通用组件封装、功能迭代与日常维护，保障多终端兼容、页面加载性能与优质用户交互体验。 2. 基于 Vue3/React+TypeScript 技术栈搭建、迭代业务系统，落地前端工程化体系，熟练运用 Vite、Webpack、Monorepo、CI/CD 等工具，推进团队代码规范、自动化构建、项目性能优化与存量代码重构。 3. 对接后端开发、算法团队，完成 RESTful、GraphQL 接口联调；独立实现大模型流式对话、智能内容生成、向量检索、Function Calling、Agent 交互等 AI 核心前端逻辑，",
+      "title": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推",
+      "url": "https://www.v2ex.com/t/1265782",
+      "summary": "我来帮几个团队捞简历：简历直达用人部门，流程进度我帮你盯。 公司是做什么的 地瓜机器人（ D-Robotics ），2024 年从地平线（ Horizon Robotics ）拆分独立，做机器人「母生态」：给机器人行业提供芯片、底层系统软件和开发者套件（ RDK 系列），思路是做机器人产业的基础设施 400+ 人，base 北京为主，上海 / 深圳 / 西安/南京都有团队 正处在芯片量产和开发者生态扩张的阶段，这批岗位都是公司重点急招，流程走得快 热招岗位（ 多个方向，工程师到总监职级都有需求，高级别尤其急） 本次主推：AI Infra / 云平台方向 8 岗（全部 base 北京，社招） 1. AI Infra 交付解决方案架构师",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
@@ -644,15 +549,15 @@
         "v2ex",
         "remote/outsource"
       ],
-      "comments_count": 5,
-      "created_at": "2026-12-12T06:56:43+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "comments_count": 4,
+      "created_at": "2026-12-18T10:01:11+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+5 moderate competition (5 comments)",
-        "+25 skill match (typescript, react, ai, agent)"
+        "+20 posted <24h ago",
+        "+5 moderate competition (4 comments)",
+        "+10 skill match (ai, bot)"
       ],
       "ai_triage": null
     },
@@ -675,38 +580,13 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-15T16:00:22+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+5 posted <7d ago",
         "+20 zero comments (early mover)",
         "+10 skill match (ai, agent)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "4a8c6bd428f58f25",
-      "source": "v2ex",
-      "title": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推",
-      "url": "https://www.v2ex.com/t/1265782",
-      "summary": "我来帮几个团队捞简历：简历直达用人部门，流程进度我帮你盯。 公司是做什么的 地瓜机器人（ D-Robotics ），2024 年从地平线（ Horizon Robotics ）拆分独立，做机器人「母生态」：给机器人行业提供芯片、底层系统软件和开发者套件（ RDK 系列），思路是做机器人产业的基础设施 400+ 人，base 北京为主，上海 / 深圳 / 西安/南京都有团队 正处在芯片量产和开发者生态扩张的阶段，这批岗位都是公司重点急招，流程走得快 热招岗位（ 多个方向，工程师到总监职级都有需求，高级别尤其急） 本次主推：AI Infra / 云平台方向 8 岗（全部 base 北京，社招） 1. AI Infra 交付解决方案架构师",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 3,
-      "created_at": "2026-12-18T10:01:11+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
-      "score": 40,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
-        "+10 skill match (ai, bot)"
       ],
       "ai_triage": null
     },
@@ -727,7 +607,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T09:22:14Z",
-      "fetched_at": "2026-12-19T01:14:18+00:00",
+      "fetched_at": "2026-12-19T07:49:06+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -755,7 +635,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T13:29:06Z",
-      "fetched_at": "2026-12-19T01:14:18+00:00",
+      "fetched_at": "2026-12-19T07:49:06+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -763,6 +643,60 @@
         "+20 zero comments (early mover)",
         "+10 skill match (ai, agent)",
         "-15 unverified bounty repo"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "ae03c918a17f9a69",
+      "source": "v2ex",
+      "title": "招数值策划（18-35K）",
+      "url": "https://www.v2ex.com/t/1265716",
+      "summary": "我们是一个专注于游戏产品研发的团队，目前业务发展稳定，现招募一名中高级数值策划加入。本岗位支持全职远程办公，工作时间六天制，具体如下： [岗位名称] 中高级数值（20-35K） [岗位职责] 负责概率游戏的数值体系、公式和流程设计； 建立游戏数据结构、数学模型、数值框架及操作流程，并不断完善； 能够运用常用的数值设计与实现工具，进行有效的数值模拟和实践； 负责大型场景游戏中扑克、电子等游戏数学建模设计。 [任职要求] 本科及以上学历，数学相关专业，精通机率计算，了解统计方法； 有游戏数值策划经验，或担任过几率工程师等相关工作优先； 具备优秀的逻辑思维能力和数据分析能力，善于口头和文案等表达； 能以编程语言（Python、C++、Go",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-18T07:09:45+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
+      "score": 39,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (python, 远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "b8f3e4eb0cbec9d9",
+      "source": "eleduck",
+      "title": "远程兼职｜AutoCAD 二次开发（C#/.NET）｜先付费试手 800 元 / 5 天",
+      "url": "https://eleduck.com/posts/dDfpk8",
+      "summary": "我们做酒店设计和施工图（清域控股（苏州）有限公司），正在把图纸上的重复活做成插件：图签提取、目录生成、批量出图，最终目标是能直接生成施工图。 岗位：AutoCAD 二次开发（远程兼职，可长期合作） 要求 - 熟悉 AutoCAD 二次开发，C#/.NET 优先，AutoLISP 熟也行 - 做过图签、块属性、布局出图这类图纸处理的更好 - 每周能投入 10 小时左右，能长期配合 报酬 - 先做付费",
+      "budget_text": "¥800",
+      "budget_usd_est": 110.4,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "苏州",
+        "其他",
+        "线上兼职",
+        "企业直招"
+      ],
+      "comments_count": 32,
+      "created_at": "2026-12-16T12:26:06.600+08:00",
+      "fetched_at": "2026-12-19T07:49:10+00:00",
+      "score": 38,
+      "score_reasons": [
+        "+28 solid budget (¥800)",
+        "+5 posted <7d ago",
+        "-10 crowded (32 comments)",
+        "+15 skill match (远程, 兼职, 插件)"
       ],
       "ai_triage": null
     },
@@ -783,69 +717,15 @@
         "南京",
         "运营"
       ],
-      "comments_count": 53,
+      "comments_count": 56,
       "created_at": "2026-12-07T10:31:27.435+08:00",
-      "fetched_at": "2026-12-19T01:14:21+00:00",
+      "fetched_at": "2026-12-19T07:49:10+00:00",
       "score": 37,
       "score_reasons": [
         "+35 high explicit budget (¥11,000)",
         "-8 stale (>7d)",
-        "-10 crowded (53 comments)",
+        "-10 crowded (56 comments)",
         "+20 skill match (ai, 外包, 远程, 兼职)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "413c4f04d41c12b0",
-      "source": "eleduck",
-      "title": "【远程兼职】Hanashi 日本达人招募 / 欧美用户增长｜试单100元＋提成，周结",
-      "url": "https://eleduck.com/posts/DjfyRl",
-      "summary": "你好，我是 Hanashi 的创始人 Isaac，目前在香港。 我们想让一个完全不会日语的人，也能跟日本人聊上半小时。两个人各说自己的语言，屏幕上会实时显示翻译字幕。有人想在出发前问问当地人京都怎么玩，也有人单纯想聊音乐、工作和生活。 我也在亲自做招募和推广。这次想找伙伴直接和我合作。比起发了多少条消息，我更看重你为什么选这个人、第一句话会怎么写。下面两个方向可以任选，也可以都申请。 7 天付费试",
-      "budget_text": "¥100",
-      "budget_usd_est": 13.8,
-      "currency": "CNY",
-      "tags": [
-        "eleduck",
-        "remote",
-        "线上兼职",
-        "外包零活",
-        "运营",
-        "跨境/出海"
-      ],
-      "comments_count": 5,
-      "created_at": "2026-12-17T00:32:01.515+08:00",
-      "fetched_at": "2026-12-19T01:14:21+00:00",
-      "score": 37,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+5 moderate competition (5 comments)",
-        "+15 skill match (外包, 远程, 兼职)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "a08d83c330c0bd13",
-      "source": "v2ex",
-      "title": "纯远程工作招聘｜AI 安全工程师（全远程）",
-      "url": "https://www.v2ex.com/t/1263950",
-      "summary": "薪资：23K+ / 月，根据个人能力及工作经验具体面议。 公司及招聘背景 Webist 是一家软件开发公司。随着 AI 技术的快速发展，网络攻击手段日益多样化、智能化和自动化。过去一年，公司面临的网络攻击频率、复杂程度及攻击深度显著增加，对客户的资产安全、数据安全及业务稳定性构成了较大威胁。 因此，我们希望引入专业的网络安全人才，结合传统安全技术与 AI 工具，建立更加全面、主动、持续的安全防御体系。 岗位职责 代码安全审计： 利用 AI 及专业安全工具，对开发人员提交的代码进行审查，识别安全漏洞、业务逻辑缺陷及潜在资金风险。 系统架构安全分析： 对客户的系统架构、网络拓扑、服务通信、权限体系及数据存储进行全面安全评估。 云服务器安",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-11T08:35:59+00:00",
-      "fetched_at": "2026-12-19T01:14:19+00:00",
-      "score": 37,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "-8 stale (>7d)",
-        "+20 zero comments (early mover)",
-        "+20 skill match (ai, agent, 远程, 自动化)"
       ],
       "ai_triage": null
     },
@@ -868,7 +748,7 @@
       ],
       "comments_count": 3,
       "created_at": "2026-12-17T11:06:28.045+08:00",
-      "fetched_at": "2026-12-18T16:13:22+00:00",
+      "fetched_at": "2026-12-19T07:49:10+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -879,33 +759,142 @@
       "ai_triage": null
     },
     {
-      "id": "e76380231d10884d",
-      "source": "eleduck",
-      "title": "【志愿者发布】招聘兼职/中国区销售助理",
-      "url": "https://eleduck.com/posts/2Lfxo7",
-      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
+      "id": "a08d83c330c0bd13",
+      "source": "v2ex",
+      "title": "纯远程工作招聘｜AI 安全工程师（全远程）",
+      "url": "https://www.v2ex.com/t/1263950",
+      "summary": "薪资：23K+ / 月，根据个人能力及工作经验具体面议。 公司及招聘背景 Webist 是一家软件开发公司。随着 AI 技术的快速发展，网络攻击手段日益多样化、智能化和自动化。过去一年，公司面临的网络攻击频率、复杂程度及攻击深度显著增加，对客户的资产安全、数据安全及业务稳定性构成了较大威胁。 因此，我们希望引入专业的网络安全人才，结合传统安全技术与 AI 工具，建立更加全面、主动、持续的安全防御体系。 岗位职责 代码安全审计： 利用 AI 及专业安全工具，对开发人员提交的代码进行审查，识别安全漏洞、业务逻辑缺陷及潜在资金风险。 系统架构安全分析： 对客户的系统架构、网络拓扑、服务通信、权限体系及数据存储进行全面安全评估。 云服务器安",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
-        "eleduck",
-        "remote",
-        "线上兼职",
-        "其他",
-        "企业直招",
-        "运营"
+        "v2ex",
+        "remote/outsource"
       ],
-      "comments_count": 3,
-      "created_at": "2026-12-18T12:48:26.950+08:00",
-      "fetched_at": "2026-12-19T01:14:21+00:00",
-      "score": 35,
+      "comments_count": 0,
+      "created_at": "2026-12-11T08:35:59+00:00",
+      "fetched_at": "2026-12-19T07:49:08+00:00",
+      "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
-        "+5 skill match (兼职)"
+        "-8 stale (>7d)",
+        "+20 zero comments (early mover)",
+        "+20 skill match (ai, agent, 远程, 自动化)"
       ],
       "ai_triage": null
+    },
+    {
+      "id": "5891fd3f098ffb20",
+      "source": "remoteok",
+      "title": "Solutions Architect - United Kingdom @ ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
+      "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidate is a technical tho",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "customer support"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T04:40:06+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
+      "score": 37,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "904c1fb9bc7ab6aa",
+      "source": "remoteok",
+      "title": "Commercial Solutions Architect - United Kingdom @ ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
+      "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidate is a technical tho",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "customer support"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T04:20:06+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
+      "score": 37,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "708663c1a162fc90",
+      "source": "remoteok",
+      "title": "Solutions Architect - Sweden @ ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
+      "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidate is a technical tho",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "customer support"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T04:00:06+00:00",
+      "fetched_at": "2026-12-19T07:49:07+00:00",
+      "score": 37,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "b56a2ace68553585",
+      "source": "eleduck",
+      "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
+      "url": "https://eleduck.com/posts/W9fpYR",
+      "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
+      "budget_text": "¥1,000",
+      "budget_usd_est": 138.0,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "设计",
+        "内容/媒体",
+        "全职远程"
+      ],
+      "comments_count": 7,
+      "created_at": "2026-12-18T04:15:06.558+08:00",
+      "fetched_at": "2026-12-19T07:49:10+00:00",
+      "score": 35,
+      "score_reasons": [
+        "+28 solid budget (¥1,000)",
+        "+12 posted <72h ago",
+        "-10 crowded (7 comments)",
+        "+5 skill match (远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
     }
   ]
 }

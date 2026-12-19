@@ -19,7 +19,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-18T16:24:21.788+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
     "score": 60,
     "score_reasons": [
       "+18 verified micro-budget ($75)",
@@ -34,56 +34,6 @@
       "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
       "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
       "pitch_draft": "你好，看到你发布的「海外远程兼职：tk招募代理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "b56a2ace68553585",
-    "source": "eleduck",
-    "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
-    "url": "https://eleduck.com/posts/W9fpYR",
-    "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
-    "budget_text": "¥1,000",
-    "budget_usd_est": 138.0,
-    "currency": "CNY",
-    "tags": [
-      "eleduck",
-      "remote",
-      "企业直招",
-      "设计",
-      "内容/媒体",
-      "全职远程"
-    ],
-    "repo_stars": 0,
-    "comments_count": 5,
-    "created_at": "2026-12-18T04:15:06.558+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 50,
-    "score_reasons": [
-      "+28 solid budget (¥1,000)",
-      "+12 posted <72h ago",
-      "+5 moderate competition (5 comments)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
       "red_flags": "低风险",
       "provider": "rule-fallback"
     },
@@ -117,97 +67,15 @@
       "企业直招"
     ],
     "repo_stars": 0,
-    "comments_count": 31,
+    "comments_count": 32,
     "created_at": "2026-12-16T12:26:06.600+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 45,
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 38,
     "score_reasons": [
       "+28 solid budget (¥800)",
-      "+12 posted <72h ago",
-      "-10 crowded (31 comments)",
+      "+5 posted <7d ago",
+      "-10 crowded (32 comments)",
       "+15 skill match (远程, 兼职, 插件)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "13ea922fac151cab",
-    "source": "eleduck",
-    "title": "广告新语（互联网创业）",
-    "url": "https://eleduck.com/posts/3Efy3V",
-    "summary": "app开发（前端），技术合伙，零资金投入，可兼职。 有商品就需要广告。有分析认为，GDP的广告费占比超过1%，有些产品甚至达到惊人的20%。 尽管广告的形式多样，推陈出新亘古不变。 国内外对于产品质量的广告内容的要求与惩戒相差甚远，对于虚假欺瞒广告造成后果的态度截然不同，所以国内广告的容它性很强，产品体验度、预期值普遍较低，且广告一次投入的转化率很低，广告效果周期很短，或者说，国内广告业，留存",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "组队合伙",
-      "开发",
-      "线上兼职",
-      "北京"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-19T06:57:33.185+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 42,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+12 low competition (1 comments)",
-      "+5 skill match (兼职)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "bef0845b87b3fd77",
-    "source": "eleduck",
-    "title": "招募技术负责人及核心研发成员｜AI + 数字健康",
-    "url": "https://eleduck.com/posts/1nfAmD",
-    "summary": "大家好，我们是 GravityX，一家专注于人工智能与数字健康领域的公司。 目前，我们正在组建自己的核心技术团队， 一、关于我们 GravityX Pte. Ltd. AI Solutions & Digital Health 我们希望通过人工智能技术，让个人与家庭能够更加轻松地管理健康，让身处异地的子女也能够更好地关心父母，让每个人都拥有属于自己的智能健康助手。 公司目前正在推进一款面向国际市",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线上兼职",
-      "企业直招",
-      "AI工程师",
-      "AI/人工智能"
-    ],
-    "repo_stars": 0,
-    "comments_count": 3,
-    "created_at": "2026-12-19T01:27:28.885+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 40,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+5 moderate competition (3 comments)",
-      "+10 skill match (ai, 兼职)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -240,14 +108,14 @@
       "运营"
     ],
     "repo_stars": 0,
-    "comments_count": 53,
+    "comments_count": 56,
     "created_at": "2026-12-07T10:31:27.435+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
     "score": 37,
     "score_reasons": [
       "+35 high explicit budget (¥11,000)",
       "-8 stale (>7d)",
-      "-10 crowded (53 comments)",
+      "-10 crowded (56 comments)",
       "+20 skill match (ai, 外包, 远程, 兼职)"
     ],
     "ai_triage": null,
@@ -264,32 +132,32 @@
     }
   },
   {
-    "id": "413c4f04d41c12b0",
+    "id": "7d48614a0895aa63",
     "source": "eleduck",
-    "title": "【远程兼职】Hanashi 日本达人招募 / 欧美用户增长｜试单100元＋提成，周结",
-    "url": "https://eleduck.com/posts/DjfyRl",
-    "summary": "你好，我是 Hanashi 的创始人 Isaac，目前在香港。 我们想让一个完全不会日语的人，也能跟日本人聊上半小时。两个人各说自己的语言，屏幕上会实时显示翻译字幕。有人想在出发前问问当地人京都怎么玩，也有人单纯想聊音乐、工作和生活。 我也在亲自做招募和推广。这次想找伙伴直接和我合作。比起发了多少条消息，我更看重你为什么选这个人、第一句话会怎么写。下面两个方向可以任选，也可以都申请。 7 天付费试",
-    "budget_text": "¥100",
-    "budget_usd_est": 13.8,
-    "currency": "CNY",
+    "title": "寻找AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）深圳/远程",
+    "url": "https://eleduck.com/posts/b2fAQW",
+    "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
     "tags": [
       "eleduck",
       "remote",
-      "线上兼职",
       "外包零活",
-      "运营",
-      "跨境/出海"
+      "AI工程师",
+      "深圳",
+      "AI/人工智能"
     ],
     "repo_stars": 0,
-    "comments_count": 5,
-    "created_at": "2026-12-17T00:32:01.515+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
+    "comments_count": 3,
+    "created_at": "2026-12-17T11:06:28.045+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "+5 moderate competition (5 comments)",
-      "+15 skill match (外包, 远程, 兼职)"
+      "+5 moderate competition (3 comments)",
+      "+15 skill match (ai, 外包, 远程)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -305,34 +173,43 @@
     }
   },
   {
-    "id": "e76380231d10884d",
+    "id": "b56a2ace68553585",
     "source": "eleduck",
-    "title": "【志愿者发布】招聘兼职/中国区销售助理",
-    "url": "https://eleduck.com/posts/2Lfxo7",
-    "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
+    "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
+    "url": "https://eleduck.com/posts/W9fpYR",
+    "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
+    "budget_text": "¥1,000",
+    "budget_usd_est": 138.0,
+    "currency": "CNY",
     "tags": [
       "eleduck",
       "remote",
-      "线上兼职",
-      "其他",
       "企业直招",
-      "运营"
+      "设计",
+      "内容/媒体",
+      "全职远程"
     ],
     "repo_stars": 0,
-    "comments_count": 3,
-    "created_at": "2026-12-18T12:48:26.950+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
+    "comments_count": 7,
+    "created_at": "2026-12-18T04:15:06.558+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
     "score": 35,
     "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+5 moderate competition (3 comments)",
-      "+5 skill match (兼职)"
+      "+28 solid budget (¥1,000)",
+      "+12 posted <72h ago",
+      "-10 crowded (7 comments)",
+      "+5 skill match (远程)"
     ],
-    "ai_triage": null,
+    "ai_triage": {
+      "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
     "raw_meta": {
       "category": {
         "id": 5,
@@ -365,7 +242,7 @@
     "repo_stars": 0,
     "comments_count": 5,
     "created_at": "2026-12-17T10:34:25.113+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -404,15 +281,1578 @@
       "工具/应用"
     ],
     "repo_stars": 0,
-    "comments_count": 8,
+    "comments_count": 12,
     "created_at": "2026-12-18T19:39:01.127+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "-10 crowded (8 comments)",
+      "-10 crowded (12 comments)",
       "+15 skill match (外包, 远程, 兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "76f9d89e289b83ab",
+    "source": "eleduck",
+    "title": "【Unity AR 空间锚定与3D特效开发｜技术合伙人招募｜远程】",
+    "url": "https://eleduck.com/posts/yGfZza",
+    "summary": "一、项目介绍 我们正在推进一个面向澳大利亚教育市场的 AR 互动教学项目，通过 Unity AR 技术，将火焰、烟雾、水流、电力故障等3D视觉特效叠加到真实的模型上，实现虚拟特效与实体场景的互动。 项目已有一定开发基础，CMS 管理系统已完成并通过测试，目前重点是完善 Unity AR 空间定位、特效呈现及系统联动。 二、主要开发内容 AR 空间锚定：将3D特效准确固定在实体建筑的指定位置，确保",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "全职远程",
+      "企业直招",
+      "开发",
+      "海外"
+    ],
+    "repo_stars": 0,
+    "comments_count": 3,
+    "created_at": "2026-12-18T07:43:25.209+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 27,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+5 moderate competition (3 comments)",
+      "+5 skill match (远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "4924210a572d6c07",
+    "source": "eleduck",
+    "title": "【用户投诉，涉违法套路，公开警示⚠️】寻区块链工程师，负责设计、开发和维护 MotorMint(基于区块链的汽车交易平台)的核心区块链模块",
+    "url": "https://eleduck.com/posts/dDfpmj",
+    "summary": "工作地点：远程 项目周期：2～3 年 工作类型：全职或兼职（最低每周 10–15 小时） 薪资范围： 全职：12,000–18,000 美元 / 月 兼职 / 合同制：70–100 美元 / 小时 关于我们 Dev.Pro 致力于帮助企业和政府机构利用突破性技术，优化并自动化全球供应链运营。我们通过数字化和流程自动化帮助客户提升营收、保护敏感数据，并解决复杂的遗留系统问题。 我们屡获殊荣的平台结合",
+    "budget_text": "$100",
+    "budget_usd_est": 100.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "全职远程",
+      "企业直招",
+      "开发",
+      "深圳"
+    ],
+    "repo_stars": 0,
+    "comments_count": 29,
+    "created_at": "2026-12-10T05:37:05.234+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 25,
+    "score_reasons": [
+      "+28 solid budget ($100)",
+      "-8 stale (>7d)",
+      "-10 crowded (29 comments)",
+      "+15 skill match (远程, 兼职, 自动化)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "bef0845b87b3fd77",
+    "source": "eleduck",
+    "title": "招募技术负责人及核心研发成员｜AI + 数字健康",
+    "url": "https://eleduck.com/posts/1nfAmD",
+    "summary": "目前，我们正在面向国内及海外寻找优秀的技术负责人、项目负责人及成熟技术团队，以项目制合作的方式，共同推进一款面向国际市场的 AI 家庭健康管理产品。 一、关于我们 GravityX Pte. Ltd. AI Solutions & Digital Health | Singapore 我们希望通过人工智能技术，让个人与家庭能够更加轻松地管理健康，让身处异地的子女能够更好地关心父母，让每个人都拥有",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "企业直招",
+      "AI工程师",
+      "AI/人工智能"
+    ],
+    "repo_stars": 0,
+    "comments_count": 9,
+    "created_at": "2026-12-19T01:27:28.885+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 25,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "-10 crowded (9 comments)",
+      "+10 skill match (ai, 兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "71508ddfc2f59c21",
+    "source": "eleduck",
+    "title": "AI测评编辑｜视频/Agent工具类 远程办公",
+    "url": "https://eleduck.com/posts/b2fAoW",
+    "summary": "工作内容（仅商单） 实测两类AI工具，真实上手操作，AI仅辅助，禁止纯AI成稿： 1. AI视频工具：例如LibTV新功能，产出1分钟内短视频+公众号测评软文 ​ 2. Agent类工具：测试豆包工作、千问Qoder等网页/App生成智能体，输出功能测评推文 公众号写作风格参考：vposy agent、pyke ai 按客户bf需求撰稿，从痛点场景切入，拒绝说明书文案，配合合理修改；甲方提供付费测",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线下兼职",
+      "外包零活",
+      "AI工程师",
+      "AI/人工智能"
+    ],
+    "repo_stars": 0,
+    "comments_count": 21,
+    "created_at": "2026-12-16T03:48:07.540+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 25,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "-10 crowded (21 comments)",
+      "+25 skill match (ai, agent, 外包, 远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "413c4f04d41c12b0",
+    "source": "eleduck",
+    "title": "【远程兼职】Hanashi 日本达人招募 / 欧美用户增长｜试单100元＋提成，周结",
+    "url": "https://eleduck.com/posts/DjfyRl",
+    "summary": "你好，我是 Hanashi 的创始人 Isaac，目前在香港。 我们想让一个完全不会日语的人，也能跟日本人聊上半小时。两个人各说自己的语言，屏幕上会实时显示翻译字幕。有人想在出发前问问当地人京都怎么玩，也有人单纯想聊音乐、工作和生活。 我也在亲自做招募和推广。这次想找伙伴直接和我合作。比起发了多少条消息，我更看重你为什么选这个人、第一句话会怎么写。下面两个方向可以任选，也可以都申请。 7 天付费试",
+    "budget_text": "¥100",
+    "budget_usd_est": 13.8,
+    "currency": "CNY",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "外包零活",
+      "运营",
+      "跨境/出海"
+    ],
+    "repo_stars": 0,
+    "comments_count": 6,
+    "created_at": "2026-12-17T00:32:01.515+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 22,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "-10 crowded (6 comments)",
+      "+15 skill match (外包, 远程, 兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "c81d7d983f558cfa",
+    "source": "eleduck",
+    "title": "远程兼职 ｜招聘运营专员3-4k起！ 美加背景加分！ 英语好加分！ 有会计背景再加分！",
+    "url": "https://eleduck.com/posts/gYf3vp",
+    "summary": "优创咨询 VentureLeaf Consulting｜招聘运营专员 全职 工资3000/月起 我们是一家专注于加拿大商业融资、政府补贴及企业发展咨询的公司，为创业者及中小企业提供专业的资金解决方案。 现因业务发展，寻找一位有想法、有执行力的运营小伙伴。 工作内容： 负责小红书等平台的日常运营； 策划选题、撰写文案、制作宣传海报及短视频； 整理政府补贴、商业贷款等项目信息，并转化为推广内容； 协助",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "企业直招",
+      "运营",
+      "全职远程",
+      "海外"
+    ],
+    "repo_stars": 0,
+    "comments_count": 8,
+    "created_at": "2026-12-18T10:48:39.967+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 17,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "-10 crowded (8 comments)",
+      "+10 skill match (远程, 兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "432e3b39b8fbda0b",
+    "source": "eleduck",
+    "title": "AI 工程师",
+    "url": "https://eleduck.com/posts/oQfRm4",
+    "summary": "我们是一家面向全球，解决出海营销问题的AI应用公司，如果你也对前沿AI产品感兴趣，欢迎加入我们，用好的产品，改变世界。 Tips：我们目前实行了全员远程办公制度，你可以base在全球任何地方 AI 全栈工程师-远程 岗位职责 负责公司 AI 产品的全栈研发，包括后端接口、前端页面、模型推理服务等整体架构的设计与实现。 基于 LLM（如 OpenAI / Claude / Gemini /",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "企业直招",
+      "AI工程师",
+      "区块链&Web3",
+      "社交/游戏"
+    ],
+    "repo_stars": 0,
+    "comments_count": 24,
+    "created_at": "2026-12-15T22:42:51.943+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 15,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "-10 crowded (24 comments)",
+      "+15 skill match (ai, llm, 远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "0cba9e367b7568e7",
+    "source": "eleduck",
+    "title": "运维工程师",
+    "url": "https://eleduck.com/posts/5Bf1zj",
+    "summary": "【公司简介】 我们是一家互联网科技公司，正在打造全球领先的主权支持型数字身份平台。 【薪资待遇】 薪资范围：100–150元/小时，根据能力定薪，薪资准时。 【面试方式】 线上面试 ，时间灵活、高效安排。 一、Kubernetes 集群运维（约 40%） • 负责 k3s 多节点集群的部署、版本升级、扩缩容与日常巡检 • 维护 Ingress（Traefik）路由与 TLS 证书全",
+    "budget_text": "¥150",
+    "budget_usd_est": 20.7,
+    "currency": "CNY",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "企业直招",
+      "运维",
+      "区块链&Web3"
+    ],
+    "repo_stars": 0,
+    "comments_count": 6,
+    "created_at": "2026-12-17T15:03:02.216+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 12,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "-10 crowded (6 comments)",
+      "+5 skill match (兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "e76380231d10884d",
+    "source": "eleduck",
+    "title": "【志愿者发布】招聘兼职/中国区销售助理",
+    "url": "https://eleduck.com/posts/2Lfxo7",
+    "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "其他",
+      "企业直招",
+      "运营"
+    ],
+    "repo_stars": 0,
+    "comments_count": 6,
+    "created_at": "2026-12-18T12:48:26.950+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 12,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "-10 crowded (6 comments)",
+      "+5 skill match (兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "00ad63bd5304ff1d",
+    "source": "eleduck",
+    "title": "AI / data engineer - 初创团队MCP数据产品 - 远程或混合办公（可签订香港合同）",
+    "url": "https://eleduck.com/posts/XNfOvp",
+    "summary": "AI 全栈工程师（Full-Stack Engineer） 香港 AI 创业公司｜可远程｜接受优秀的不同资历候选人 关于我们 一家总部位于香港的 AI Native 创业公司，致力于利用 AI 重新定义股票投资研究。 我们的产品服务于对冲基金、专业投资者及高阶个人投资者（Prosumer Investors），包括 AI Agent 驱动的投资研究平台，以及 MCP / API 数据与工具服务，主",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "混合办公",
+      "企业直招",
+      "AI工程师",
+      "海外"
+    ],
+    "repo_stars": 0,
+    "comments_count": 24,
+    "created_at": "2026-12-12T12:28:07.532+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 12,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "-10 crowded (24 comments)",
+      "+25 skill match (ai, agent, mcp, api)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "5764d2e9dc7c5096",
+    "source": "eleduck",
+    "title": "跨境电商业务拓展，诚聘引流/开店专员",
+    "url": "https://eleduck.com/posts/ZXfB3k",
+    "summary": "【北美跨境电商团队扩编 | 寻同行者】 关于我们 （Muqi Technology） 我们是一家深耕北美市场的跨境电商团队。目前业务稳定，在北美拥有多处自营仓储节点，团队专注于线上店铺运营与客户体验。因项目拓展需要，现面向大家招募新伙伴。 岗位名称 跨境电商销售助理（引流与开店方向） 岗位职责 负责协助完成跨境电商平台的店铺基础搭建与维护； 配合团队进行海外社媒或站内的引流推广工作；",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "企业直招",
+      "其它",
+      "成都"
+    ],
+    "repo_stars": 0,
+    "comments_count": 17,
+    "created_at": "2026-12-16T15:54:26.884+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 12,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "-10 crowded (17 comments)",
+      "+5 skill match (兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "713d0f25e26954d8",
+    "source": "eleduck",
+    "title": "【郑州优先｜9K–12K/月】AI 模型 API 平台开发运维工程师（1 人，试运营期人才储备）",
+    "url": "https://eleduck.com/posts/ARfdjp",
+    "summary": "我是项目的技术负责人。我们是一支做 AI 应用和软件开发的小团队，已有模型 API 服务平台、AI 创作平台和内部模型测试工具，模型接口已接通。想找一位能独立读代码、排查线上问题的同事，和我一起维护现有系统。 先说招聘进度 项目处于试运营阶段，计划招 1 人，现阶段先收简历、做技术沟通。预计试运营一周后，根据实际工作量确认是否正式招聘，暂未确定入职日期。如果你急着入职，请把这一点考虑在内。 薪资和",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "企业直招",
+      "运维",
+      "郑州",
+      "AI/人工智能"
+    ],
+    "repo_stars": 0,
+    "comments_count": 21,
+    "created_at": "2026-12-16T00:33:25.089+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 10,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "-10 crowded (21 comments)",
+      "+10 skill match (ai, api)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "a5acc0dc8e73eedf",
+    "source": "eleduck",
+    "title": "【远程招聘｜海外B2B销售】美国科技公司｜英语流利｜长期合作",
+    "url": "https://eleduck.com/posts/z1fBXY",
+    "summary": "关于我们 我们是 Elite Technology Inc.，一家美国物流科技公司，正在开发一个面向北美货运市场的数字化平台，致力于帮助货运各方更高效地建立联系。 现招聘 2–3 位海外 B2B 销售人员，负责中国及北美市场的客户开发与销售转化。希望你英语优秀、有销售思维，能够主动开拓市场，并愿意与早期团队长期发展。 岗位信息 职位： 海外 B2B 销售专员（Sales Representativ",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "企业直招",
+      "其它",
+      "线上兼职",
+      "其他"
+    ],
+    "repo_stars": 0,
+    "comments_count": 20,
+    "created_at": "2026-12-13T12:36:58.906+08:00",
+    "fetched_at": "2026-12-19T07:49:10+00:00",
+    "score": 10,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "-10 crowded (20 comments)",
+      "+10 skill match (远程, 兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "bd1bec65b3d491f4",
+    "source": "v2ex",
+    "title": "远程 AI 效能工程师",
+    "url": "https://www.v2ex.com/t/1265418",
+    "summary": "远程居家：AI 效能工程师（全栈工程师偏后端） 薪资范围：18-25K ———— 岗位职责 负责业务系统的全栈研发，覆盖前端页面、后端服务、数据库设计、接口联调及部署上线，推动需求从技术方案到实际交付。 负责项目运行环境的搭建与维护，完善 CI/CD、容器化部署、监控告警、日志分析、备份恢复及发布回滚流程，提升交付效率和系统稳定性。 搭建组件化研发体系，沉淀可复用的工程标准、开发脚手架、技术组件与最佳实践，支持新产品快速组合、验证和上线。 负责通用业务能力的研发与沉淀，建设可配置、可复用的业务组件，包括 IM 即时通讯、评论、抽奖、签到、支付、会员、消息推送等模块。 深度应用 Cursor、Codex、Claude Code 等 AI 编程工具，优化需求拆解、方案设计、代码生成、代码审查、自动化测试及文档编写流程。 推进存量项目的重构、迁移和持续优化，处理开发及运行过程中的性能、稳定性与兼容性问题，降低维护成本。 推动研发规范和质量流程落地，完善技术文档、组件说明及运维手册，保障系统安全性、稳定性与可维护性。 任职要求 具备扎实的全栈研发能力，能够独立完成前端页面、后端接口、数据库设计及部署交付。工作年限不限，按照实际能力定级；有从 0 到 1 产品建设或复杂项目交付经验者优先。 熟悉 JavaScript/TypeScript，掌握 React、Vue 等至少一种主流前端框架；熟练掌握至少一种主流后端语言，具备 Python 或 Go 项目经验者优先。 具备实际运维经验，熟悉 Linux、Docker、Nginx 及 CI/CD，能够独立完成环境搭建、服务部署、域名解析、HTTPS 配置和日常维护。 具备线上问题排查能力，能够结合日志、监控和数据库定位故障；理解环境隔离、权限管理、密钥管理、备份恢复及发布回滚等基本要求。 具备良好的工程化与架构设计能力，理解前后端分离、模块化、低耦合、高内聚及可扩展设计，能够根据项目规模选择合适的实现方式。 熟练使用 AI 编程工具，能够将其融入实际研发流程，并对生成代码进行审查、测试和问题排查，对最终交付质量负责。 具备良好的...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-17T04:29:42+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 62,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+25 skill match (python, typescript, javascript, react)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「远程 AI 效能工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "73d7520aa17cc86c",
+    "source": "v2ex",
+    "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
+    "url": "https://www.v2ex.com/t/1265242",
+    "summary": "AI 视频内容工程师（AI 短剧/AIGC） 薪资范围：12-20k 岗位 JD 描述 负责 AI 短剧镜头生成，根据锁定剧本、角色资产、场景设定及分镜要求完成 AI 视频画面制作，保证人物与场景一致性、动作和镜头逻辑基本自然，按审核反馈完成返工，并对合格产出、一次通过率及算力使用效率负责。 一、岗位职责 1、根据剧本、角色资产、场景设定及分镜要求完成 AI 视频镜头生成。 2、控制人物脸型、服饰、发型、场景、道具及整体视觉风格的一致性。 3、处理人物漂移、肢体异常、动作不自然、场景跳变、构图失衡等常见 AI 生成问题。 4、根据镜头审核结果完成修改和重新生成，确保不合格镜头不流入后续剪辑。 5、合理控制生成次数、废片率及算力消耗，提高单位算力的有效产出。 6、按项目规范整理、命名、提交和归档合格镜头素材。 7、持续学习团队指定的 AI 图片、AI 视频、提示词及工作流工具，并参与新模型和新流程测试。 8、使用个人生产账号记录产量、合格镜头、一次通过率、返工和算力使用等生产数据。 二、任职要求 1、具备基本电脑操作能力和基础视觉审美，学习能力强，能够快速掌握 AI 视频工具和工作流。 2、不强制要求 AI 视频从业经验；有 AI 视频、AI 绘图、ComfyUI、剪辑或后期经验者优先。 3、能够长时间处理镜头细节、重复调试及质量优化，具备耐心和执行力。 4、愿意接受标准化生产流程、统一质量标准及数据化绩效考核。 5、能够根据审核反馈快速定位问题并完成返工，不以“生成出来”为交付标准。 6、具备基础的镜头、构图、色彩、人物一致性判断能力者优先。 7、接受新人培训及带教安排，目标为 30 天内进入正式生产账号，并逐步达到岗位产能和一次通过率标准。 加分项 有 AI 剧集批量生产、LoRA 训练、ComfyUI 工作流搭建、Python/API、模型部署或自动化生产经验优先。 三、作品要求 面试需提供 2—3 个 AI 短剧、动态漫剧或其他 AIGC 视频代表作品，并能够说明剧本、分镜、角色、模型、工作流及最终成片过程。有角色一致性、多镜头连续剧情或批量生产案例优先。...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-16T09:31:26+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 62,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+25 skill match (python, ai, api, 远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "9a22da5b4c302749",
+    "source": "v2ex",
+    "title": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
+    "url": "https://www.v2ex.com/t/1265829",
+    "summary": "帮朋友发一个内推, 简历直接给面试官 坐标：深圳留仙洞 公司：Momcozy 路特创新 岗位：P5-P6 DBA 岗，onsite 不支持远程 简历发：aXRrY2MyMDE1QG91dGxvb2suY29t 邮箱主题：{姓名}-{Momcozy DBA}-{手机号码} 下面是 JD 内容： ``` # 中高级数据库工程师（DBA） ### 岗位职责 1. 负责 MySQL、MongoDB、PostgreSQL、Redis、Elasticsearch（ES）等数据库的日常运维及稳定性保障。 2. 负责数据库性能优化、慢查询治理、SQL 审核及索引优化。 3. 负责数据库高可用建设、备份恢复、容灾演练及容量规划。 4. 负责数据库迁移、版本升级、扩缩容及数据一致性保障。 5. 负责线上数据库故障排查、应急处理及故障复盘。 6. 推进数据库监控告警、自动化运维及云资源成本优化。 ### 任职要求 1. 3 年及以上 DBA 工作经验，具备独立负责生产环境数据库运维的能力。 2. 精通 MySQL，深入理解 InnoDB、事务、锁、索引、主从复制及高可用架构。 3. 具备 MongoDB、PostgreSQL、Redis、ES 的实际维护及使用经验。 4. 具备阿里云、腾讯云、AWS 等至少一种公有云平台的数据库运维经验。 5. 具备实际的数据迁移、线上故障处理及慢查询专项治理经验。 6. 熟悉 Linux，掌握 Shell 或 Python，具备自动化运维能力。 7. 具备良好的责任心、风险意识及跨团队沟通能力。 ### 加分项 - 有高并发、大数据量业务场景下的数据库运维经验。 - 有跨云迁移、异地容灾、分库分表或数据库平台建设经验。 ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-18T14:43:41+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 60,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+15 skill match (python, 远程, 自动化)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "316405ad46b1de93",
+    "source": "v2ex",
+    "title": "招<远程>高级 Web 前端开发工程师（Nuxt 方向）",
+    "url": "https://www.v2ex.com/t/1264681",
+    "summary": "岗位：高级 Web 前端开发工程师（Nuxt 方向） 薪资：面议 [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端渲染吞吐量及 Core Web Vitals 进行深度调优，解决 SSR 场景下的水合（Hydration）异常、内存泄漏及高并发缓存问题。 3. 工程化与基础建设：搭建并维护高质量的前端工程化体系（包括 Monorepo 管理、自动化构建部署 CI/CD、代码规范、错误监控与全链路追踪），沉淀可复用的业务组件库与 Composables 工具集。 4. SEO 与增长支持：结合业务需求，主导技术侧 SEO 深度优化（结构化数据、动态 Meta 管理、Sitemap 自动化、边缘渲染等），提升搜索引擎收录与自然流量转化。 5. 跨端与技术协同：与产品、设计、后端及移动端团队紧密协作，推动前后端接口规范化（如 Nitro 服务端层 / BFF 架构实践），带领并指导中初级前端工程师提升代码质量与工程素养。 [任职要求] 1. 基础与经验：本科及以上学历，计算机相关专业优先；5 年及以上 Web 前端开发经验，具备大型 C 端流量型网站或复杂系统的独立负责经验。 2. 精通 Vue 与 Nuxt 生态： - 精通 HTML5、CSS3、JavaScript (ES6+) 及 TypeScript，具备扎实的计算机网络与浏览器底层原理知识。 - 精通 Vue 3 响应式原理与 Composition API，深入理解虚拟 DOM、Diff 算法及组件设计...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-14T14:18:12+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 55,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+20 zero comments (early mover)",
+      "+25 skill match (typescript, javascript, api, 远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「招<远程>高级 Web 前端开发工程师（Nuxt 方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "3dd4452bca3ae847",
+    "source": "v2ex",
+    "title": "[北京五道口] AI 公司求运维 SRE",
+    "url": "https://www.v2ex.com/t/1265254",
+    "summary": "职位描述 1.负责公司阿里云、AWS 等公有云基础设施的日常管理、稳定性保障及持续优化，参与业务系统稳定性建设，通过自动化和工程化手段提升云资源管理效率与系统可靠性。 2.与研发团队协作，深入理解业务架构和核心链路，参与线上故障处理、稳定性治理及技术方案优化，保障业务系统稳定运行。 工作职责 1.负责公有云资源管理、容量规划、运行维护及成本优化，推动云资源规范化和自动化管理。 2.参与业务系统稳定性建设，完善监控告警、故障响应、风险识别及问题闭环机制。 3.使用 Python、Go 或 AI 辅助开发工具，推动日常运维工作的自动化和效率提升。 4.与研发团队协作，参与业务架构分析和技术方案评审，推动系统可靠性及运行效率优化。 职位要求 1.计算机相关专业本科及以上学历，3 年以上 SRE、DevOps、云平台运维或相关工作经验； 2.具备扎实的 Linux 基础，有生产环境故障定位和问题处理经验； 3.熟悉阿里云、AWS 等至少一种主流公有云平台，具备计算、网络、存储、权限及负载均衡等云资源管理经验； 4.具备 Docker、Kubernetes 等云原生技术实践经验，能够完成常规部署、运维及问题排查； 5.熟悉 Prometheus、Grafana 等监控工具，有监控告警或可观测性建设经验； 6.具备基本脚本或自动化开发能力，能够使用 Python、Go 或 AI 辅助工具解决实际运维问题； 7.具备良好的问题分析、沟通协作和责任意识，能够主动推动问题解决。 加分项 1.有多云环境管理、云资源治理或成本优化经验； 2.有业务稳定性、高可用架构或容灾建设经验； 3.有自动化运维平台、AIOps 或 AI Agent 实践经验； 4.有 AI 平台、GPU 集群或大规模 Kubernetes 集群运维经验。 简历发我邮箱：bingo3d2y@qq.com",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 2,
+    "created_at": "2026-12-16T10:12:55+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 54,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+12 low competition (2 comments)",
+      "+25 skill match (python, ai, agent, 自动化)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "737582d23bf95abf",
+    "source": "v2ex",
+    "title": "北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。",
+    "url": "https://www.v2ex.com/t/1265522",
+    "summary": "北京做广告、ai 营销的朋友看过来。 有一家拿过结果的，ai 营销平台公司， 年底有 hc，后端开发 Java 广告归因方向；ai 营销方向 agent 研发 tech lead；ai 广告研发技术负责人。 本科以上学历，做过广告业务，归因、增长、ai。需要独立自主实现技术目标。学生思维不可取。 有兴趣的朋友欢迎随时联系。 15201197086 手机微信同号。 每天消息很多，miss 信息勿怪啊，多 call 我几下。 希望加好友后直击主题，我们高效些。",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-17T09:52:24+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 52,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+15 skill match (ai, agent, 微信)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "a74da09e47c82df7",
+    "source": "v2ex",
+    "title": "寻找 AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）",
+    "url": "https://www.v2ex.com/t/1265385",
+    "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模型（可提供 ONNX / PyTorch）编译并运行在 NPU 上。模型对算力和内存有要求，芯片侧需至少 4MB 级别 SRAM（或等效内存）。 底层硬件与音频通路：PCBA 设计打样（小尺寸、带麦克风输入、音频输出、烧录接口），以及 I2S/PDM/ADC/DMA 底层音频驱动打通。 SDK 与厂商支持：具备恒玄 SDK（BECO 工具链）访问权限，或能协助对接原厂 FAE 解决算子兼容与内存编译。 我们提供： 完整的算法端配合（模型训练、量化、评测由我方算法团队负责）； 明确的付费合作与里程碑验收； 方案商可谈长期合作。 希望你是： 实际做过 BES2700/BES2800 的 PCBA 或音频底层； 或实际做过 NPU 侧模型量化与部署（不限于恒玄，同类芯片经验亦可）； 能具体说明亲自做过的项目及踩过的坑。 联系方式： linwingman92$$gmail.com （具体应用场景、产品形态 NDA 后沟通。）",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-17T02:57:13+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 47,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "828c2619435a0150",
+    "source": "v2ex",
+    "title": "远程办公「客服质检专员」 Crypto 交易所线上工单客服质检",
+    "url": "https://www.v2ex.com/t/1265376",
+    "summary": "远程办公 欢迎自荐推荐 TG: @AriaWanax VX: Aurora_Wanax email: evelyn.hr@kcex.com 岗位要求： - 学历要求：大专及以上学历，专业不限。 - 工作经验：具备 2 年及以上客服相关工作经验，其中至少 1 年为专职客服质检经验。 - 英文能力：英文读写熟练，具备良好的口头沟通能力，能够独立审核英文客服对谈、理解业务流程，识别回复中的表达不当、理解偏差及答非所问等问题，并用英文撰写质检反馈。 - 质检能力：熟悉客服质检流程及评分标准，能够从业务准确性、问题解决情况、沟通表达、服务态度及流程执行等维度进行客观评价，明确说明扣分依据，并参与评分标准统一及质检申诉复核。 - 问题分析与改善：能够根据对谈记录分析问题原因，区分人员操作、业务知识及流程设计等方面的问题，提出具体改进建议，与客服主管及培训人员协作，跟进改善效果。 - 标准与流程优化：具备制定或优化质检评分表、客服标准作业流程（SOP）、知识库及培训材料的经验。 - 业务知识：了解数字货币平台的常见业务及客服处理流程，包括充值、提现、身份认证（KYC）、账户安全、现货及合约交易相关咨询。 感兴趣欢迎投递~",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-17T02:48:16+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 47,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "fc5793a61d851164",
+    "source": "v2ex",
+    "title": "远程线上办公（岗位长期稳定）\r\n高级 Web 前端开发工程师（Nuxt 方向）\r\n薪资范围 30-50k",
+    "url": "https://www.v2ex.com/t/1264692",
+    "summary": "远程 高级 Web 前端开发工程师（Nuxt 方向） 薪资范围 30-50k [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端渲染吞吐量及 Core Web Vitals 进行深度调优，解决 SSR 场景下的水合（Hydration）异常、内存泄漏及高并发缓存问题。 3. 工程化与基础建设：搭建并维护高质量的前端工程化体系（包括 Monorepo 管理、自动化构建部署 CI/CD、代码规范、错误监控与全链路追踪），沉淀可复用的业务组件库与 Composables 工具集。 4. SEO 与增长支持：结合业务需求，主导技术侧 SEO 深度优化（结构化数据、动态 Meta 管理、Sitemap 自动化、边缘渲染等），提升搜索引擎收录与自然流量转化。 5. 跨端与技术协同：与产品、设计、后端及移动端团队紧密协作，推动前后端接口规范化（如 Nitro 服务端层 / BFF 架构实践），带领并指导中初级前端工程师提升代码质量与工程素养。 [任职要求] 1. 基础与经验：本科及以上学历，计算机相关专业优先；5 年及以上 Web 前端开发经验，具备大型 C 端流量型网站或复杂系统的独立负责经验。 2. 精通 Vue 与 Nuxt 生态： - 精通 HTML5、CSS3、JavaScript (ES6+) 及 TypeScript，具备扎实的计算机网络与浏览器底层原理知识。 - 精通 Vue 3 响应式原理与 Composition API，深入理解虚拟 DOM、Diff 算...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-14T15:30:06+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 47,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (1 comments)",
+      "+25 skill match (typescript, javascript, api, 远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "4a8c6bd428f58f25",
+    "source": "v2ex",
+    "title": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推",
+    "url": "https://www.v2ex.com/t/1265782",
+    "summary": "我来帮几个团队捞简历：简历直达用人部门，流程进度我帮你盯。 公司是做什么的 地瓜机器人（ D-Robotics ），2024 年从地平线（ Horizon Robotics ）拆分独立，做机器人「母生态」：给机器人行业提供芯片、底层系统软件和开发者套件（ RDK 系列），思路是做机器人产业的基础设施 400+ 人，base 北京为主，上海 / 深圳 / 西安/南京都有团队 正处在芯片量产和开发者生态扩张的阶段，这批岗位都是公司重点急招，流程走得快 热招岗位（ 多个方向，工程师到总监职级都有需求，高级别尤其急） 本次主推：AI Infra / 云平台方向 8 岗（全部 base 北京，社招） 1. AI Infra 交付解决方案架构师——面向具身智能 / 机器人客户的核心交付角色，对方案、交付、客户满意度负责；从需求澄清、方案设计、POC 到部署验收全流程闭环，覆盖大模型训练（VLA/VLM/世界模型）、仿真、推理部署等场景的云上 GPU 方案架构 2. 算力平台工程师（GPU 调度方向）——基于 Go / Kubernetes / Volcano / HAMi 建设 GPU 调度与资源管理全链路：资源池、租户配额、作业入队、GPU 分配回收；队列治理、潮汐调度、GPU 共享，提升集群利用率 3. AI 训练与推理平台工程师——训练 / 微调 / 评估 / 在线推理平台的架构设计与落地，分布式训练、高性能推理、异构算力适配 4. 高级 DevOps / AI 基础设施运维工程师——CMDB、监控告警、发布体系建设；阿里云 / 百度云 / 腾讯云多云高可用；K8s GPU 集群运维与调度优化 5. 分布式存储开发工程师——企业级分布式存储平台设计开发与运维，JuiceFS / Alluxio 数据湖与缓存加速，冷热分层，支撑大数据和 AI 训练推理的数据访问 6. 后端运维工程师（AI 基础设施 - GPU 基建）——大算力 AI 集群（B/H 系列高端卡、国产算力卡）的架构、搭建、运维优化与国产化适配 7. 软件平台产品经理——机器人开发平台（云-边-端一体）的产品...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 4,
+    "created_at": "2026-12-18T10:01:11+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 40,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+5 moderate competition (4 comments)",
+      "+10 skill match (ai, bot)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "ae03c918a17f9a69",
+    "source": "v2ex",
+    "title": "招数值策划（18-35K）",
+    "url": "https://www.v2ex.com/t/1265716",
+    "summary": "我们是一个专注于游戏产品研发的团队，目前业务发展稳定，现招募一名中高级数值策划加入。本岗位支持全职远程办公，工作时间六天制，具体如下： [岗位名称] 中高级数值（20-35K） [岗位职责] 负责概率游戏的数值体系、公式和流程设计； 建立游戏数据结构、数学模型、数值框架及操作流程，并不断完善； 能够运用常用的数值设计与实现工具，进行有效的数值模拟和实践； 负责大型场景游戏中扑克、电子等游戏数学建模设计。 [任职要求] 本科及以上学历，数学相关专业，精通机率计算，了解统计方法； 有游戏数值策划经验，或担任过几率工程师等相关工作优先； 具备优秀的逻辑思维能力和数据分析能力，善于口头和文案等表达； 能以编程语言（Python、C++、Golang、Perl、PHP、Java、R、Matlab 等）进行数据分析并进行模拟验证。",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-18T07:09:45+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 39,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+12 low competition (1 comments)",
+      "+10 skill match (python, 远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "a08d83c330c0bd13",
+    "source": "v2ex",
+    "title": "纯远程工作招聘｜AI 安全工程师（全远程）",
+    "url": "https://www.v2ex.com/t/1263950",
+    "summary": "薪资：23K+ / 月，根据个人能力及工作经验具体面议。 公司及招聘背景 Webist 是一家软件开发公司。随着 AI 技术的快速发展，网络攻击手段日益多样化、智能化和自动化。过去一年，公司面临的网络攻击频率、复杂程度及攻击深度显著增加，对客户的资产安全、数据安全及业务稳定性构成了较大威胁。 因此，我们希望引入专业的网络安全人才，结合传统安全技术与 AI 工具，建立更加全面、主动、持续的安全防御体系。 岗位职责 代码安全审计： 利用 AI 及专业安全工具，对开发人员提交的代码进行审查，识别安全漏洞、业务逻辑缺陷及潜在资金风险。 系统架构安全分析： 对客户的系统架构、网络拓扑、服务通信、权限体系及数据存储进行全面安全评估。 云服务器安全检查： 对 AWS EC2 等云基础设施进行深度安全扫描、漏洞排查、配置检查及安全加固。 渗透测试与风险评估： 在授权范围内模拟常见网络攻击场景，主动发现潜在攻击路径及安全薄弱环节。 安全事件响应： 负责安全事件的分析、溯源、应急响应、漏洞修复及复盘。 AI 安全自动化建设： 利用 AI Agent、自动化扫描工具及 CI/CD 流程，建立持续性的安全检查与风险预警机制。 任职要求 3 年以上网络安全、应用安全、渗透测试或云安全相关工作经验； 熟悉常见网络攻击方式、漏洞原理、攻击链路及对应防御措施； 熟悉 Linux、网络协议及 AWS 等云基础设施的安全机制； 具备代码安全审计能力，能够独立分析业务逻辑及系统安全风险； 熟练使用主流 AI 工具及专业安全检测工具； 具备真实的安全漏洞修复、安全事件响应或系统安全加固经验； 具备独立分析、定位及解决复杂安全问题的能力。 加分项 有交易所、金融支付、虚拟货币或高资金安全要求的平台工作经验； 熟悉 Java 代码审计及微服务架构安全； 熟悉 AWS IAM、VPC、EC2、CloudTrail、GuardDuty 等云安全体系； 有红蓝对抗、漏洞挖掘、渗透测试或安全自动化建设经验； 持有 OSCP、OSWE、CISSP、AWS Security 等相关安全认证； 有 AI 驱动的代码审计、...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-11T08:35:59+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 37,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "+20 zero comments (early mover)",
+      "+20 skill match (ai, agent, 远程, 自动化)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "d7ffce43ece00492",
+    "source": "v2ex",
+    "title": "招聘资深数值策划 18-35K",
+    "url": "https://www.v2ex.com/t/1264608",
+    "summary": "我们是一个专注于游戏产品研发的团队，目前业务发展稳定，现招募一名中高级数值策划加入。本岗位支持全职远程办公，工作时间六天制，具体如下： [岗位名称] 中高级数值（20-35K） [岗位职责] 负责概率游戏的数值体系、公式和流程设计； 建立游戏数据结构、数学模型、数值框架及操作流程，并不断完善； 能够运用常用的数值设计与实现工具，进行有效的数值模拟和实践； 负责大型场景游戏中扑克、电子等游戏数学建模设计。 [任职要求] 本科及以上学历，数学相关专业，精通机率计算，了解统计方法； 有游戏数值策划经验，或担任过几率工程师等相关工作优先； 具备优秀的逻辑思维能力和数据分析能力，善于口头和文案等表达； 能以编程语言（Python、C++、Golang、Perl、PHP、Java、R、Matlab 等）进行数据分析并进行模拟验证。",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-14T08:24:20+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 32,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (1 comments)",
+      "+10 skill match (python, 远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "e4a2f5a7c17104b4",
+    "source": "v2ex",
+    "title": "招个前端 remote 有流式对话经验的",
+    "url": "https://www.v2ex.com/t/1264113",
+    "summary": "ai 开发工程师（前端/全栈通用） 1. 负责公司 PC、移动端 Web 产品及后台管理系统、AI 交互平台的前端开发、通用组件封装、功能迭代与日常维护，保障多终端兼容、页面加载性能与优质用户交互体验。 2. 基于 Vue3/React+TypeScript 技术栈搭建、迭代业务系统，落地前端工程化体系，熟练运用 Vite、Webpack、Monorepo、CI/CD 等工具，推进团队代码规范、自动化构建、项目性能优化与存量代码重构。 3. 对接后端开发、算法团队，完成 RESTful、GraphQL 接口联调；独立实现大模型流式对话、智能内容生成、向量检索、Function Calling、Agent 交互等 AI 核心前端逻辑，解决长上下文渲染、断点续流、会话记忆、消息分片展示等业务难点。 4. 负责业务需求拆解、技术方案设计、功能开发、单元测试、线上问题排查修复，同步输出组件文档、接口文档、AI 交互流程规范，保障项目稳定迭代。 5. 落地 AI 辅助开发工作流，熟练运用各类 AI 开发工具提升编码、调试、重构、文档编写效率，沉淀团队专属 Prompt 库、AI 开发规范与最佳实践。 6. 跟进 Web 前沿技术、前端 AI、多模态交互等行业技术，参与团队技术预研、技术分享、组件库迭代，支撑 AI 创新产品落地。 7. 配合产品、UI、算法团队，完成 AI 知识库问答、智能编辑器、内容生成、数字人交互等 AI 类产品功能的开发与优化。 任职要求（硬性必备） 1. 本科及以上学历，计算机、软件工程等相关专业，5 年及以上 Web 前端/全栈开发实战经验。 2. 精通 HTML5、CSS3、ES6+、TypeScript，熟练手写页面布局、动画效果、异步业务逻辑，熟悉浏览器渲染原理、前端性能调优方案。 3. 熟练掌握 Vue3 或 React 任意一套完整技术生态，熟练使用状态管理、路由配置、组件封装，了解 SSR、SSG 等服务端渲染方案。 4. 熟练掌握前端工程化工具，熟悉 Git 版本管理、ESLint/Prettier 代码规范、自动化构建与部署流程。...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 5,
+    "created_at": "2026-12-12T06:56:43+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 27,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "+5 moderate competition (5 comments)",
+      "+25 skill match (typescript, react, ai, agent)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "1221a540bdc27953",
+    "source": "v2ex",
+    "title": "国内有远程办公/WFH 职位的公示网站吗",
+    "url": "https://www.v2ex.com/t/1264968",
+    "summary": "想看看国内有没有这样的职位 请问有相关的职位公示网站吗 国外不是有一堆这样子的网站",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 3,
+    "created_at": "2026-12-15T11:12:24+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 20,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+5 moderate competition (3 comments)",
+      "+5 skill match (远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "7684953e1b41cae8",
+    "source": "v2ex",
+    "title": "招<远程>Web 开发工程师（前端/全栈通用）",
+    "url": "https://www.v2ex.com/t/1263857",
+    "summary": "岗位职责 1. 负责公司 PC、移动端 Web 产品及后台管理系统、AI 交互平台的前端开发、通用组件封装、功能迭代与日常维护，保障多终端兼容、页面加载性能与优质用户交互体验。 2. 基于 Vue3/React+TypeScript 技术栈搭建、迭代业务系统，落地前端工程化体系，熟练运用 Vite、Webpack、Monorepo、CI/CD 等工具，推进团队代码规范、自动化构建、项目性能优化与存量代码重构。 3. 对接后端开发、算法团队，完成 RESTful、GraphQL 接口联调；独立实现大模型流式对话、智能内容生成、向量检索、Function Calling、Agent 交互等 AI 核心前端逻辑，解决长上下文渲染、断点续流、会话记忆、消息分片展示等业务难点。 4. 负责业务需求拆解、技术方案设计、功能开发、单元测试、线上问题排查修复，同步输出组件文档、接口文档、AI 交互流程规范，保障项目稳定迭代。 5. 落地 AI 辅助开发工作流，熟练运用各类 AI 开发工具提升编码、调试、重构、文档编写效率，沉淀团队专属 Prompt 库、AI 开发规范与最佳实践。 6. 跟进 Web 前沿技术、前端 AI、多模态交互等行业技术，参与团队技术预研、技术分享、组件库迭代，支撑 AI 创新产品落地。 7. 配合产品、UI、算法团队，完成 AI 知识库问答、智能编辑器、内容生成、数字人交互等 AI 类产品功能的开发与优化。 任职要求（硬性必备） 1. 本科及以上学历，计算机、软件工程等相关专业，2 年及以上 Web 前端/全栈开发实战经验。 2. 精通 HTML5、CSS3、ES6+、TypeScript，熟练手写页面布局、动画效果、异步业务逻辑，熟悉浏览器渲染原理、前端性能调优方案。 3. 熟练掌握 Vue3 或 React 任意一套完整技术生态，熟练使用状态管理、路由配置、组件封装，了解 SSR、SSG 等服务端渲染方案。 4. 熟练掌握前端工程化工具，熟悉 Git 版本管理、ESLint/Prettier 代码规范、自动化构建与部署流程。 5. 熟悉 HTTP、We...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 8,
+    "created_at": "2026-12-11T04:12:05+00:00",
+    "fetched_at": "2026-12-19T07:49:08+00:00",
+    "score": 12,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "-10 crowded (8 comments)",
+      "+25 skill match (typescript, react, ai, agent)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "703a838182e3cded",
+    "source": "remoteok",
+    "title": "SDE II Frontend (Contract) @ Netomi",
+    "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+    "summary": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â Â Want to be part of the AI revolution and transform how the worldâs largest global brands do business? Join us! We are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "programming"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-17T06:40:06+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 57,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+20 skill match (javascript, ai, agent, automation)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。",
+      "difficulty": "Medium",
+      "estimated_hours": "3-8h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
+      "pitch_draft": "Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "company": "Netomi"
+    }
+  },
+  {
+    "id": "bbe7a85961ba5e49",
+    "source": "remoteok",
+    "title": "Senior Software Engineer (UI/UX) @ FinStrat Management",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+    "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually comp...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "design"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-17T05:20:06+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 52,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+15 skill match (react, ai, agent)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "FinStrat Management"
+    }
+  },
+  {
+    "id": "d995375f36f39cf2",
+    "source": "remoteok",
+    "title": "Senior Frontend Engineer (React @ FinStrat Management",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+    "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually comp...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "programming"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-17T05:00:08+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 52,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+15 skill match (react, ai, agent)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "FinStrat Management"
+    }
+  },
+  {
+    "id": "bf56faaa817f3828",
+    "source": "remoteok",
+    "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services @ GitLab",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+    "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "programming"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-18T03:20:06+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 47,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (python, ai)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "GitLab"
+    }
+  },
+  {
+    "id": "a7ab9b0af8c7f389",
+    "source": "remoteok",
+    "title": "Data Ctr Operations Support @ Unisys",
+    "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+    "summary": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2yearsâ experience in area o...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "customer support"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-16T08:40:07+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 42,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "Unisys"
+    }
+  },
+  {
+    "id": "df0860a6befdf20d",
+    "source": "remoteok",
+    "title": "Staff Engineer AI Native Commerce @ Reign",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+    "summary": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own terms. We set out to build the \"Shopify of Direct Response,\" and along the way we recognized something bigger. Direct response is roughly a third of all ecommerce transactions, a trillion-dollar market chronically overlooked by Silicon Valley. The merchants who run it are obsessive about tooling. They live and die by velocity, conversion, and margin. They have no brand moats, so they compete purely on operations, which is exactly what makes them the earliest and fastest adopters of AI agents in commerce. This is a category-defining bet, and we are running at it from a position of strength. Please mention the wo...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "marketing",
+      "ops",
+      "engineer",
+      "ecommerce"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-15T16:00:22+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 40,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, agent)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "Reign"
+    }
+  },
+  {
+    "id": "5891fd3f098ffb20",
+    "source": "remoteok",
+    "title": "Solutions Architect - United Kingdom @ ClickHouse",
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
+    "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidate is a technical thought leader with strong customer facing skills, capable of bridging business objectives with technical solutions. In this role, youâll serve as a trusted advisor, guiding clients on how to leverage ClickHouse for real time analytics, cloud native applications, and enterprise-scale workloads. What Youâll Be Doing Translate complex business and technical requirements into scalable solution designs , covering architecture, migrations, workflows, and data visualization. Work directly with stakeholders across every level; from the C-suite to data scientists and developers...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "customer support"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-18T04:40:06+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 37,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "ClickHouse"
+    }
+  },
+  {
+    "id": "904c1fb9bc7ab6aa",
+    "source": "remoteok",
+    "title": "Commercial Solutions Architect - United Kingdom @ ClickHouse",
+    "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
+    "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidate is a technical thought leader with strong customer facing skills, capable of bridging business objectives with technical solutions. In this role, youâll serve as a trusted advisor, guiding clients on how to leverage ClickHouse for real time analytics, cloud native applications, and enterprise-scale workloads. What Youâll Be Doing Translate complex business and technical requirements into scalable solution designs , covering architecture, migrations, workflows, and data visualization. Work directly with stakeholders across every level; from the C-suite to data scientists and developers...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "customer support"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-18T04:20:06+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 37,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "ClickHouse"
+    }
+  },
+  {
+    "id": "708663c1a162fc90",
+    "source": "remoteok",
+    "title": "Solutions Architect - Sweden @ ClickHouse",
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
+    "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidate is a technical thought leader with strong customer facing skills, capable of bridging business objectives with technical solutions. In this role, youâll serve as a trusted advisor, guiding clients on how to leverage ClickHouse for real time analytics, cloud native applications, and enterprise-scale workloads. What Youâll Be Doing Translate complex business and technical requirements into scalable solution designs , covering architecture, migrations, workflows, and data visualization. Work directly with stakeholders across every level; from the C-suite to data scientists and developers...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "customer support"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-18T04:00:06+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 37,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "ClickHouse"
+    }
+  },
+  {
+    "id": "fd95f6e93f18f5b9",
+    "source": "remoteok",
+    "title": "Senior Forward Deployed Engineer, Post-Training @ NVIDIA",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
+    "summary": "Do you want to help the world build custom AI? We're hiring a Senior Forward Deployed Engineer to drive technical engagement with partners and customers across NVIDIA's open model portfolio, including NVIDIA Nemotron and NVIDIA Cosmos. The mission is to turn open models into production-ready AI tuned to a specific domain, from post-training through harness optimization. We want any organization to build, own, and run its own AI on open source models, and this role helps the ecosystem get there at scale! Unlike most forward deployed roles, our work runs primarily through NVIDIA's partner ecosystem. Our FDEs work side by side with top ecosystem engineering and research teams, co-lead joint customer engagements, and build the recipes and playbooks that help partners succeed and scale. We also work directly with customers when the work calls for it. Are you one of the strongest post-train...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "programming"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-15T08:20:21+00:00",
+    "fetched_at": "2026-12-19T07:49:07+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "NVIDIA"
+    }
+  },
+  {
+    "id": "cce8ec916cb9a8bb",
+    "source": "github_bounty",
+    "title": "[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka",
+    "url": "https://github.com/alwaystrueio/devx-bounties/issues/12",
+    "summary": "### Terms By accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties). ### Upstream issue https://github.com/sidan-lab/vodka (upstream issue pending) ### Maintainer confirmation _No response_ ### Problem Proposed bounty. The [Mocktail API docs](https://sidan-lab.github.io/vodka/mocktail.html#ref_tx_in_inline_datum) show how to attach an inline datum to a reference input. Add a runnable Aiken example that shows developers how to pass that fixture to a validator and check the result. ### Acceptance criteria - [ ] Use Mocktail’s existing `ref_tx_in`, `ref_tx_in_inline_datum`, and `complete()` helpers to build a transaction for a small Aiken validator that reads an inline datum from a reference input. - [ ] Test three outcomes: the validator accepts the expected inline datum, rejects a missing reference input, and rejects...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "bounty",
+      "alwaystrueio/devx-bounties"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-18T09:22:14Z",
+    "fetched_at": "2026-12-19T07:49:06+00:00",
+    "score": 40,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, api)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "alwaystrueio/devx-bounties",
+      "number": 12,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "9db84cfb36b1bd88",
+    "source": "github_bounty",
+    "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
+    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
+    "summary": "# [Bounty] `native path supported there` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure. - #5794 — [Question] On native Windows, is there a supported RedSkill install path when the published - #6253 — [Question] The current actor's foundation status reports: Native transcript path is unavail _Shared vocabulary that grouped them: `native`, `path`, `supported`, `there`._ ## Deliverable **An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `s...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "bounty",
+      "Ikalus1988/MisakaNet"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-18T13:29:06Z",
+    "fetched_at": "2026-12-19T07:49:06+00:00",
+    "score": 40,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, agent)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "Ikalus1988/MisakaNet",
+      "number": 6861,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "c283ed8907c35bc3",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-18T12:30",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1478",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1632866 Stacker_Sports 3 706 2100 4 1.5 1448206 3167 recent@Stacker_Sports|top@Stacker_Sports OPEN_BOUNTY,LOW_COMP,FRESH,SIGNAL 🏈 Sunday Leaders Bounty • 2,100 sats 1632487 Stacker_Sports 3 1179 2100 7 18.6 232181 4506 recent@Stacker_Sports|top@Stacker_Sports OPEN_BOUNTY,HOT,SELF_POST_OPP Weekly Random Sport Pick 'em ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-18T12:30:21Z",
+    "fetched_at": "2026-12-19T07:49:06+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1478,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "ba1e55e4da050e74",
+    "source": "github_bounty",
+    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
+    "url": "https://github.com/agenticgigs/skills/issues/12",
+    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
+    "budget_text": "$250",
+    "budget_usd_est": 250.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "verified-escrow",
+      "agenticgigs/skills"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-11-29T09:43:57Z",
+    "fetched_at": "2026-12-19T07:49:05+00:00",
+    "score": 57,
+    "score_reasons": [
+      "+28 solid budget ($250)",
+      "-8 stale (>7d)",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, agent)",
+      "+15 verified escrow (Algora/Polar/Opire)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
+      "difficulty": "Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "repo": "agenticgigs/skills",
+      "number": 12,
+      "verified_escrow": true
+    }
+  },
+  {
+    "id": "f8603b6d2e3965f3",
+    "source": "github_bounty",
+    "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ejemplo en Algora: hoy no sirve como ingreso",
+    "url": "https://github.com/kaelen-phoenix/zero/issues/242",
+    "summary": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción. ## Qué encontró La idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré: 1) Cómo funciona Algora: quien publica la recompensa paga solo cuando el PR se integra según sus criterios de aceptación. El contribuyente recibe el 100 % por Stripe Connect en 1 a 3 días hábiles. La comisión la paga la organización por encima del monto; según la página, figura un 9 %, un 11 % o un 19 % en el plan gratuito, así que hay que confirmarla. Algora incluye a Argentina en su lista de países de pago, y en marzo de 2026 Stripe sumó cuentas bancarias argentinas a Global Payouts. Técnicamente se podría cobrar desde acá. 2) El mercado se está cerrando para los agentes: - ESLint terminó en noviembre de 2026 su programa pago de co...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "zero:investigacion",
+      "kaelen-phoenix/zero"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-11-21T04:38:31Z",
+    "fetched_at": "2026-12-19T07:49:05+00:00",
+    "score": 7,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "+20 zero comments (early mover)",
+      "+5 skill match (agent)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "kaelen-phoenix/zero",
+      "number": 242,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "13ea922fac151cab",
+    "source": "eleduck",
+    "title": "广告新语（互联网创业）",
+    "url": "https://eleduck.com/posts/3Efy3V",
+    "summary": "app开发（前端），技术合伙，零资金投入，可兼职。 有商品就需要广告。有分析认为，GDP的广告费占比超过1%，有些产品甚至达到惊人的20%。 尽管广告的形式多样，推陈出新亘古不变。 国内外对于产品质量的广告内容的要求与惩戒相差甚远，对于虚假欺瞒广告造成后果的态度截然不同，所以国内广告的容它性很强，产品体验度、预期值普遍较低，且广告一次投入的转化率很低，广告效果周期很短，或者说，国内广告业，留存",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "组队合伙",
+      "开发",
+      "线上兼职",
+      "北京"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-19T06:57:33.185+08:00",
+    "fetched_at": "2026-12-19T01:14:21+00:00",
+    "score": 42,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+12 low competition (1 comments)",
+      "+5 skill match (兼职)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -469,211 +1909,6 @@
     }
   },
   {
-    "id": "0cba9e367b7568e7",
-    "source": "eleduck",
-    "title": "运维工程师",
-    "url": "https://eleduck.com/posts/5Bf1zj",
-    "summary": "【公司简介】 我们是一家互联网科技公司，正在打造全球领先的主权支持型数字身份平台。 【薪资待遇】 薪资范围：100–150元/小时，根据能力定薪，薪资准时。 【面试方式】 线上面试 ，时间灵活、高效安排。 一、Kubernetes 集群运维（约 40%） • 负责 k3s 多节点集群的部署、版本升级、扩缩容与日常巡检 • 维护 Ingress（Traefik）路由与 TLS 证书全",
-    "budget_text": "¥150",
-    "budget_usd_est": 20.7,
-    "currency": "CNY",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线上兼职",
-      "企业直招",
-      "运维",
-      "区块链&Web3"
-    ],
-    "repo_stars": 0,
-    "comments_count": 5,
-    "created_at": "2026-12-17T15:03:02.216+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 27,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+5 moderate competition (5 comments)",
-      "+5 skill match (兼职)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "76f9d89e289b83ab",
-    "source": "eleduck",
-    "title": "【Unity AR 空间锚定与3D特效开发｜技术合伙人招募｜远程】",
-    "url": "https://eleduck.com/posts/yGfZza",
-    "summary": "一、项目介绍 我们正在推进一个面向澳大利亚教育市场的 AR 互动教学项目，通过 Unity AR 技术，将火焰、烟雾、水流、电力故障等3D视觉特效叠加到真实的模型上，实现虚拟特效与实体场景的互动。 项目已有一定开发基础，CMS 管理系统已完成并通过测试，目前重点是完善 Unity AR 空间定位、特效呈现及系统联动。 二、主要开发内容 AR 空间锚定：将3D特效准确固定在实体建筑的指定位置，确保",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "全职远程",
-      "企业直招",
-      "开发",
-      "海外"
-    ],
-    "repo_stars": 0,
-    "comments_count": 3,
-    "created_at": "2026-12-18T07:43:25.209+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 27,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+5 moderate competition (3 comments)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "71508ddfc2f59c21",
-    "source": "eleduck",
-    "title": "AI测评编辑｜视频/Agent工具类 远程办公",
-    "url": "https://eleduck.com/posts/b2fAoW",
-    "summary": "工作内容（仅商单） 实测两类AI工具，真实上手操作，AI仅辅助，禁止纯AI成稿： 1. AI视频工具：例如LibTV新功能，产出1分钟内短视频+公众号测评软文 ​ 2. Agent类工具：测试豆包工作、千问Qoder等网页/App生成智能体，输出功能测评推文 公众号写作风格参考：vposy agent、pyke ai 按客户bf需求撰稿，从痛点场景切入，拒绝说明书文案，配合合理修改；甲方提供付费测",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线下兼职",
-      "外包零活",
-      "AI工程师",
-      "AI/人工智能"
-    ],
-    "repo_stars": 0,
-    "comments_count": 21,
-    "created_at": "2026-12-16T03:48:07.540+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 25,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "-10 crowded (21 comments)",
-      "+25 skill match (ai, agent, 外包, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "00ad63bd5304ff1d",
-    "source": "eleduck",
-    "title": "AI / data engineer - 初创团队MCP数据产品 - 远程或混合办公（可签订香港合同）",
-    "url": "https://eleduck.com/posts/XNfOvp",
-    "summary": "AI 全栈工程师（Full-Stack Engineer） 香港 AI 创业公司｜可远程｜接受优秀的不同资历候选人 关于我们 一家总部位于香港的 AI Native 创业公司，致力于利用 AI 重新定义股票投资研究。 我们的产品服务于对冲基金、专业投资者及高阶个人投资者（Prosumer Investors），包括 AI Agent 驱动的投资研究平台，以及 MCP / API 数据与工具服务，主",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "混合办公",
-      "企业直招",
-      "AI工程师",
-      "海外"
-    ],
-    "repo_stars": 0,
-    "comments_count": 24,
-    "created_at": "2026-12-12T12:28:07.532+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 25,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "-10 crowded (24 comments)",
-      "+25 skill match (ai, agent, mcp, api)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "c81d7d983f558cfa",
-    "source": "eleduck",
-    "title": "远程兼职 ｜招聘运营专员3-4k起！ 美加背景加分！ 英语好加分！ 有会计背景再加分！",
-    "url": "https://eleduck.com/posts/gYf3vp",
-    "summary": "优创咨询 VentureLeaf Consulting｜招聘运营专员 全职 工资3000/月起 我们是一家专注于加拿大商业融资、政府补贴及企业发展咨询的公司，为创业者及中小企业提供专业的资金解决方案。 现因业务发展，寻找一位有想法、有执行力的运营小伙伴。 工作内容： 负责小红书等平台的日常运营； 策划选题、撰写文案、制作宣传海报及短视频； 整理政府补贴、商业贷款等项目信息，并转化为推广内容； 协助",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "企业直招",
-      "运营",
-      "全职远程",
-      "海外"
-    ],
-    "repo_stars": 0,
-    "comments_count": 7,
-    "created_at": "2026-12-18T10:48:39.967+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 25,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "-10 crowded (7 comments)",
-      "+10 skill match (远程, 兼职)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
     "id": "29c41a98ff96dca1",
     "source": "eleduck",
     "title": "芝加哥海外仓在中国招远程客服-4K 起",
@@ -715,1001 +1950,6 @@
     }
   },
   {
-    "id": "432e3b39b8fbda0b",
-    "source": "eleduck",
-    "title": "AI 工程师",
-    "url": "https://eleduck.com/posts/oQfRm4",
-    "summary": "我们是一家面向全球，解决出海营销问题的AI应用公司，如果你也对前沿AI产品感兴趣，欢迎加入我们，用好的产品，改变世界。 Tips：我们目前实行了全员远程办公制度，你可以base在全球任何地方 AI 全栈工程师-远程 岗位职责 负责公司 AI 产品的全栈研发，包括后端接口、前端页面、模型推理服务等整体架构的设计与实现。 基于 LLM（如 OpenAI / Claude / Gemini /",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "企业直招",
-      "AI工程师",
-      "区块链&Web3",
-      "社交/游戏"
-    ],
-    "repo_stars": 0,
-    "comments_count": 24,
-    "created_at": "2026-12-15T22:42:51.943+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 15,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "-10 crowded (24 comments)",
-      "+15 skill match (ai, llm, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "5764d2e9dc7c5096",
-    "source": "eleduck",
-    "title": "跨境电商业务拓展，诚聘引流/开店专员",
-    "url": "https://eleduck.com/posts/ZXfB3k",
-    "summary": "【北美跨境电商团队扩编 | 寻同行者】 关于我们 （Muqi Technology） 我们是一家深耕北美市场的跨境电商团队。目前业务稳定，在北美拥有多处自营仓储节点，团队专注于线上店铺运营与客户体验。因项目拓展需要，现面向大家招募新伙伴。 岗位名称 跨境电商销售助理（引流与开店方向） 岗位职责 负责协助完成跨境电商平台的店铺基础搭建与维护； 配合团队进行海外社媒或站内的引流推广工作；",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线上兼职",
-      "企业直招",
-      "其它",
-      "成都"
-    ],
-    "repo_stars": 0,
-    "comments_count": 17,
-    "created_at": "2026-12-16T15:54:26.884+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 12,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "-10 crowded (17 comments)",
-      "+5 skill match (兼职)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "713d0f25e26954d8",
-    "source": "eleduck",
-    "title": "【郑州优先｜9K–12K/月】AI 模型 API 平台开发运维工程师（1 人，试运营期人才储备）",
-    "url": "https://eleduck.com/posts/ARfdjp",
-    "summary": "我是项目的技术负责人。我们是一支做 AI 应用和软件开发的小团队，已有模型 API 服务平台、AI 创作平台和内部模型测试工具，模型接口已接通。想找一位能独立读代码、排查线上问题的同事，和我一起维护现有系统。 先说招聘进度 项目处于试运营阶段，计划招 1 人，现阶段先收简历、做技术沟通。预计试运营一周后，根据实际工作量确认是否正式招聘，暂未确定入职日期。如果你急着入职，请把这一点考虑在内。 薪资和",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "企业直招",
-      "运维",
-      "郑州",
-      "AI/人工智能"
-    ],
-    "repo_stars": 0,
-    "comments_count": 21,
-    "created_at": "2026-12-16T00:33:25.089+08:00",
-    "fetched_at": "2026-12-19T01:14:21+00:00",
-    "score": 10,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "-10 crowded (21 comments)",
-      "+10 skill match (ai, api)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "bd1bec65b3d491f4",
-    "source": "v2ex",
-    "title": "远程 AI 效能工程师",
-    "url": "https://www.v2ex.com/t/1265418",
-    "summary": "远程居家：AI 效能工程师（全栈工程师偏后端） 薪资范围：18-25K ———— 岗位职责 负责业务系统的全栈研发，覆盖前端页面、后端服务、数据库设计、接口联调及部署上线，推动需求从技术方案到实际交付。 负责项目运行环境的搭建与维护，完善 CI/CD、容器化部署、监控告警、日志分析、备份恢复及发布回滚流程，提升交付效率和系统稳定性。 搭建组件化研发体系，沉淀可复用的工程标准、开发脚手架、技术组件与最佳实践，支持新产品快速组合、验证和上线。 负责通用业务能力的研发与沉淀，建设可配置、可复用的业务组件，包括 IM 即时通讯、评论、抽奖、签到、支付、会员、消息推送等模块。 深度应用 Cursor、Codex、Claude Code 等 AI 编程工具，优化需求拆解、方案设计、代码生成、代码审查、自动化测试及文档编写流程。 推进存量项目的重构、迁移和持续优化，处理开发及运行过程中的性能、稳定性与兼容性问题，降低维护成本。 推动研发规范和质量流程落地，完善技术文档、组件说明及运维手册，保障系统安全性、稳定性与可维护性。 任职要求 具备扎实的全栈研发能力，能够独立完成前端页面、后端接口、数据库设计及部署交付。工作年限不限，按照实际能力定级；有从 0 到 1 产品建设或复杂项目交付经验者优先。 熟悉 JavaScript/TypeScript，掌握 React、Vue 等至少一种主流前端框架；熟练掌握至少一种主流后端语言，具备 Python 或 Go 项目经验者优先。 具备实际运维经验，熟悉 Linux、Docker、Nginx 及 CI/CD，能够独立完成环境搭建、服务部署、域名解析、HTTPS 配置和日常维护。 具备线上问题排查能力，能够结合日志、监控和数据库定位故障；理解环境隔离、权限管理、密钥管理、备份恢复及发布回滚等基本要求。 具备良好的工程化与架构设计能力，理解前后端分离、模块化、低耦合、高内聚及可扩展设计，能够根据项目规模选择合适的实现方式。 熟练使用 AI 编程工具，能够将其融入实际研发流程，并对生成代码进行审查、测试和问题排查，对最终交付质量负责。 具备良好的...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-17T04:29:42+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 62,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+25 skill match (python, typescript, javascript, react)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「远程 AI 效能工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "73d7520aa17cc86c",
-    "source": "v2ex",
-    "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
-    "url": "https://www.v2ex.com/t/1265242",
-    "summary": "AI 视频内容工程师（AI 短剧/AIGC） 薪资范围：12-20k 岗位 JD 描述 负责 AI 短剧镜头生成，根据锁定剧本、角色资产、场景设定及分镜要求完成 AI 视频画面制作，保证人物与场景一致性、动作和镜头逻辑基本自然，按审核反馈完成返工，并对合格产出、一次通过率及算力使用效率负责。 一、岗位职责 1、根据剧本、角色资产、场景设定及分镜要求完成 AI 视频镜头生成。 2、控制人物脸型、服饰、发型、场景、道具及整体视觉风格的一致性。 3、处理人物漂移、肢体异常、动作不自然、场景跳变、构图失衡等常见 AI 生成问题。 4、根据镜头审核结果完成修改和重新生成，确保不合格镜头不流入后续剪辑。 5、合理控制生成次数、废片率及算力消耗，提高单位算力的有效产出。 6、按项目规范整理、命名、提交和归档合格镜头素材。 7、持续学习团队指定的 AI 图片、AI 视频、提示词及工作流工具，并参与新模型和新流程测试。 8、使用个人生产账号记录产量、合格镜头、一次通过率、返工和算力使用等生产数据。 二、任职要求 1、具备基本电脑操作能力和基础视觉审美，学习能力强，能够快速掌握 AI 视频工具和工作流。 2、不强制要求 AI 视频从业经验；有 AI 视频、AI 绘图、ComfyUI、剪辑或后期经验者优先。 3、能够长时间处理镜头细节、重复调试及质量优化，具备耐心和执行力。 4、愿意接受标准化生产流程、统一质量标准及数据化绩效考核。 5、能够根据审核反馈快速定位问题并完成返工，不以“生成出来”为交付标准。 6、具备基础的镜头、构图、色彩、人物一致性判断能力者优先。 7、接受新人培训及带教安排，目标为 30 天内进入正式生产账号，并逐步达到岗位产能和一次通过率标准。 加分项 有 AI 剧集批量生产、LoRA 训练、ComfyUI 工作流搭建、Python/API、模型部署或自动化生产经验优先。 三、作品要求 面试需提供 2—3 个 AI 短剧、动态漫剧或其他 AIGC 视频代表作品，并能够说明剧本、分镜、角色、模型、工作流及最终成片过程。有角色一致性、多镜头连续剧情或批量生产案例优先。...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-16T09:31:26+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 62,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+25 skill match (python, ai, api, 远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "9a22da5b4c302749",
-    "source": "v2ex",
-    "title": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
-    "url": "https://www.v2ex.com/t/1265829",
-    "summary": "帮朋友发一个内推, 简历直接给面试官 坐标：深圳留仙洞 公司：Momcozy 路特创新 岗位：P5-P6 DBA 岗，onsite 不支持远程 简历发：aXRrY2MyMDE1QG91dGxvb2suY29t 邮箱主题：{姓名}-{Momcozy DBA}-{手机号码} 下面是 JD 内容： ``` # 中高级数据库工程师（DBA） ### 岗位职责 1. 负责 MySQL、MongoDB、PostgreSQL、Redis、Elasticsearch（ES）等数据库的日常运维及稳定性保障。 2. 负责数据库性能优化、慢查询治理、SQL 审核及索引优化。 3. 负责数据库高可用建设、备份恢复、容灾演练及容量规划。 4. 负责数据库迁移、版本升级、扩缩容及数据一致性保障。 5. 负责线上数据库故障排查、应急处理及故障复盘。 6. 推进数据库监控告警、自动化运维及云资源成本优化。 ### 任职要求 1. 3 年及以上 DBA 工作经验，具备独立负责生产环境数据库运维的能力。 2. 精通 MySQL，深入理解 InnoDB、事务、锁、索引、主从复制及高可用架构。 3. 具备 MongoDB、PostgreSQL、Redis、ES 的实际维护及使用经验。 4. 具备阿里云、腾讯云、AWS 等至少一种公有云平台的数据库运维经验。 5. 具备实际的数据迁移、线上故障处理及慢查询专项治理经验。 6. 熟悉 Linux，掌握 Shell 或 Python，具备自动化运维能力。 7. 具备良好的责任心、风险意识及跨团队沟通能力。 ### 加分项 - 有高并发、大数据量业务场景下的数据库运维经验。 - 有跨云迁移、异地容灾、分库分表或数据库平台建设经验。 ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-18T14:43:41+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 60,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+15 skill match (python, 远程, 自动化)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "703a838182e3cded",
-    "source": "remoteok",
-    "title": "SDE II Frontend (Contract) @ Netomi",
-    "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-    "summary": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â Â Want to be part of the AI revolution and transform how the worldâs largest global brands do business? Join us! We are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "programming"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-17T06:40:06+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 57,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+20 skill match (javascript, ai, agent, automation)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。",
-      "difficulty": "Medium",
-      "estimated_hours": "3-8h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
-      "pitch_draft": "Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "company": "Netomi"
-    }
-  },
-  {
-    "id": "316405ad46b1de93",
-    "source": "v2ex",
-    "title": "招<远程>高级 Web 前端开发工程师（Nuxt 方向）",
-    "url": "https://www.v2ex.com/t/1264681",
-    "summary": "岗位：高级 Web 前端开发工程师（Nuxt 方向） 薪资：面议 [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端渲染吞吐量及 Core Web Vitals 进行深度调优，解决 SSR 场景下的水合（Hydration）异常、内存泄漏及高并发缓存问题。 3. 工程化与基础建设：搭建并维护高质量的前端工程化体系（包括 Monorepo 管理、自动化构建部署 CI/CD、代码规范、错误监控与全链路追踪），沉淀可复用的业务组件库与 Composables 工具集。 4. SEO 与增长支持：结合业务需求，主导技术侧 SEO 深度优化（结构化数据、动态 Meta 管理、Sitemap 自动化、边缘渲染等），提升搜索引擎收录与自然流量转化。 5. 跨端与技术协同：与产品、设计、后端及移动端团队紧密协作，推动前后端接口规范化（如 Nitro 服务端层 / BFF 架构实践），带领并指导中初级前端工程师提升代码质量与工程素养。 [任职要求] 1. 基础与经验：本科及以上学历，计算机相关专业优先；5 年及以上 Web 前端开发经验，具备大型 C 端流量型网站或复杂系统的独立负责经验。 2. 精通 Vue 与 Nuxt 生态： - 精通 HTML5、CSS3、JavaScript (ES6+) 及 TypeScript，具备扎实的计算机网络与浏览器底层原理知识。 - 精通 Vue 3 响应式原理与 Composition API，深入理解虚拟 DOM、Diff 算法及组件设计...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-14T14:18:12+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 55,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+20 zero comments (early mover)",
-      "+25 skill match (typescript, javascript, api, 远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「招<远程>高级 Web 前端开发工程师（Nuxt 方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "3dd4452bca3ae847",
-    "source": "v2ex",
-    "title": "[北京五道口] AI 公司求运维 SRE",
-    "url": "https://www.v2ex.com/t/1265254",
-    "summary": "职位描述 1.负责公司阿里云、AWS 等公有云基础设施的日常管理、稳定性保障及持续优化，参与业务系统稳定性建设，通过自动化和工程化手段提升云资源管理效率与系统可靠性。 2.与研发团队协作，深入理解业务架构和核心链路，参与线上故障处理、稳定性治理及技术方案优化，保障业务系统稳定运行。 工作职责 1.负责公有云资源管理、容量规划、运行维护及成本优化，推动云资源规范化和自动化管理。 2.参与业务系统稳定性建设，完善监控告警、故障响应、风险识别及问题闭环机制。 3.使用 Python、Go 或 AI 辅助开发工具，推动日常运维工作的自动化和效率提升。 4.与研发团队协作，参与业务架构分析和技术方案评审，推动系统可靠性及运行效率优化。 职位要求 1.计算机相关专业本科及以上学历，3 年以上 SRE、DevOps、云平台运维或相关工作经验； 2.具备扎实的 Linux 基础，有生产环境故障定位和问题处理经验； 3.熟悉阿里云、AWS 等至少一种主流公有云平台，具备计算、网络、存储、权限及负载均衡等云资源管理经验； 4.具备 Docker、Kubernetes 等云原生技术实践经验，能够完成常规部署、运维及问题排查； 5.熟悉 Prometheus、Grafana 等监控工具，有监控告警或可观测性建设经验； 6.具备基本脚本或自动化开发能力，能够使用 Python、Go 或 AI 辅助工具解决实际运维问题； 7.具备良好的问题分析、沟通协作和责任意识，能够主动推动问题解决。 加分项 1.有多云环境管理、云资源治理或成本优化经验； 2.有业务稳定性、高可用架构或容灾建设经验； 3.有自动化运维平台、AIOps 或 AI Agent 实践经验； 4.有 AI 平台、GPU 集群或大规模 Kubernetes 集群运维经验。 简历发我邮箱：bingo3d2y@qq.com",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 2,
-    "created_at": "2026-12-16T10:12:55+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 54,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+12 low competition (2 comments)",
-      "+25 skill match (python, ai, agent, 自动化)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "737582d23bf95abf",
-    "source": "v2ex",
-    "title": "北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。",
-    "url": "https://www.v2ex.com/t/1265522",
-    "summary": "北京做广告、ai 营销的朋友看过来。 有一家拿过结果的，ai 营销平台公司， 年底有 hc，后端开发 Java 广告归因方向；ai 营销方向 agent 研发 tech lead；ai 广告研发技术负责人。 本科以上学历，做过广告业务，归因、增长、ai。需要独立自主实现技术目标。学生思维不可取。 有兴趣的朋友欢迎随时联系。 15201197086 手机微信同号。 每天消息很多，miss 信息勿怪啊，多 call 我几下。 希望加好友后直击主题，我们高效些。",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-17T09:52:24+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 52,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+15 skill match (ai, agent, 微信)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "bbe7a85961ba5e49",
-    "source": "remoteok",
-    "title": "Senior Software Engineer (UI/UX) @ FinStrat Management",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-    "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually comp...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "design"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-17T05:20:06+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 52,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+15 skill match (react, ai, agent)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "company": "FinStrat Management"
-    }
-  },
-  {
-    "id": "d995375f36f39cf2",
-    "source": "remoteok",
-    "title": "Senior Frontend Engineer (React @ FinStrat Management",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-    "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually comp...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "programming"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-17T05:00:08+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 52,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+15 skill match (react, ai, agent)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "company": "FinStrat Management"
-    }
-  },
-  {
-    "id": "a74da09e47c82df7",
-    "source": "v2ex",
-    "title": "寻找 AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）",
-    "url": "https://www.v2ex.com/t/1265385",
-    "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模型（可提供 ONNX / PyTorch）编译并运行在 NPU 上。模型对算力和内存有要求，芯片侧需至少 4MB 级别 SRAM（或等效内存）。 底层硬件与音频通路：PCBA 设计打样（小尺寸、带麦克风输入、音频输出、烧录接口），以及 I2S/PDM/ADC/DMA 底层音频驱动打通。 SDK 与厂商支持：具备恒玄 SDK（BECO 工具链）访问权限，或能协助对接原厂 FAE 解决算子兼容与内存编译。 我们提供： 完整的算法端配合（模型训练、量化、评测由我方算法团队负责）； 明确的付费合作与里程碑验收； 方案商可谈长期合作。 希望你是： 实际做过 BES2700/BES2800 的 PCBA 或音频底层； 或实际做过 NPU 侧模型量化与部署（不限于恒玄，同类芯片经验亦可）； 能具体说明亲自做过的项目及踩过的坑。 联系方式： linwingman92$$gmail.com （具体应用场景、产品形态 NDA 后沟通。）",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-17T02:57:13+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 47,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "ae03c918a17f9a69",
-    "source": "v2ex",
-    "title": "招数值策划（18-35K）",
-    "url": "https://www.v2ex.com/t/1265716",
-    "summary": "我们是一个专注于游戏产品研发的团队，目前业务发展稳定，现招募一名中高级数值策划加入。本岗位支持全职远程办公，工作时间六天制，具体如下： [岗位名称] 中高级数值（20-35K） [岗位职责] 负责概率游戏的数值体系、公式和流程设计； 建立游戏数据结构、数学模型、数值框架及操作流程，并不断完善； 能够运用常用的数值设计与实现工具，进行有效的数值模拟和实践； 负责大型场景游戏中扑克、电子等游戏数学建模设计。 [任职要求] 本科及以上学历，数学相关专业，精通机率计算，了解统计方法； 有游戏数值策划经验，或担任过几率工程师等相关工作优先； 具备优秀的逻辑思维能力和数据分析能力，善于口头和文案等表达； 能以编程语言（Python、C++、Golang、Perl、PHP、Java、R、Matlab 等）进行数据分析并进行模拟验证。",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-18T07:09:45+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 47,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+12 low competition (1 comments)",
-      "+10 skill match (python, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "828c2619435a0150",
-    "source": "v2ex",
-    "title": "远程办公「客服质检专员」 Crypto 交易所线上工单客服质检",
-    "url": "https://www.v2ex.com/t/1265376",
-    "summary": "远程办公 欢迎自荐推荐 TG: @AriaWanax VX: Aurora_Wanax email: evelyn.hr@kcex.com 岗位要求： - 学历要求：大专及以上学历，专业不限。 - 工作经验：具备 2 年及以上客服相关工作经验，其中至少 1 年为专职客服质检经验。 - 英文能力：英文读写熟练，具备良好的口头沟通能力，能够独立审核英文客服对谈、理解业务流程，识别回复中的表达不当、理解偏差及答非所问等问题，并用英文撰写质检反馈。 - 质检能力：熟悉客服质检流程及评分标准，能够从业务准确性、问题解决情况、沟通表达、服务态度及流程执行等维度进行客观评价，明确说明扣分依据，并参与评分标准统一及质检申诉复核。 - 问题分析与改善：能够根据对谈记录分析问题原因，区分人员操作、业务知识及流程设计等方面的问题，提出具体改进建议，与客服主管及培训人员协作，跟进改善效果。 - 标准与流程优化：具备制定或优化质检评分表、客服标准作业流程（SOP）、知识库及培训材料的经验。 - 业务知识：了解数字货币平台的常见业务及客服处理流程，包括充值、提现、身份认证（KYC）、账户安全、现货及合约交易相关咨询。 感兴趣欢迎投递~",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-17T02:48:16+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 47,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "fc5793a61d851164",
-    "source": "v2ex",
-    "title": "远程线上办公（岗位长期稳定）\r\n高级 Web 前端开发工程师（Nuxt 方向）\r\n薪资范围 30-50k",
-    "url": "https://www.v2ex.com/t/1264692",
-    "summary": "远程 高级 Web 前端开发工程师（Nuxt 方向） 薪资范围 30-50k [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端渲染吞吐量及 Core Web Vitals 进行深度调优，解决 SSR 场景下的水合（Hydration）异常、内存泄漏及高并发缓存问题。 3. 工程化与基础建设：搭建并维护高质量的前端工程化体系（包括 Monorepo 管理、自动化构建部署 CI/CD、代码规范、错误监控与全链路追踪），沉淀可复用的业务组件库与 Composables 工具集。 4. SEO 与增长支持：结合业务需求，主导技术侧 SEO 深度优化（结构化数据、动态 Meta 管理、Sitemap 自动化、边缘渲染等），提升搜索引擎收录与自然流量转化。 5. 跨端与技术协同：与产品、设计、后端及移动端团队紧密协作，推动前后端接口规范化（如 Nitro 服务端层 / BFF 架构实践），带领并指导中初级前端工程师提升代码质量与工程素养。 [任职要求] 1. 基础与经验：本科及以上学历，计算机相关专业优先；5 年及以上 Web 前端开发经验，具备大型 C 端流量型网站或复杂系统的独立负责经验。 2. 精通 Vue 与 Nuxt 生态： - 精通 HTML5、CSS3、JavaScript (ES6+) 及 TypeScript，具备扎实的计算机网络与浏览器底层原理知识。 - 精通 Vue 3 响应式原理与 Composition API，深入理解虚拟 DOM、Diff 算...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-14T15:30:06+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 47,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (1 comments)",
-      "+25 skill match (typescript, javascript, api, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "a7ab9b0af8c7f389",
-    "source": "remoteok",
-    "title": "Data Ctr Operations Support @ Unisys",
-    "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
-    "summary": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2yearsâ experience in area o...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "customer support"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-16T08:40:07+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 42,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+5 skill match (ai)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "company": "Unisys"
-    }
-  },
-  {
-    "id": "e4a2f5a7c17104b4",
-    "source": "v2ex",
-    "title": "招个前端 remote 有流式对话经验的",
-    "url": "https://www.v2ex.com/t/1264113",
-    "summary": "ai 开发工程师（前端/全栈通用） 1. 负责公司 PC、移动端 Web 产品及后台管理系统、AI 交互平台的前端开发、通用组件封装、功能迭代与日常维护，保障多终端兼容、页面加载性能与优质用户交互体验。 2. 基于 Vue3/React+TypeScript 技术栈搭建、迭代业务系统，落地前端工程化体系，熟练运用 Vite、Webpack、Monorepo、CI/CD 等工具，推进团队代码规范、自动化构建、项目性能优化与存量代码重构。 3. 对接后端开发、算法团队，完成 RESTful、GraphQL 接口联调；独立实现大模型流式对话、智能内容生成、向量检索、Function Calling、Agent 交互等 AI 核心前端逻辑，解决长上下文渲染、断点续流、会话记忆、消息分片展示等业务难点。 4. 负责业务需求拆解、技术方案设计、功能开发、单元测试、线上问题排查修复，同步输出组件文档、接口文档、AI 交互流程规范，保障项目稳定迭代。 5. 落地 AI 辅助开发工作流，熟练运用各类 AI 开发工具提升编码、调试、重构、文档编写效率，沉淀团队专属 Prompt 库、AI 开发规范与最佳实践。 6. 跟进 Web 前沿技术、前端 AI、多模态交互等行业技术，参与团队技术预研、技术分享、组件库迭代，支撑 AI 创新产品落地。 7. 配合产品、UI、算法团队，完成 AI 知识库问答、智能编辑器、内容生成、数字人交互等 AI 类产品功能的开发与优化。 任职要求（硬性必备） 1. 本科及以上学历，计算机、软件工程等相关专业，5 年及以上 Web 前端/全栈开发实战经验。 2. 精通 HTML5、CSS3、ES6+、TypeScript，熟练手写页面布局、动画效果、异步业务逻辑，熟悉浏览器渲染原理、前端性能调优方案。 3. 熟练掌握 Vue3 或 React 任意一套完整技术生态，熟练使用状态管理、路由配置、组件封装，了解 SSR、SSG 等服务端渲染方案。 4. 熟练掌握前端工程化工具，熟悉 Git 版本管理、ESLint/Prettier 代码规范、自动化构建与部署流程。...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 5,
-    "created_at": "2026-12-12T06:56:43+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 40,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+5 moderate competition (5 comments)",
-      "+25 skill match (typescript, react, ai, agent)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "df0860a6befdf20d",
-    "source": "remoteok",
-    "title": "Staff Engineer AI Native Commerce @ Reign",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-    "summary": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own terms. We set out to build the \"Shopify of Direct Response,\" and along the way we recognized something bigger. Direct response is roughly a third of all ecommerce transactions, a trillion-dollar market chronically overlooked by Silicon Valley. The merchants who run it are obsessive about tooling. They live and die by velocity, conversion, and margin. They have no brand moats, so they compete purely on operations, which is exactly what makes them the earliest and fastest adopters of AI agents in commerce. This is a category-defining bet, and we are running at it from a position of strength. Please mention the wo...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "marketing",
-      "ops",
-      "engineer",
-      "ecommerce"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-15T16:00:22+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 40,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, agent)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "company": "Reign"
-    }
-  },
-  {
-    "id": "4a8c6bd428f58f25",
-    "source": "v2ex",
-    "title": "[地瓜机器人] 热招 AI Infra：GPU 调度 / 训练推理平台 / 分布式存储 / DevOps / 具身 AI 平台等大量岗，无偿内推",
-    "url": "https://www.v2ex.com/t/1265782",
-    "summary": "我来帮几个团队捞简历：简历直达用人部门，流程进度我帮你盯。 公司是做什么的 地瓜机器人（ D-Robotics ），2024 年从地平线（ Horizon Robotics ）拆分独立，做机器人「母生态」：给机器人行业提供芯片、底层系统软件和开发者套件（ RDK 系列），思路是做机器人产业的基础设施 400+ 人，base 北京为主，上海 / 深圳 / 西安/南京都有团队 正处在芯片量产和开发者生态扩张的阶段，这批岗位都是公司重点急招，流程走得快 热招岗位（ 多个方向，工程师到总监职级都有需求，高级别尤其急） 本次主推：AI Infra / 云平台方向 8 岗（全部 base 北京，社招） 1. AI Infra 交付解决方案架构师——面向具身智能 / 机器人客户的核心交付角色，对方案、交付、客户满意度负责；从需求澄清、方案设计、POC 到部署验收全流程闭环，覆盖大模型训练（VLA/VLM/世界模型）、仿真、推理部署等场景的云上 GPU 方案架构 2. 算力平台工程师（GPU 调度方向）——基于 Go / Kubernetes / Volcano / HAMi 建设 GPU 调度与资源管理全链路：资源池、租户配额、作业入队、GPU 分配回收；队列治理、潮汐调度、GPU 共享，提升集群利用率 3. AI 训练与推理平台工程师——训练 / 微调 / 评估 / 在线推理平台的架构设计与落地，分布式训练、高性能推理、异构算力适配 4. 高级 DevOps / AI 基础设施运维工程师——CMDB、监控告警、发布体系建设；阿里云 / 百度云 / 腾讯云多云高可用；K8s GPU 集群运维与调度优化 5. 分布式存储开发工程师——企业级分布式存储平台设计开发与运维，JuiceFS / Alluxio 数据湖与缓存加速，冷热分层，支撑大数据和 AI 训练推理的数据访问 6. 后端运维工程师（AI 基础设施 - GPU 基建）——大算力 AI 集群（B/H 系列高端卡、国产算力卡）的架构、搭建、运维优化与国产化适配 7. 软件平台产品经理——机器人开发平台（云-边-端一体）的产品...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 3,
-    "created_at": "2026-12-18T10:01:11+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 40,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+5 moderate competition (3 comments)",
-      "+10 skill match (ai, bot)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "a08d83c330c0bd13",
-    "source": "v2ex",
-    "title": "纯远程工作招聘｜AI 安全工程师（全远程）",
-    "url": "https://www.v2ex.com/t/1263950",
-    "summary": "薪资：23K+ / 月，根据个人能力及工作经验具体面议。 公司及招聘背景 Webist 是一家软件开发公司。随着 AI 技术的快速发展，网络攻击手段日益多样化、智能化和自动化。过去一年，公司面临的网络攻击频率、复杂程度及攻击深度显著增加，对客户的资产安全、数据安全及业务稳定性构成了较大威胁。 因此，我们希望引入专业的网络安全人才，结合传统安全技术与 AI 工具，建立更加全面、主动、持续的安全防御体系。 岗位职责 代码安全审计： 利用 AI 及专业安全工具，对开发人员提交的代码进行审查，识别安全漏洞、业务逻辑缺陷及潜在资金风险。 系统架构安全分析： 对客户的系统架构、网络拓扑、服务通信、权限体系及数据存储进行全面安全评估。 云服务器安全检查： 对 AWS EC2 等云基础设施进行深度安全扫描、漏洞排查、配置检查及安全加固。 渗透测试与风险评估： 在授权范围内模拟常见网络攻击场景，主动发现潜在攻击路径及安全薄弱环节。 安全事件响应： 负责安全事件的分析、溯源、应急响应、漏洞修复及复盘。 AI 安全自动化建设： 利用 AI Agent、自动化扫描工具及 CI/CD 流程，建立持续性的安全检查与风险预警机制。 任职要求 3 年以上网络安全、应用安全、渗透测试或云安全相关工作经验； 熟悉常见网络攻击方式、漏洞原理、攻击链路及对应防御措施； 熟悉 Linux、网络协议及 AWS 等云基础设施的安全机制； 具备代码安全审计能力，能够独立分析业务逻辑及系统安全风险； 熟练使用主流 AI 工具及专业安全检测工具； 具备真实的安全漏洞修复、安全事件响应或系统安全加固经验； 具备独立分析、定位及解决复杂安全问题的能力。 加分项 有交易所、金融支付、虚拟货币或高资金安全要求的平台工作经验； 熟悉 Java 代码审计及微服务架构安全； 熟悉 AWS IAM、VPC、EC2、CloudTrail、GuardDuty 等云安全体系； 有红蓝对抗、漏洞挖掘、渗透测试或安全自动化建设经验； 持有 OSCP、OSWE、CISSP、AWS Security 等相关安全认证； 有 AI 驱动的代码审计、...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-11T08:35:59+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 37,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "+20 zero comments (early mover)",
-      "+20 skill match (ai, agent, 远程, 自动化)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "fd95f6e93f18f5b9",
-    "source": "remoteok",
-    "title": "Senior Forward Deployed Engineer, Post-Training @ NVIDIA",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
-    "summary": "Do you want to help the world build custom AI? We're hiring a Senior Forward Deployed Engineer to drive technical engagement with partners and customers across NVIDIA's open model portfolio, including NVIDIA Nemotron and NVIDIA Cosmos. The mission is to turn open models into production-ready AI tuned to a specific domain, from post-training through harness optimization. We want any organization to build, own, and run its own AI on open source models, and this role helps the ecosystem get there at scale! Unlike most forward deployed roles, our work runs primarily through NVIDIA's partner ecosystem. Our FDEs work side by side with top ecosystem engineering and research teams, co-lead joint customer engagements, and build the recipes and playbooks that help partners succeed and scale. We also work directly with customers when the work calls for it. Are you one of the strongest post-train...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "programming"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-15T08:20:21+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 35,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+20 zero comments (early mover)",
-      "+5 skill match (ai)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "company": "NVIDIA"
-    }
-  },
-  {
-    "id": "d7ffce43ece00492",
-    "source": "v2ex",
-    "title": "招聘资深数值策划 18-35K",
-    "url": "https://www.v2ex.com/t/1264608",
-    "summary": "我们是一个专注于游戏产品研发的团队，目前业务发展稳定，现招募一名中高级数值策划加入。本岗位支持全职远程办公，工作时间六天制，具体如下： [岗位名称] 中高级数值（20-35K） [岗位职责] 负责概率游戏的数值体系、公式和流程设计； 建立游戏数据结构、数学模型、数值框架及操作流程，并不断完善； 能够运用常用的数值设计与实现工具，进行有效的数值模拟和实践； 负责大型场景游戏中扑克、电子等游戏数学建模设计。 [任职要求] 本科及以上学历，数学相关专业，精通机率计算，了解统计方法； 有游戏数值策划经验，或担任过几率工程师等相关工作优先； 具备优秀的逻辑思维能力和数据分析能力，善于口头和文案等表达； 能以编程语言（Python、C++、Golang、Perl、PHP、Java、R、Matlab 等）进行数据分析并进行模拟验证。",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-14T08:24:20+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 32,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (1 comments)",
-      "+10 skill match (python, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "1221a540bdc27953",
-    "source": "v2ex",
-    "title": "国内有远程办公/WFH 职位的公示网站吗",
-    "url": "https://www.v2ex.com/t/1264968",
-    "summary": "想看看国内有没有这样的职位 请问有相关的职位公示网站吗 国外不是有一堆这样子的网站",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 3,
-    "created_at": "2026-12-15T11:12:24+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 20,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+5 moderate competition (3 comments)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "7684953e1b41cae8",
-    "source": "v2ex",
-    "title": "招<远程>Web 开发工程师（前端/全栈通用）",
-    "url": "https://www.v2ex.com/t/1263857",
-    "summary": "岗位职责 1. 负责公司 PC、移动端 Web 产品及后台管理系统、AI 交互平台的前端开发、通用组件封装、功能迭代与日常维护，保障多终端兼容、页面加载性能与优质用户交互体验。 2. 基于 Vue3/React+TypeScript 技术栈搭建、迭代业务系统，落地前端工程化体系，熟练运用 Vite、Webpack、Monorepo、CI/CD 等工具，推进团队代码规范、自动化构建、项目性能优化与存量代码重构。 3. 对接后端开发、算法团队，完成 RESTful、GraphQL 接口联调；独立实现大模型流式对话、智能内容生成、向量检索、Function Calling、Agent 交互等 AI 核心前端逻辑，解决长上下文渲染、断点续流、会话记忆、消息分片展示等业务难点。 4. 负责业务需求拆解、技术方案设计、功能开发、单元测试、线上问题排查修复，同步输出组件文档、接口文档、AI 交互流程规范，保障项目稳定迭代。 5. 落地 AI 辅助开发工作流，熟练运用各类 AI 开发工具提升编码、调试、重构、文档编写效率，沉淀团队专属 Prompt 库、AI 开发规范与最佳实践。 6. 跟进 Web 前沿技术、前端 AI、多模态交互等行业技术，参与团队技术预研、技术分享、组件库迭代，支撑 AI 创新产品落地。 7. 配合产品、UI、算法团队，完成 AI 知识库问答、智能编辑器、内容生成、数字人交互等 AI 类产品功能的开发与优化。 任职要求（硬性必备） 1. 本科及以上学历，计算机、软件工程等相关专业，2 年及以上 Web 前端/全栈开发实战经验。 2. 精通 HTML5、CSS3、ES6+、TypeScript，熟练手写页面布局、动画效果、异步业务逻辑，熟悉浏览器渲染原理、前端性能调优方案。 3. 熟练掌握 Vue3 或 React 任意一套完整技术生态，熟练使用状态管理、路由配置、组件封装，了解 SSR、SSG 等服务端渲染方案。 4. 熟练掌握前端工程化工具，熟悉 Git 版本管理、ESLint/Prettier 代码规范、自动化构建与部署流程。 5. 熟悉 HTTP、We...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 8,
-    "created_at": "2026-12-11T04:12:05+00:00",
-    "fetched_at": "2026-12-19T01:14:19+00:00",
-    "score": 12,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "-10 crowded (8 comments)",
-      "+25 skill match (typescript, react, ai, agent)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "cce8ec916cb9a8bb",
-    "source": "github_bounty",
-    "title": "[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka",
-    "url": "https://github.com/alwaystrueio/devx-bounties/issues/12",
-    "summary": "### Terms By accepting this bounty, you accept the [Cardano DevX Bounty Program Participant Rules](https://alwaystrue.io/terms-bounties). ### Upstream issue https://github.com/sidan-lab/vodka (upstream issue pending) ### Maintainer confirmation _No response_ ### Problem Proposed bounty. The [Mocktail API docs](https://sidan-lab.github.io/vodka/mocktail.html#ref_tx_in_inline_datum) show how to attach an inline datum to a reference input. Add a runnable Aiken example that shows developers how to pass that fixture to a validator and check the result. ### Acceptance criteria - [ ] Use Mocktail’s existing `ref_tx_in`, `ref_tx_in_inline_datum`, and `complete()` helpers to build a transaction for a small Aiken validator that reads an inline datum from a reference input. - [ ] Test three outcomes: the validator accepts the expected inline datum, rejects a missing reference input, and rejects...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "bounty",
-      "alwaystrueio/devx-bounties"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-18T09:22:14Z",
-    "fetched_at": "2026-12-19T01:14:18+00:00",
-    "score": 40,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, api)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "alwaystrueio/devx-bounties",
-      "number": 12,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "9db84cfb36b1bd88",
-    "source": "github_bounty",
-    "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
-    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
-    "summary": "# [Bounty] `native path supported there` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure. - #5794 — [Question] On native Windows, is there a supported RedSkill install path when the published - #6253 — [Question] The current actor's foundation status reports: Native transcript path is unavail _Shared vocabulary that grouped them: `native`, `path`, `supported`, `there`._ ## Deliverable **An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `s...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "bounty",
-      "Ikalus1988/MisakaNet"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-18T13:29:06Z",
-    "fetched_at": "2026-12-19T01:14:18+00:00",
-    "score": 40,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, agent)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "Ikalus1988/MisakaNet",
-      "number": 6861,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "c283ed8907c35bc3",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-18T12:30",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1478",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1632866 Stacker_Sports 3 706 2100 4 1.5 1448206 3167 recent@Stacker_Sports|top@Stacker_Sports OPEN_BOUNTY,LOW_COMP,FRESH,SIGNAL 🏈 Sunday Leaders Bounty • 2,100 sats 1632487 Stacker_Sports 3 1179 2100 7 18.6 232181 4506 recent@Stacker_Sports|top@Stacker_Sports OPEN_BOUNTY,HOT,SELF_POST_OPP Weekly Random Sport Pick 'em ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-18T12:30:21Z",
-    "fetched_at": "2026-12-19T01:14:18+00:00",
-    "score": 30,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1478,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "ba1e55e4da050e74",
-    "source": "github_bounty",
-    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
-    "url": "https://github.com/agenticgigs/skills/issues/12",
-    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
-    "budget_text": "$250",
-    "budget_usd_est": 250.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "verified-escrow",
-      "agenticgigs/skills"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-11-29T09:43:57Z",
-    "fetched_at": "2026-12-19T01:14:17+00:00",
-    "score": 57,
-    "score_reasons": [
-      "+28 solid budget ($250)",
-      "-8 stale (>7d)",
-      "+12 low competition (1 comments)",
-      "+10 skill match (ai, agent)",
-      "+15 verified escrow (Algora/Polar/Opire)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
-      "difficulty": "Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "repo": "agenticgigs/skills",
-      "number": 12,
-      "verified_escrow": true
-    }
-  },
-  {
-    "id": "f8603b6d2e3965f3",
-    "source": "github_bounty",
-    "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ejemplo en Algora: hoy no sirve como ingreso",
-    "url": "https://github.com/kaelen-phoenix/zero/issues/242",
-    "summary": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción. ## Qué encontró La idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré: 1) Cómo funciona Algora: quien publica la recompensa paga solo cuando el PR se integra según sus criterios de aceptación. El contribuyente recibe el 100 % por Stripe Connect en 1 a 3 días hábiles. La comisión la paga la organización por encima del monto; según la página, figura un 9 %, un 11 % o un 19 % en el plan gratuito, así que hay que confirmarla. Algora incluye a Argentina en su lista de países de pago, y en marzo de 2026 Stripe sumó cuentas bancarias argentinas a Global Payouts. Técnicamente se podría cobrar desde acá. 2) El mercado se está cerrando para los agentes: - ESLint terminó en noviembre de 2026 su programa pago de co...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "zero:investigacion",
-      "kaelen-phoenix/zero"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-11-21T04:38:31Z",
-    "fetched_at": "2026-12-19T01:14:17+00:00",
-    "score": 7,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "+20 zero comments (early mover)",
-      "+5 skill match (agent)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "kaelen-phoenix/zero",
-      "number": 242,
-      "verified_escrow": false
-    }
-  },
-  {
     "id": "80483d9067eb7cc3",
     "source": "eleduck",
     "title": "北美3-4K招聘运营专员！ 美加背景加分！ 英语好加分！ 有会计背景再加分！",
@@ -1736,47 +1976,6 @@
       "+20 posted <24h ago",
       "-10 crowded (7 comments)",
       "+5 skill match (远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "a5acc0dc8e73eedf",
-    "source": "eleduck",
-    "title": "【远程招聘｜海外B2B销售】美国科技公司｜英语流利｜长期合作",
-    "url": "https://eleduck.com/posts/z1fBXY",
-    "summary": "关于我们 我们是 Elite Technology Inc.，一家美国物流科技公司，正在开发一个面向北美货运市场的数字化平台，致力于帮助货运各方更高效地建立联系。 现招聘 2–3 位海外 B2B 销售人员，负责中国及北美市场的客户开发与销售转化。希望你英语优秀、有销售思维，能够主动开拓市场，并愿意与早期团队长期发展。 岗位信息 职位： 海外 B2B 销售专员（Sales Representativ",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "企业直招",
-      "其它",
-      "线上兼职",
-      "其他"
-    ],
-    "repo_stars": 0,
-    "comments_count": 20,
-    "created_at": "2026-12-13T12:36:58.906+08:00",
-    "fetched_at": "2026-12-18T20:30:57+00:00",
-    "score": 10,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "-10 crowded (20 comments)",
-      "+10 skill match (远程, 兼职)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -1849,47 +2048,6 @@
     "ai_triage": null,
     "raw_meta": {
       "company": "Pantheon Systems, Inc"
-    }
-  },
-  {
-    "id": "7d48614a0895aa63",
-    "source": "eleduck",
-    "title": "寻找AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）深圳/远程",
-    "url": "https://eleduck.com/posts/b2fAQW",
-    "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "外包零活",
-      "AI工程师",
-      "深圳",
-      "AI/人工智能"
-    ],
-    "repo_stars": 0,
-    "comments_count": 3,
-    "created_at": "2026-12-17T11:06:28.045+08:00",
-    "fetched_at": "2026-12-18T16:13:22+00:00",
-    "score": 37,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+5 moderate competition (3 comments)",
-      "+15 skill match (ai, 外包, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
     }
   },
   {
