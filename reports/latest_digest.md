@@ -1,7 +1,7 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-19 22:04 CST` (`2026-12-19T14:04:40+00:00`)
-- 精选条数: **30** | 高胜率机会(>=60分): **2** | 估值资金池: **$2,091.40**
+- 更新时间: `2026-12-20 02:21 CST` (`2026-12-19T18:21:32+00:00`)
+- 精选条数: **30** | 高胜率机会(>=60分): **1** | 估值资金池: **$2,091.40**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
 ---
@@ -22,23 +22,7 @@
 你好，看到你发布的「远程 AI 效能工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 2. [60分 · Negotiable] [内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）
-- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1265829
-- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。
-- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
-- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
-- **执行步骤**:
-```text
-1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
-2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
-3. 先收 30%-50% 定金再交付完整源码与部署文档。
-```
-- **自荐/认领话术**:
-```text
-你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
-```
-
-## 3. [57分 · $250] Two source-verification examples for the gig index; optional $25 audit pilot
+## 2. [57分 · $250] Two source-verification examples for the gig index; optional $25 audit pilot
 - **来源**: `github_bounty` | **评论竞争度**: 1 | **直达链接**: https://github.com/agenticgigs/skills/issues/12
 - **AI 摘要**: 来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。
 - **难度/工时**: Medium · 2-6h (`rule-fallback`)
@@ -54,7 +38,7 @@
 Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 4. [57分 · Negotiable] SDE II Frontend (Contract) @ Netomi
+## 3. [57分 · Negotiable] SDE II Frontend (Contract) @ Netomi
 - **来源**: `remoteok` | **评论竞争度**: 0 | **直达链接**: https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
 - **AI 摘要**: 来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。
 - **难度/工时**: Medium · 3-8h (`rule-fallback`)
@@ -70,7 +54,7 @@ Hi! I've reviewed `Two source-verification examples for the gig index; optional 
 Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!
 ```
 
-## 5. [55分 · Negotiable] 招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）
+## 4. [55分 · Negotiable] 招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）
 - **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1265242
 - **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -86,7 +70,7 @@ Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/Type
 你好，看到你发布的「招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 6. [55分 · Negotiable] 招<远程>高级 Web 前端开发工程师（Nuxt 方向）
+## 5. [55分 · Negotiable] 招<远程>高级 Web 前端开发工程师（Nuxt 方向）
 - **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1264681
 - **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -102,7 +86,7 @@ Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/Type
 你好，看到你发布的「招<远程>高级 Web 前端开发工程师（Nuxt 方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 7. [55分 · Negotiable] [南京] SHEIN 内推：算法、 Java 后台、安全、数据/数仓、架构等， 20-90k。12.19 更新
+## 6. [55分 · Negotiable] [南京] SHEIN 内推：算法、 Java 后台、安全、数据/数仓、架构等， 20-90k。12.19 更新
 - **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1265950
 - **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -118,7 +102,7 @@ Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/Type
 你好，看到你发布的「[南京] SHEIN 内推：算法、 Java 后台、安全、数据/数仓、架构等， 20-90k。12.19 更新」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 8. [52分 · $75] 海外远程兼职：tk招募代理
+## 7. [52分 · $75] 海外远程兼职：tk招募代理
 - **来源**: `eleduck` | **评论竞争度**: 1 | **直达链接**: https://eleduck.com/posts/x0fmYB
 - **AI 摘要**: 来自 eleduck，预算 $75，当前评论 0 条，初筛评分 68/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -132,6 +116,22 @@ Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/Type
 - **自荐/认领话术**:
 ```text
 你好，看到你发布的「海外远程兼职：tk招募代理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
+```
+
+## 8. [52分 · Negotiable] [内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）
+- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1265829
+- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。
+- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
+- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
+- **执行步骤**:
+```text
+1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
+2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
+3. 先收 30%-50% 定金再交付完整源码与部署文档。
+```
+- **自荐/认领话术**:
+```text
+你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
 ## 9. [52分 · Negotiable] 北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。
