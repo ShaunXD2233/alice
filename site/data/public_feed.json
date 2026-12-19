@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-19T18:21:32+00:00"
+    "generated_at": "2026-12-19T22:58:48+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -25,8 +25,8 @@
       "remoteok": 11,
       "eleduck": 6
     },
-    "updated_utc": "2026-12-19T18:21:32+00:00",
-    "updated_cst": "2026-12-20 02:21 CST",
+    "updated_utc": "2026-12-19T22:58:48+00:00",
+    "updated_cst": "2026-12-20 06:58 CST",
     "last_run_fetched": 54,
     "last_run_new": 1,
     "last_run_triaged": 0
@@ -47,7 +47,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T04:29:42+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -83,7 +83,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-19T18:21:28+00:00",
+      "fetched_at": "2026-12-19T22:58:43+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -119,7 +119,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -153,7 +153,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -187,7 +187,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -221,7 +221,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T10:56:22+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -293,7 +293,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -327,7 +327,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -353,7 +353,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -379,7 +379,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -404,7 +404,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-16T10:12:55+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -429,7 +429,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:57:13+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -454,7 +454,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -479,7 +479,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -505,7 +505,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T03:20:06+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -563,7 +563,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-15T16:00:22+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -588,7 +588,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-18T07:09:45+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 39,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -617,7 +617,7 @@
       ],
       "comments_count": 42,
       "created_at": "2026-12-16T12:26:06.600+08:00",
-      "fetched_at": "2026-12-19T18:21:32+00:00",
+      "fetched_at": "2026-12-19T22:58:48+00:00",
       "score": 38,
       "score_reasons": [
         "+28 solid budget (¥800)",
@@ -646,7 +646,7 @@
       ],
       "comments_count": 56,
       "created_at": "2026-12-07T10:31:27.435+08:00",
-      "fetched_at": "2026-12-19T18:21:32+00:00",
+      "fetched_at": "2026-12-19T22:58:48+00:00",
       "score": 37,
       "score_reasons": [
         "+35 high explicit budget (¥11,000)",
@@ -671,7 +671,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-11T08:35:59+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:46+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -697,7 +697,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T04:40:06+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -722,7 +722,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T04:20:06+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -747,7 +747,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T04:00:06+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -804,7 +804,7 @@
       ],
       "comments_count": 8,
       "created_at": "2026-12-18T04:15:06.558+08:00",
-      "fetched_at": "2026-12-19T18:21:32+00:00",
+      "fetched_at": "2026-12-19T22:58:48+00:00",
       "score": 35,
       "score_reasons": [
         "+28 solid budget (¥1,000)",
@@ -839,7 +839,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T08:40:07+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 35,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -865,7 +865,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-15T08:20:21+00:00",
-      "fetched_at": "2026-12-19T18:21:30+00:00",
+      "fetched_at": "2026-12-19T22:58:45+00:00",
       "score": 35,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
