@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-19T22:58:48+00:00"
+    "generated_at": "2026-12-20T04:51:53+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -20,48 +20,52 @@
     "high_score_count": 1,
     "estimated_pool_usd": 2091.4,
     "source_breakdown": {
+      "github_bounty": 2,
+      "remoteok": 10,
       "v2ex": 12,
-      "github_bounty": 1,
-      "remoteok": 11,
       "eleduck": 6
     },
-    "updated_utc": "2026-12-19T22:58:48+00:00",
-    "updated_cst": "2026-12-20 06:58 CST",
-    "last_run_fetched": 54,
+    "updated_utc": "2026-12-20T04:51:53+00:00",
+    "updated_cst": "2026-12-20 12:51 CST",
+    "last_run_fetched": 55,
     "last_run_new": 1,
-    "last_run_triaged": 0
+    "last_run_triaged": 1
   },
   "items": [
     {
-      "id": "bd1bec65b3d491f4",
-      "source": "v2ex",
-      "title": "远程 AI 效能工程师",
-      "url": "https://www.v2ex.com/t/1265418",
-      "summary": "远程居家：AI 效能工程师（全栈工程师偏后端） 薪资范围：18-25K ———— 岗位职责 负责业务系统的全栈研发，覆盖前端页面、后端服务、数据库设计、接口联调及部署上线，推动需求从技术方案到实际交付。 负责项目运行环境的搭建与维护，完善 CI/CD、容器化部署、监控告警、日志分析、备份恢复及发布回滚流程，提升交付效率和系统稳定性。 搭建组件化研发体系，沉淀可复用的工程标准、开发脚手架、技术组件与最佳实践，支持新产品快速组合、验证和上线。 负责通用业务能力的研发与沉淀，建设可配置、可复用的业务组件，包括 IM 即时通讯、评论、抽奖、签到、支付、会员、消息推送等模块。 深度应用 Cursor、Codex、Claude Code 等 A",
+      "id": "48f7edc096507b1b",
+      "source": "github_bounty",
+      "title": "Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)",
+      "url": "https://github.com/rafarfafara/nexus-1/issues/18",
+      "summary": "**Status: OPEN ? recognition bounty (no cash payment).** See [`BOUNTY.md`](https://github.com/rafarfafara/nexus-1/blob/main/BOUNTY.md) for full rules and tiers. We invite the external audit community ? including Murat Aslan and Hacker News readers ? to try to break NEXUS-CausalBench v2, the v3 exact-SCM prototype and t",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
-        "v2ex",
-        "remote/outsource"
+        "github",
+        "bounty",
+        "verified-escrow",
+        "bounty",
+        "rafarfafara/nexus-1"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-17T04:29:42+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
-      "score": 62,
+      "created_at": "2026-12-19T23:18:11Z",
+      "fetched_at": "2026-12-20T04:51:50+00:00",
+      "score": 65,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
+        "+20 posted <24h ago",
         "+20 zero comments (early mover)",
-        "+25 skill match (python, typescript, javascript, react)"
+        "+5 skill match (ai)",
+        "+15 verified escrow (Algora/Polar/Opire)"
       ],
       "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
+        "summary_zh": "来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
+        "difficulty": "Easy",
+        "estimated_hours": "1-3h",
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「远程 AI 效能工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -83,7 +87,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-19T22:58:43+00:00",
+      "fetched_at": "2026-12-20T04:51:49+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -119,7 +123,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -139,6 +143,40 @@
       }
     },
     {
+      "id": "bd1bec65b3d491f4",
+      "source": "v2ex",
+      "title": "远程 AI 效能工程师",
+      "url": "https://www.v2ex.com/t/1265418",
+      "summary": "远程居家：AI 效能工程师（全栈工程师偏后端） 薪资范围：18-25K ———— 岗位职责 负责业务系统的全栈研发，覆盖前端页面、后端服务、数据库设计、接口联调及部署上线，推动需求从技术方案到实际交付。 负责项目运行环境的搭建与维护，完善 CI/CD、容器化部署、监控告警、日志分析、备份恢复及发布回滚流程，提升交付效率和系统稳定性。 搭建组件化研发体系，沉淀可复用的工程标准、开发脚手架、技术组件与最佳实践，支持新产品快速组合、验证和上线。 负责通用业务能力的研发与沉淀，建设可配置、可复用的业务组件，包括 IM 即时通讯、评论、抽奖、签到、支付、会员、消息推送等模块。 深度应用 Cursor、Codex、Claude Code 等 A",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T04:29:42+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, typescript, javascript, react)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「远程 AI 效能工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "73d7520aa17cc86c",
       "source": "v2ex",
       "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
@@ -153,7 +191,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -187,7 +225,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -221,7 +259,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T10:56:22+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -293,7 +331,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -327,7 +365,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -353,7 +391,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -379,7 +417,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -404,63 +442,13 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-16T10:12:55+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+5 posted <7d ago",
         "+12 low competition (2 comments)",
         "+25 skill match (python, ai, agent, 自动化)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "a74da09e47c82df7",
-      "source": "v2ex",
-      "title": "寻找 AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）",
-      "url": "https://www.v2ex.com/t/1265385",
-      "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模型（可提供 ONNX / PyTorch）编译并运行在 NPU 上。模型对算力和内存有要求，芯片侧需至少 4MB 级别 SRAM（或等效内存）。 底层硬件与音频通路：PCBA 设计打样（小尺寸、带麦克风输入、音频输出、烧录接口），以及 I2S/",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-17T02:57:13+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "828c2619435a0150",
-      "source": "v2ex",
-      "title": "远程办公「客服质检专员」 Crypto 交易所线上工单客服质检",
-      "url": "https://www.v2ex.com/t/1265376",
-      "summary": "远程办公 欢迎自荐推荐 TG: @AriaWanax VX: Aurora_Wanax email: evelyn.hr@kcex.com 岗位要求： - 学历要求：大专及以上学历，专业不限。 - 工作经验：具备 2 年及以上客服相关工作经验，其中至少 1 年为专职客服质检经验。 - 英文能力：英文读写熟练，具备良好的口头沟通能力，能够独立审核英文客服对谈、理解业务流程，识别回复中的表达不当、理解偏差及答非所问等问题，并用英文撰写质检反馈。 - 质检能力：熟悉客服质检流程及评分标准，能够从业务准确性、问题解决情况、沟通表达、服务态度及流程执行等维度进行客观评价，明确说明扣分依据，并参与评分标准统一及质检申诉复核。 - 问题分析与改善",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
       ],
       "ai_triage": null
     },
@@ -479,7 +467,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -505,7 +493,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T03:20:06+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -545,6 +533,56 @@
       "ai_triage": null
     },
     {
+      "id": "a74da09e47c82df7",
+      "source": "v2ex",
+      "title": "寻找 AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）",
+      "url": "https://www.v2ex.com/t/1265385",
+      "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模型（可提供 ONNX / PyTorch）编译并运行在 NPU 上。模型对算力和内存有要求，芯片侧需至少 4MB 级别 SRAM（或等效内存）。 底层硬件与音频通路：PCBA 设计打样（小尺寸、带麦克风输入、音频输出、烧录接口），以及 I2S/",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T02:57:13+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
+      "score": 40,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "828c2619435a0150",
+      "source": "v2ex",
+      "title": "远程办公「客服质检专员」 Crypto 交易所线上工单客服质检",
+      "url": "https://www.v2ex.com/t/1265376",
+      "summary": "远程办公 欢迎自荐推荐 TG: @AriaWanax VX: Aurora_Wanax email: evelyn.hr@kcex.com 岗位要求： - 学历要求：大专及以上学历，专业不限。 - 工作经验：具备 2 年及以上客服相关工作经验，其中至少 1 年为专职客服质检经验。 - 英文能力：英文读写熟练，具备良好的口头沟通能力，能够独立审核英文客服对谈、理解业务流程，识别回复中的表达不当、理解偏差及答非所问等问题，并用英文撰写质检反馈。 - 质检能力：熟悉客服质检流程及评分标准，能够从业务准确性、问题解决情况、沟通表达、服务态度及流程执行等维度进行客观评价，明确说明扣分依据，并参与评分标准统一及质检申诉复核。 - 问题分析与改善",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T02:48:16+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
+      "score": 40,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": null
+    },
+    {
       "id": "df0860a6befdf20d",
       "source": "remoteok",
       "title": "Staff Engineer AI Native Commerce @ Reign",
@@ -563,7 +601,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-15T16:00:22+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -588,7 +626,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-18T07:09:45+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 39,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -615,14 +653,14 @@
         "线上兼职",
         "企业直招"
       ],
-      "comments_count": 42,
+      "comments_count": 46,
       "created_at": "2026-12-16T12:26:06.600+08:00",
-      "fetched_at": "2026-12-19T22:58:48+00:00",
+      "fetched_at": "2026-12-20T04:51:53+00:00",
       "score": 38,
       "score_reasons": [
         "+28 solid budget (¥800)",
         "+5 posted <7d ago",
-        "-10 crowded (42 comments)",
+        "-10 crowded (46 comments)",
         "+15 skill match (远程, 兼职, 插件)"
       ],
       "ai_triage": null
@@ -646,7 +684,7 @@
       ],
       "comments_count": 56,
       "created_at": "2026-12-07T10:31:27.435+08:00",
-      "fetched_at": "2026-12-19T22:58:48+00:00",
+      "fetched_at": "2026-12-20T04:51:53+00:00",
       "score": 37,
       "score_reasons": [
         "+35 high explicit budget (¥11,000)",
@@ -671,7 +709,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-11T08:35:59+00:00",
-      "fetched_at": "2026-12-19T22:58:46+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -697,7 +735,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T04:40:06+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -722,7 +760,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T04:20:06+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -747,7 +785,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T04:00:06+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 37,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -804,7 +842,7 @@
       ],
       "comments_count": 8,
       "created_at": "2026-12-18T04:15:06.558+08:00",
-      "fetched_at": "2026-12-19T22:58:48+00:00",
+      "fetched_at": "2026-12-20T04:51:53+00:00",
       "score": 35,
       "score_reasons": [
         "+28 solid budget (¥1,000)",
@@ -839,7 +877,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T08:40:07+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 35,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -865,33 +903,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-15T08:20:21+00:00",
-      "fetched_at": "2026-12-19T22:58:45+00:00",
-      "score": 35,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "364f633c6f24b061",
-      "source": "remoteok",
-      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem @ GitLab",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust G",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-14T00:00:09+00:00",
-      "fetched_at": "2026-12-18T20:30:55+00:00",
+      "fetched_at": "2026-12-20T04:51:51+00:00",
       "score": 35,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
