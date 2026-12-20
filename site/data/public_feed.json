@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-20T17:15:37+00:00"
+    "generated_at": "2026-12-20T21:30:06+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -25,10 +25,10 @@
       "eleduck": 3,
       "remoteok": 6
     },
-    "updated_utc": "2026-12-20T17:15:37+00:00",
-    "updated_cst": "2026-12-21 01:15 CST",
-    "last_run_fetched": 61,
-    "last_run_new": 6,
+    "updated_utc": "2026-12-20T21:30:06+00:00",
+    "updated_cst": "2026-12-21 05:30 CST",
+    "last_run_fetched": 60,
+    "last_run_new": 1,
     "last_run_triaged": 0
   },
   "items": [
@@ -50,7 +50,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T08:22:32Z",
-      "fetched_at": "2026-12-20T17:15:33+00:00",
+      "fetched_at": "2026-12-20T21:30:00+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -88,7 +88,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T23:18:11Z",
-      "fetched_at": "2026-12-20T17:15:33+00:00",
+      "fetched_at": "2026-12-20T21:30:00+00:00",
       "score": 65,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -125,7 +125,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-20T17:15:32+00:00",
+      "fetched_at": "2026-12-20T21:29:59+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -160,7 +160,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -194,7 +194,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -228,7 +228,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T11:30:24+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -334,7 +334,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -372,7 +372,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T21:50:43.743+08:00",
-      "fetched_at": "2026-12-20T17:15:37+00:00",
+      "fetched_at": "2026-12-20T21:30:06+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -398,7 +398,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -432,7 +432,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -458,7 +458,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T03:20:06+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -508,7 +508,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -534,7 +534,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -560,7 +560,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -589,7 +589,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:33Z",
-      "fetched_at": "2026-12-20T17:15:33+00:00",
+      "fetched_at": "2026-12-20T21:30:00+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -616,7 +616,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T11:20:07+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 42,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -670,7 +670,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -699,7 +699,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:36Z",
-      "fetched_at": "2026-12-20T17:15:33+00:00",
+      "fetched_at": "2026-12-20T21:30:00+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -729,7 +729,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:30Z",
-      "fetched_at": "2026-12-20T17:15:33+00:00",
+      "fetched_at": "2026-12-20T21:30:00+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -759,7 +759,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:27Z",
-      "fetched_at": "2026-12-20T17:15:33+00:00",
+      "fetched_at": "2026-12-20T21:30:00+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -789,7 +789,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:24Z",
-      "fetched_at": "2026-12-20T17:15:33+00:00",
+      "fetched_at": "2026-12-20T21:30:00+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -869,7 +869,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-19T10:56:22+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 39,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -903,7 +903,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-18T07:09:45+00:00",
-      "fetched_at": "2026-12-20T17:15:35+00:00",
+      "fetched_at": "2026-12-20T21:30:04+00:00",
       "score": 39,
       "score_reasons": [
         "+5 budget negotiable/unspecified",

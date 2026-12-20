@@ -19,7 +19,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T21:50:43.743+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 50,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -60,7 +60,7 @@
     "repo_stars": 0,
     "comments_count": 49,
     "created_at": "2026-12-16T12:26:06.600+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 38,
     "score_reasons": [
       "+28 solid budget (¥800)",
@@ -101,7 +101,7 @@
     "repo_stars": 0,
     "comments_count": 57,
     "created_at": "2026-12-07T10:31:27.435+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 37,
     "score_reasons": [
       "+35 high explicit budget (¥11,000)",
@@ -110,56 +110,6 @@
       "+20 skill match (ai, 外包, 远程, 兼职)"
     ],
     "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "b56a2ace68553585",
-    "source": "eleduck",
-    "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
-    "url": "https://eleduck.com/posts/W9fpYR",
-    "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
-    "budget_text": "¥1,000",
-    "budget_usd_est": 138.0,
-    "currency": "CNY",
-    "tags": [
-      "eleduck",
-      "remote",
-      "企业直招",
-      "设计",
-      "内容/媒体",
-      "全职远程"
-    ],
-    "repo_stars": 0,
-    "comments_count": 8,
-    "created_at": "2026-12-18T04:15:06.558+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
-    "score": 35,
-    "score_reasons": [
-      "+28 solid budget (¥1,000)",
-      "+12 posted <72h ago",
-      "-10 crowded (8 comments)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
     "raw_meta": {
       "category": {
         "id": 5,
@@ -190,14 +140,14 @@
       "AI/人工智能"
     ],
     "repo_stars": 0,
-    "comments_count": 4,
+    "comments_count": 5,
     "created_at": "2026-12-19T14:24:34.793+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "+5 moderate competition (4 comments)",
+      "+5 moderate competition (5 comments)",
       "+10 skill match (ai, 远程)"
     ],
     "ai_triage": null,
@@ -230,14 +180,14 @@
       "线上兼职"
     ],
     "repo_stars": 0,
-    "comments_count": 22,
+    "comments_count": 23,
     "created_at": "2026-12-20T17:01:30.294+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "-10 crowded (22 comments)",
+      "-10 crowded (23 comments)",
       "+15 skill match (ai, 兼职, 微信)"
     ],
     "ai_triage": null,
@@ -273,7 +223,7 @@
     "repo_stars": 0,
     "comments_count": 15,
     "created_at": "2026-12-20T14:43:36.960+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -282,6 +232,56 @@
       "+15 skill match (远程, 小程序, 微信)"
     ],
     "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "b56a2ace68553585",
+    "source": "eleduck",
+    "title": "【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版",
+    "url": "https://eleduck.com/posts/W9fpYR",
+    "summary": "一、 项目简介（无需想创意，照图描线 + 简单排版） 本项目是一个跨语言品牌的视觉落地。我方已有完全定稿的参考图、全套精确色值（HEX/CMYK）及指定免费商用字体，不需要重新发散设计创意，只需找一位熟练使用 Illustrator 的个人设计师，按图纯手工钢笔描出矢量源文件，并顺带排版基础美标印刷物料。 二、 核心工作内容 Logo 纯手工矢量重绘： 用 Illustrator 钢笔工具按",
+    "budget_text": "¥1,000",
+    "budget_usd_est": 138.0,
+    "currency": "CNY",
+    "tags": [
+      "eleduck",
+      "remote",
+      "企业直招",
+      "设计",
+      "内容/媒体",
+      "全职远程"
+    ],
+    "repo_stars": 0,
+    "comments_count": 8,
+    "created_at": "2026-12-18T04:15:06.558+08:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
+    "score": 28,
+    "score_reasons": [
+      "+28 solid budget (¥1,000)",
+      "+5 posted <7d ago",
+      "-10 crowded (8 comments)",
+      "+5 skill match (远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 eleduck，预算 ¥1,000，当前评论 1 条，初筛评分 65/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「【急招平面设计师 | 预算250-1000元 | 3天内交稿】已有高清定稿样图，求纯手工矢量重绘Logo + 中美商标图样 + 美标名片海报排版」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
     "raw_meta": {
       "category": {
         "id": 5,
@@ -314,7 +314,7 @@
     "repo_stars": 0,
     "comments_count": 29,
     "created_at": "2026-12-10T05:37:05.234+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 25,
     "score_reasons": [
       "+28 solid budget ($100)",
@@ -353,14 +353,14 @@
       "AI/人工智能"
     ],
     "repo_stars": 0,
-    "comments_count": 31,
+    "comments_count": 33,
     "created_at": "2026-12-16T03:48:07.540+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 25,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
-      "-10 crowded (31 comments)",
+      "-10 crowded (33 comments)",
       "+25 skill match (ai, agent, 外包, 远程)"
     ],
     "ai_triage": null,
@@ -394,14 +394,14 @@
       "工具/应用"
     ],
     "repo_stars": 0,
-    "comments_count": 37,
+    "comments_count": 38,
     "created_at": "2026-12-18T19:39:01.127+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (37 comments)",
+      "-10 crowded (38 comments)",
       "+15 skill match (外包, 远程, 兼职)"
     ],
     "ai_triage": null,
@@ -437,7 +437,7 @@
     "repo_stars": 0,
     "comments_count": 12,
     "created_at": "2026-12-18T10:48:39.967+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -476,14 +476,14 @@
       "跨境/出海"
     ],
     "repo_stars": 0,
-    "comments_count": 13,
+    "comments_count": 15,
     "created_at": "2026-12-17T00:32:01.515+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
-      "-10 crowded (13 comments)",
+      "-10 crowded (15 comments)",
       "+15 skill match (外包, 远程, 兼职)"
     ],
     "ai_triage": null,
@@ -519,7 +519,7 @@
     "repo_stars": 0,
     "comments_count": 24,
     "created_at": "2026-12-15T22:42:51.943+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -558,14 +558,14 @@
       "广州"
     ],
     "repo_stars": 0,
-    "comments_count": 32,
+    "comments_count": 37,
     "created_at": "2026-12-19T21:03:09.979+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (32 comments)",
+      "-10 crowded (37 comments)",
       "+5 skill match (兼职)"
     ],
     "ai_triage": null,
@@ -601,7 +601,7 @@
     "repo_stars": 0,
     "comments_count": 11,
     "created_at": "2026-12-18T12:48:26.950+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -642,7 +642,7 @@
     "repo_stars": 0,
     "comments_count": 37,
     "created_at": "2026-12-07T11:22:32.785+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -683,7 +683,7 @@
     "repo_stars": 0,
     "comments_count": 9,
     "created_at": "2026-12-17T10:34:25.113+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 10,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -724,7 +724,7 @@
     "repo_stars": 0,
     "comments_count": 22,
     "created_at": "2026-12-16T00:33:25.089+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 10,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -765,7 +765,7 @@
     "repo_stars": 0,
     "comments_count": 10,
     "created_at": "2026-12-17T15:03:02.216+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 5,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -806,7 +806,7 @@
     "repo_stars": 0,
     "comments_count": 20,
     "created_at": "2026-12-13T12:36:58.906+08:00",
-    "fetched_at": "2026-12-20T17:15:37+00:00",
+    "fetched_at": "2026-12-20T21:30:06+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -843,7 +843,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-16T09:31:26+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -881,7 +881,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-14T14:18:12+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -919,7 +919,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T11:30:24+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -957,7 +957,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-18T14:43:41+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 52,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -996,7 +996,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-17T06:40:06+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 50,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1034,7 +1034,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-14T15:30:06+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1064,7 +1064,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-18T03:20:06+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1093,7 +1093,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-17T09:52:24+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1123,7 +1123,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-17T05:20:06+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1153,7 +1153,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-17T05:00:08+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1183,7 +1183,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-19T11:20:07+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1212,7 +1212,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-17T02:48:16+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1241,7 +1241,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-19T10:56:22+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 39,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1279,7 +1279,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-18T07:09:45+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 39,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1308,7 +1308,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-11T08:35:59+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1338,7 +1338,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-18T04:40:06+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1367,7 +1367,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-18T04:20:06+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1396,7 +1396,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-18T04:00:06+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1425,7 +1425,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-16T08:40:07+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1454,7 +1454,7 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-18T10:01:11+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1483,7 +1483,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-14T08:24:20+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1512,7 +1512,7 @@
     "repo_stars": 0,
     "comments_count": 5,
     "created_at": "2026-12-12T06:56:43+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1541,7 +1541,7 @@
     "repo_stars": 0,
     "comments_count": 3,
     "created_at": "2026-12-15T11:12:24+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 20,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1570,7 +1570,7 @@
     "repo_stars": 0,
     "comments_count": 8,
     "created_at": "2026-12-11T04:12:05+00:00",
-    "fetched_at": "2026-12-20T17:15:35+00:00",
+    "fetched_at": "2026-12-20T21:30:04+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1602,7 +1602,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T08:22:32Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 70,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1646,7 +1646,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-19T23:18:11Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 65,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1692,7 +1692,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T04:59:33Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1729,7 +1729,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T04:59:36Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1766,7 +1766,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T04:59:30Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1803,7 +1803,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T04:59:27Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1840,7 +1840,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T04:59:24Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1874,7 +1874,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-20T12:54:02Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1908,7 +1908,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-20T12:53:55Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1921,41 +1921,6 @@
     "raw_meta": {
       "repo": "Ikalus1988/MisakaNet",
       "number": 6868,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "f49a349c5ba59e70",
-    "source": "github_bounty",
-    "title": "[Track Lead] META-01: Phage DNA Modifications & CRISPR Immune Arms Race (5 conjectures, 30 tasks)",
-    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/3",
-    "summary": "Our full 270-conjecture cross-section resonance graph clustered **5 conjectures** spanning `gene-editors × genetic-codes × genome-rearrangement × mobile-dna` into **`META-01`** (shared anchor: `crispr`, complementary bridge: `immune_arms_race_pair`): - **#90** (`genetic-codes`): Gut phages using codon choice to space chemical marks along one DNA strand *(verified blind-spot edge with #98!)* - **#98** (`gene-editors`): Phages and mobile elements using host CRISPR guides to chemically modify their own DNA - **#255** (`genetic-codes`): Gut Gubaphages carrying a dense cytosine modification that largely spares GCA - **#216** (`mobile-dna`): Two lineages of sediment RNA viruses infecting Asgard archaea - **#78** (`genome-rearrangement`): Giant phages diversifying a protein by copying stored DNA cassettes into its gene *(Note: Updated to canonical full-270-scan `META-01` cluster matching `do...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "help wanted",
-      "bounty",
-      "LBD-Literature-Based-Discovery/conjecture-lab"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-19T02:18:25Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
-    "score": 32,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, dify)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 3,
       "verified_escrow": false
     }
   },
@@ -1979,7 +1944,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T11:58:46Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -2014,7 +1979,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T13:11:33Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -2026,6 +1991,41 @@
     "raw_meta": {
       "repo": "relayhop/sn-monetization-runtime",
       "number": 1481,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "63103db0b8eecfb0",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-20T18:14",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1482",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1633870 Stacker_Stocks 2 294 10000 9 7.4 9274 30862 top@Stacker_Stocks OPEN_BOUNTY,SIGNAL,SELF_POST_OPP Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️ ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-20T18:14:50Z",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1482,
       "verified_escrow": false
     }
   },
@@ -2045,14 +2045,14 @@
       "SPLURT-Station/S.P.L.U.R.T-tg"
     ],
     "repo_stars": 0,
-    "comments_count": 2,
+    "comments_count": 3,
     "created_at": "2026-12-20T12:34:58Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
-    "score": 27,
+    "fetched_at": "2026-12-20T21:30:00+00:00",
+    "score": 20,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "+12 low competition (2 comments)",
+      "+5 moderate competition (3 comments)",
       "+5 skill match (ai)",
       "-15 unverified bounty repo"
     ],
@@ -2060,41 +2060,6 @@
     "raw_meta": {
       "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
       "number": 1480,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "0d09690bf26a05dc",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-19T11:53",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1479",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1632866 Stacker_Sports 3 742 2100 7 24.9 1448206 3167 recent@Stacker_Sports OPEN_BOUNTY,SELF_POST_OPP 🏈 Sunday Leaders Bounty • 2,100 sats ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-19T11:53:15Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
-    "score": 22,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1479,
       "verified_escrow": false
     }
   },
@@ -2114,14 +2079,14 @@
       "siccfo/sic-escrow"
     ],
     "repo_stars": 0,
-    "comments_count": 6,
+    "comments_count": 31,
     "created_at": "2026-12-20T17:03:34Z",
-    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "fetched_at": "2026-12-20T21:30:00+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "-10 crowded (6 comments)",
+      "-10 crowded (31 comments)",
       "+15 skill match (ai, agent, mcp)",
       "-15 unverified bounty repo"
     ],
@@ -2150,7 +2115,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-11-29T09:43:57Z",
-    "fetched_at": "2026-12-20T17:15:32+00:00",
+    "fetched_at": "2026-12-20T21:29:59+00:00",
     "score": 57,
     "score_reasons": [
       "+28 solid budget ($250)",
@@ -2193,7 +2158,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-11-21T04:38:31Z",
-    "fetched_at": "2026-12-20T17:15:32+00:00",
+    "fetched_at": "2026-12-20T21:29:59+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -2206,6 +2171,76 @@
     "raw_meta": {
       "repo": "kaelen-phoenix/zero",
       "number": 242,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "f49a349c5ba59e70",
+    "source": "github_bounty",
+    "title": "[Track Lead] META-01: Phage DNA Modifications & CRISPR Immune Arms Race (5 conjectures, 30 tasks)",
+    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/3",
+    "summary": "Our full 270-conjecture cross-section resonance graph clustered **5 conjectures** spanning `gene-editors × genetic-codes × genome-rearrangement × mobile-dna` into **`META-01`** (shared anchor: `crispr`, complementary bridge: `immune_arms_race_pair`): - **#90** (`genetic-codes`): Gut phages using codon choice to space chemical marks along one DNA strand *(verified blind-spot edge with #98!)* - **#98** (`gene-editors`): Phages and mobile elements using host CRISPR guides to chemically modify their own DNA - **#255** (`genetic-codes`): Gut Gubaphages carrying a dense cytosine modification that largely spares GCA - **#216** (`mobile-dna`): Two lineages of sediment RNA viruses infecting Asgard archaea - **#78** (`genome-rearrangement`): Giant phages diversifying a protein by copying stored DNA cassettes into its gene *(Note: Updated to canonical full-270-scan `META-01` cluster matching `do...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "help wanted",
+      "bounty",
+      "LBD-Literature-Based-Discovery/conjecture-lab"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-19T02:18:25Z",
+    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "score": 32,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, dify)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 3,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "0d09690bf26a05dc",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-19T11:53",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1479",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1632866 Stacker_Sports 3 742 2100 7 24.9 1448206 3167 recent@Stacker_Sports OPEN_BOUNTY,SELF_POST_OPP 🏈 Sunday Leaders Bounty • 2,100 sats ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-19T11:53:15Z",
+    "fetched_at": "2026-12-20T17:15:33+00:00",
+    "score": 22,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1479,
       "verified_escrow": false
     }
   },
