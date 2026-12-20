@@ -1,6 +1,6 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-20 20:01 CST` (`2026-12-20T12:01:55+00:00`)
+- 更新时间: `2026-12-21 01:15 CST` (`2026-12-20T17:15:37+00:00`)
 - 精选条数: **30** | 高胜率机会(>=60分): **2** | 估值资金池: **$325.00**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
@@ -168,7 +168,13 @@ C++交易系统专家」。我长期做 Python/TypeScript 自动化脚本、AI A
 你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 10. [50分 · Negotiable] SDE II Frontend (Contract) @ Netomi
+## 10. [50分 · Negotiable] 找可以兼职挣钱的剪辑活
+- **来源**: `eleduck` | **评论竞争度**: 0 | **直达链接**: https://eleduck.com/posts/wwfOyE
+- **AI 摘要**: 找兼职，07年毕业电视节目制作专业07年到17年在自治区电视台制作大小型晚会，选秀，访谈节目拍摄和剪辑，22年到现在位置在5AJINGQU景区拍摄风景剪辑发布各大平台
+- **难度/工时**: N/A · N/A (`layer0`)
+- **风险提示**: 无
+
+## 11. [50分 · Negotiable] SDE II Frontend (Contract) @ Netomi
 - **来源**: `remoteok` | **评论竞争度**: 0 | **直达链接**: https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
 - **AI 摘要**: 来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。
 - **难度/工时**: Medium · 3-8h (`rule-fallback`)
@@ -183,12 +189,6 @@ C++交易系统专家」。我长期做 Python/TypeScript 自动化脚本、AI A
 ```text
 Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!
 ```
-
-## 11. [47分 · Negotiable] 40万–100万人民币/高级 UI/UX + 前端工程师（AI 驱动，Design Engineer）
-- **来源**: `eleduck` | **评论竞争度**: 0 | **直达链接**: https://eleduck.com/posts/v5fXbj
-- **AI 摘要**: 业务：美国货运物流 SaaS 年薪范围：税前 40万–100万人民币 工作模式：远程优先 / 国内，需适配美国时区协作 职责定位：不是纯视觉，也不是只写页面；能独立打通「需求 → Figma 设计 → 设计系统 → 高质量前端落地 → 上线迭代」，并把 AI 真正变成团队产能。 一、核心职责 1. 负责物流 SaaS 核心业务页面：货主下单、报价、订单跟踪、
-- **难度/工时**: N/A · N/A (`layer0`)
-- **风险提示**: 无
 
 ## 12. [47分 · Negotiable] 远程线上办公（岗位长期稳定）
 高级 Web 前端开发工程师（Nuxt 方向）

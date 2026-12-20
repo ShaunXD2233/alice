@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-20T12:01:55+00:00"
+    "generated_at": "2026-12-20T17:15:37+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -25,11 +25,11 @@
       "eleduck": 3,
       "remoteok": 6
     },
-    "updated_utc": "2026-12-20T12:01:55+00:00",
-    "updated_cst": "2026-12-20 20:01 CST",
-    "last_run_fetched": 60,
-    "last_run_new": 15,
-    "last_run_triaged": 2
+    "updated_utc": "2026-12-20T17:15:37+00:00",
+    "updated_cst": "2026-12-21 01:15 CST",
+    "last_run_fetched": 61,
+    "last_run_new": 6,
+    "last_run_triaged": 0
   },
   "items": [
     {
@@ -50,7 +50,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T08:22:32Z",
-      "fetched_at": "2026-12-20T12:01:49+00:00",
+      "fetched_at": "2026-12-20T17:15:33+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -88,7 +88,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T23:18:11Z",
-      "fetched_at": "2026-12-20T12:01:49+00:00",
+      "fetched_at": "2026-12-20T17:15:33+00:00",
       "score": 65,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -125,7 +125,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-20T12:01:48+00:00",
+      "fetched_at": "2026-12-20T17:15:32+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -160,7 +160,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -194,7 +194,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -228,7 +228,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T11:30:24+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -334,7 +334,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -354,6 +354,35 @@
       }
     },
     {
+      "id": "ca4b9abb3e0b8f34",
+      "source": "eleduck",
+      "title": "找可以兼职挣钱的剪辑活",
+      "url": "https://eleduck.com/posts/wwfOyE",
+      "summary": "找兼职，07年毕业电视节目制作专业07年到17年在自治区电视台制作大小型晚会，选秀，访谈节目拍摄和剪辑，22年到现在位置在5AJINGQU景区拍摄风景剪辑发布各大平台",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "其它",
+        "线下兼职",
+        "内容/媒体",
+        "其他"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-20T21:50:43.743+08:00",
+      "fetched_at": "2026-12-20T17:15:37+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (兼职)"
+      ],
+      "ai_triage": null
+    },
+    {
       "id": "703a838182e3cded",
       "source": "remoteok",
       "title": "SDE II Frontend (Contract) @ Netomi",
@@ -369,7 +398,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -389,35 +418,6 @@
       }
     },
     {
-      "id": "8eb498b41349e2c2",
-      "source": "eleduck",
-      "title": "40万–100万人民币/高级 UI/UX + 前端工程师（AI 驱动，Design Engineer）",
-      "url": "https://eleduck.com/posts/v5fXbj",
-      "summary": "业务：美国货运物流 SaaS 年薪范围：税前 40万–100万人民币 工作模式：远程优先 / 国内，需适配美国时区协作 职责定位：不是纯视觉，也不是只写页面；能独立打通「需求 → Figma 设计 → 设计系统 → 高质量前端落地 → 上线迭代」，并把 AI 真正变成团队产能。 一、核心职责 1. 负责物流 SaaS 核心业务页面：货主下单、报价、订单跟踪、承运商接单、调度、数据看板等复杂 B 端",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "AI工程师",
-        "企业直招",
-        "全职远程",
-        "AI/人工智能"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-19T14:24:34.793+08:00",
-      "fetched_at": "2026-12-20T12:01:55+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
       "id": "fc5793a61d851164",
       "source": "v2ex",
       "title": "远程线上办公（岗位长期稳定）\r\n高级 Web 前端开发工程师（Nuxt 方向）\r\n薪资范围 30-50k",
@@ -432,7 +432,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -458,7 +458,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T03:20:06+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -508,7 +508,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -534,7 +534,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -560,7 +560,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -589,7 +589,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:33Z",
-      "fetched_at": "2026-12-20T12:01:49+00:00",
+      "fetched_at": "2026-12-20T17:15:33+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -616,7 +616,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T11:20:07+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 42,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -670,42 +670,13 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+5 posted <7d ago",
         "+20 zero comments (early mover)",
         "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "df0860a6befdf20d",
-      "source": "remoteok",
-      "title": "Staff Engineer AI Native Commerce @ Reign",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-      "summary": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own terms. We set out to build the \"Shopify o",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "marketing",
-        "ops",
-        "engineer",
-        "ecommerce"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-15T16:00:22+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
-      "score": 40,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, agent)"
       ],
       "ai_triage": null
     },
@@ -728,7 +699,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:36Z",
-      "fetched_at": "2026-12-20T12:01:49+00:00",
+      "fetched_at": "2026-12-20T17:15:33+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -758,7 +729,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:30Z",
-      "fetched_at": "2026-12-20T12:01:49+00:00",
+      "fetched_at": "2026-12-20T17:15:33+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -788,7 +759,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:27Z",
-      "fetched_at": "2026-12-20T12:01:49+00:00",
+      "fetched_at": "2026-12-20T17:15:33+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -818,7 +789,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:24Z",
-      "fetched_at": "2026-12-20T12:01:49+00:00",
+      "fetched_at": "2026-12-20T17:15:33+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -826,6 +797,35 @@
         "+20 zero comments (early mover)",
         "+10 skill match (ai, api)",
         "-15 unverified bounty repo"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "df0860a6befdf20d",
+      "source": "remoteok",
+      "title": "Staff Engineer AI Native Commerce @ Reign",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+      "summary": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own terms. We set out to build the \"Shopify o",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "marketing",
+        "ops",
+        "engineer",
+        "ecommerce"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-15T16:00:22+00:00",
+      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "score": 40,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, agent)"
       ],
       "ai_triage": null
     },
@@ -869,7 +869,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-19T10:56:22+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 39,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -903,7 +903,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-18T07:09:45+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
+      "fetched_at": "2026-12-20T17:15:35+00:00",
       "score": 39,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
