@@ -1,6 +1,6 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-21 05:30 CST` (`2026-12-20T21:30:06+00:00`)
+- 更新时间: `2026-12-21 09:13 CST` (`2026-12-21T01:13:20+00:00`)
 - 精选条数: **30** | 高胜率机会(>=60分): **2** | 估值资金池: **$325.00**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
@@ -168,13 +168,7 @@ C++交易系统专家」。我长期做 Python/TypeScript 自动化脚本、AI A
 你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 10. [50分 · Negotiable] 找可以兼职挣钱的剪辑活
-- **来源**: `eleduck` | **评论竞争度**: 0 | **直达链接**: https://eleduck.com/posts/wwfOyE
-- **AI 摘要**: 找兼职，07年毕业电视节目制作专业07年到17年在自治区电视台制作大小型晚会，选秀，访谈节目拍摄和剪辑，22年到现在位置在5AJINGQU景区拍摄风景剪辑发布各大平台
-- **难度/工时**: N/A · N/A (`layer0`)
-- **风险提示**: 无
-
-## 11. [50分 · Negotiable] SDE II Frontend (Contract) @ Netomi
+## 10. [50分 · Negotiable] SDE II Frontend (Contract) @ Netomi
 - **来源**: `remoteok` | **评论竞争度**: 0 | **直达链接**: https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
 - **AI 摘要**: 来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。
 - **难度/工时**: Medium · 3-8h (`rule-fallback`)
@@ -190,6 +184,12 @@ C++交易系统专家」。我长期做 Python/TypeScript 自动化脚本、AI A
 Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!
 ```
 
+## 11. [50分 · Negotiable] 找可以兼职挣钱的剪辑活
+- **来源**: `eleduck` | **评论竞争度**: 0 | **直达链接**: https://eleduck.com/posts/wwfOyE
+- **AI 摘要**: 找兼职，07年毕业电视节目制作专业07年到17年在自治区电视台制作大小型晚会，选秀，访谈节目拍摄和剪辑，22年到现在位置在5AJINGQU景区拍摄风景剪辑发布各大平台
+- **难度/工时**: N/A · N/A (`layer0`)
+- **风险提示**: 无
+
 ## 12. [47分 · Negotiable] 远程线上办公（岗位长期稳定）
 高级 Web 前端开发工程师（Nuxt 方向）
 薪资范围 30-50k
@@ -204,14 +204,14 @@ Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/Type
 - **难度/工时**: N/A · N/A (`layer0`)
 - **风险提示**: 无
 
-## 14. [47分 · Negotiable] [北京五道口] AI 公司求运维 SRE
-- **来源**: `v2ex` | **评论竞争度**: 2 | **直达链接**: https://www.v2ex.com/t/1265254
-- **AI 摘要**: 职位描述 1.负责公司阿里云、AWS 等公有云基础设施的日常管理、稳定性保障及持续优化，参与业务系统稳定性建设，通过自动化和工程化手段提升云资源管理效率与系统可靠性。 2.与研发团队协作，深入理解业务架构和核心链路，参与线上故障处理、稳定性治理及技术方案优化，保障业务系统稳定运行。 工作职责 1.负责公有云资源管理、容量规划、运行维护及成本优化，推动云资源规
+## 14. [47分 · Negotiable] Staff Backend Engineer (Python), AI Platform: Evaluations @ GitLab
+- **来源**: `remoteok` | **评论竞争度**: 0 | **直达链接**: https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294
+- **AI 摘要**: GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and
 - **难度/工时**: N/A · N/A (`layer0`)
 - **风险提示**: 无
 
-## 15. [45分 · Negotiable] 北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。
-- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1265522
-- **AI 摘要**: 北京做广告、ai 营销的朋友看过来。 有一家拿过结果的，ai 营销平台公司， 年底有 hc，后端开发 Java 广告归因方向；ai 营销方向 agent 研发 tech lead；ai 广告研发技术负责人。 本科以上学历，做过广告业务，归因、增长、ai。需要独立自主实现技术目标。学生思维不可取。 有兴趣的朋友欢迎随时联系。 15201197086 手机微信同
+## 15. [47分 · Negotiable] [北京五道口] AI 公司求运维 SRE
+- **来源**: `v2ex` | **评论竞争度**: 2 | **直达链接**: https://www.v2ex.com/t/1265254
+- **AI 摘要**: 职位描述 1.负责公司阿里云、AWS 等公有云基础设施的日常管理、稳定性保障及持续优化，参与业务系统稳定性建设，通过自动化和工程化手段提升云资源管理效率与系统可靠性。 2.与研发团队协作，深入理解业务架构和核心链路，参与线上故障处理、稳定性治理及技术方案优化，保障业务系统稳定运行。 工作职责 1.负责公有云资源管理、容量规划、运行维护及成本优化，推动云资源规
 - **难度/工时**: N/A · N/A (`layer0`)
 - **风险提示**: 无

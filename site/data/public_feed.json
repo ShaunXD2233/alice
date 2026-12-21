@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-20T21:30:06+00:00"
+    "generated_at": "2026-12-21T01:13:20+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -20,15 +20,15 @@
     "high_score_count": 2,
     "estimated_pool_usd": 325.0,
     "source_breakdown": {
-      "github_bounty": 9,
-      "v2ex": 12,
-      "eleduck": 3,
-      "remoteok": 6
+      "github_bounty": 8,
+      "v2ex": 11,
+      "eleduck": 4,
+      "remoteok": 7
     },
-    "updated_utc": "2026-12-20T21:30:06+00:00",
-    "updated_cst": "2026-12-21 05:30 CST",
-    "last_run_fetched": 60,
-    "last_run_new": 1,
+    "updated_utc": "2026-12-21T01:13:20+00:00",
+    "updated_cst": "2026-12-21 09:13 CST",
+    "last_run_fetched": 61,
+    "last_run_new": 3,
     "last_run_triaged": 0
   },
   "items": [
@@ -50,7 +50,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T08:22:32Z",
-      "fetched_at": "2026-12-20T21:30:00+00:00",
+      "fetched_at": "2026-12-21T01:13:17+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -125,7 +125,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-20T21:29:59+00:00",
+      "fetched_at": "2026-12-21T01:13:16+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -160,7 +160,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -194,7 +194,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -228,7 +228,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T11:30:24+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -334,7 +334,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -349,6 +349,41 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "703a838182e3cded",
+      "source": "remoteok",
+      "title": "SDE II Frontend (Contract) @ Netomi",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "summary": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, low",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "programming"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T06:40:06+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+20 skill match (javascript, ai, agent, automation)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "3-8h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
+        "pitch_draft": "Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -383,41 +418,6 @@
       "ai_triage": null
     },
     {
-      "id": "703a838182e3cded",
-      "source": "remoteok",
-      "title": "SDE II Frontend (Contract) @ Netomi",
-      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-      "summary": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, low",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+20 skill match (javascript, ai, agent, automation)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。",
-        "difficulty": "Medium",
-        "estimated_hours": "3-8h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
-        "pitch_draft": "Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "fc5793a61d851164",
       "source": "v2ex",
       "title": "远程线上办公（岗位长期稳定）\r\n高级 Web 前端开发工程师（Nuxt 方向）\r\n薪资范围 30-50k",
@@ -432,7 +432,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -458,7 +458,33 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T03:20:06+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "score": 47,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "b40e3f7a876e9508",
+      "source": "remoteok",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations @ GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust G",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "programming"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-20T00:00:08+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -508,7 +534,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -534,7 +560,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -560,7 +586,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -589,7 +615,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:33Z",
-      "fetched_at": "2026-12-20T21:30:00+00:00",
+      "fetched_at": "2026-12-21T01:13:17+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -597,6 +623,35 @@
         "+20 zero comments (early mover)",
         "+15 skill match (ai, api, dify)",
         "-15 unverified bounty repo"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "b3eb6f27bc5e4bd2",
+      "source": "eleduck",
+      "title": "芝加哥海外仓在中国招远程客服-4K 起",
+      "url": "https://eleduck.com/posts/z1fLZ5",
+      "summary": "ODW EXPRESS inc 是主要在芝加哥运营海关监管车与监管仓，主要面向国内客户提供美国尾程配套服务。 目前在国内的支持团队已有5人，尚有两个岗位空缺。远程居家办公。 要求具有一定工作经历，能进行基础书面英文沟通，英专优先考虑。全夜班有额外补贴。 白班 ：2000-2400+ 1000-1400 这个岗位属于灵活就业岗位，起薪4K。 联系时请注明在电鸭上看到的招聘，并提供简历，谢谢。同时也",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "其它",
+        "其他",
+        "其他"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-21T07:37:54.640+08:00",
+      "fetched_at": "2026-12-21T01:13:20+00:00",
+      "score": 42,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+5 skill match (远程)"
       ],
       "ai_triage": null
     },
@@ -616,7 +671,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T11:20:07+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 42,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -670,7 +725,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -699,7 +754,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:36Z",
-      "fetched_at": "2026-12-20T21:30:00+00:00",
+      "fetched_at": "2026-12-21T01:13:17+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -729,7 +784,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:30Z",
-      "fetched_at": "2026-12-20T21:30:00+00:00",
+      "fetched_at": "2026-12-21T01:13:17+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -759,7 +814,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:27Z",
-      "fetched_at": "2026-12-20T21:30:00+00:00",
+      "fetched_at": "2026-12-21T01:13:17+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -789,7 +844,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T04:59:24Z",
-      "fetched_at": "2026-12-20T21:30:00+00:00",
+      "fetched_at": "2026-12-21T01:13:17+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -869,7 +924,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-19T10:56:22+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 39,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -887,61 +942,6 @@
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
-    },
-    {
-      "id": "ae03c918a17f9a69",
-      "source": "v2ex",
-      "title": "招数值策划（18-35K）",
-      "url": "https://www.v2ex.com/t/1265716",
-      "summary": "我们是一个专注于游戏产品研发的团队，目前业务发展稳定，现招募一名中高级数值策划加入。本岗位支持全职远程办公，工作时间六天制，具体如下： [岗位名称] 中高级数值（20-35K） [岗位职责] 负责概率游戏的数值体系、公式和流程设计； 建立游戏数据结构、数学模型、数值框架及操作流程，并不断完善； 能够运用常用的数值设计与实现工具，进行有效的数值模拟和实践； 负责大型场景游戏中扑克、电子等游戏数学建模设计。 [任职要求] 本科及以上学历，数学相关专业，精通机率计算，了解统计方法； 有游戏数值策划经验，或担任过几率工程师等相关工作优先； 具备优秀的逻辑思维能力和数据分析能力，善于口头和文案等表达； 能以编程语言（Python、C++、Go",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 1,
-      "created_at": "2026-12-18T07:09:45+00:00",
-      "fetched_at": "2026-12-20T21:30:04+00:00",
-      "score": 39,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+12 low competition (1 comments)",
-        "+10 skill match (python, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "e08e78d5aee83bfe",
-      "source": "github_bounty",
-      "title": "[Good First Task] Run your first 10-minute micro-task & get listed in CITATION.cff",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/1",
-      "summary": "Welcome to **LBD Research**! You don't need a GPU, a wet lab, or an LLM API key to contribute verifiable science to our open benchmark of Anthropic's **270 Claude Conjectures**. ### Choose Your 60-Second Entry Ramp 1. **Zero-Install Browser (GitHub Codespaces)**: [![Open in GitHub Codespaces](https://github.com/codespa",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "github",
-        "bounty",
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "cpu-only"
-      ],
-      "comments_count": 1,
-      "created_at": "2026-12-19T02:17:44Z",
-      "fetched_at": "2026-12-20T12:01:49+00:00",
-      "score": 39,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+12 low competition (1 comments)",
-        "+25 skill match (ai, agent, llm, mcp)",
-        "-15 unverified bounty repo"
-      ],
-      "ai_triage": null
     }
   ]
 }
