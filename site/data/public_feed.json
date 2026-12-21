@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-21T01:13:20+00:00"
+    "generated_at": "2026-12-21T08:48:13+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,55 +17,92 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 2,
+    "high_score_count": 4,
     "estimated_pool_usd": 325.0,
     "source_breakdown": {
-      "github_bounty": 8,
-      "v2ex": 11,
-      "eleduck": 4,
+      "eleduck": 8,
+      "github_bounty": 5,
+      "v2ex": 10,
       "remoteok": 7
     },
-    "updated_utc": "2026-12-21T01:13:20+00:00",
-    "updated_cst": "2026-12-21 09:13 CST",
-    "last_run_fetched": 61,
-    "last_run_new": 3,
-    "last_run_triaged": 0
+    "updated_utc": "2026-12-21T08:48:13+00:00",
+    "updated_cst": "2026-12-21 16:48 CST",
+    "last_run_fetched": 60,
+    "last_run_new": 8,
+    "last_run_triaged": 5
   },
   "items": [
     {
-      "id": "2331354a097987d2",
-      "source": "github_bounty",
-      "title": "Community challenge (free): make RunuX faster and better tested",
-      "url": "https://github.com/xaviercallens/runux/issues/3",
-      "summary": "An open challenge for people and AI agents. **No money, no prizes**: credit on the leaderboard and in release notes. Open targets (local KVM, against Linux with mitigations off): - System calls `null`/`read`/`write`: about 3x Linux - File `mmap` of 64 KiB: about 3.9x Linux (needs demand paging) - More dual-run selftest",
+      "id": "a331501c5691c54e",
+      "source": "eleduck",
+      "title": "【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议",
+      "url": "https://eleduck.com/posts/gYf3d3",
+      "summary": "【项目】娱乐直播工会内部工具：运营上传两位主播的截图、短视频回放和后台数据，工具自动调用多模态大模型，生成\"画面/话术/互动\"逐项对比诊断报告，指出最可能影响进入率和停留的问题，并给出调整动作与 A/B 测试方案。 【功能范围】网页版；上传表单（截图/短视频/后台指标）；后端拼接提示词调用豆包或通义多模态 API；自动生成结构化报告并落库，历史可回看；提示词模板可后台改。 【合作方式】先做一个\"上",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
-        "github",
-        "bounty",
-        "verified-escrow",
-        "bounty",
-        "xaviercallens/runux"
+        "eleduck",
+        "remote",
+        "企业直招",
+        "AI工程师",
+        "线上兼职"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-20T08:22:32Z",
-      "fetched_at": "2026-12-21T01:13:17+00:00",
-      "score": 70,
+      "created_at": "2026-12-21T15:56:59.897+08:00",
+      "fetched_at": "2026-12-21T08:48:13+00:00",
+      "score": 65,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
-        "+10 skill match (ai, agent)",
-        "+15 verified escrow (Algora/Polar/Opire)"
+        "+20 skill match (ai, api, 远程, 兼职)"
       ],
       "ai_triage": {
-        "summary_zh": "来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy",
-        "estimated_hours": "1-3h",
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-        "pitch_draft": "Hi! I've reviewed `Community challenge (free): make RunuX faster and better tested` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "474842f00f8771b1",
+      "source": "eleduck",
+      "title": "南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职",
+      "url": "https://eleduck.com/posts/VvfkAV",
+      "summary": "岗位类型：长期项目制、可线下/可远程、优先南京本地（在校生/在职工程师均可） 工作性质：个人技术深度学习项目、非商业产品、无资金/私钥风险 一、工作内容（核心重点） 1. 带教 Dify 完整私有化部署 从零带我完成服务器环境搭建、Docker部署、基础配置、版本管理、服务启停、异常排错。 2. 全程实战 RAG 知识库搭建+精细化调优 文档解析、智能切片策略、向量库配置、混合检索、重排优化、召回",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线下兼职",
+        "企业直招",
+        "AI工程师",
+        "南京"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-21T13:41:17.678+08:00",
+      "fetched_at": "2026-12-21T08:48:13+00:00",
+      "score": 65,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+20 skill match (ai, dify, 远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -109,6 +146,44 @@
       }
     },
     {
+      "id": "2331354a097987d2",
+      "source": "github_bounty",
+      "title": "Community challenge (free): make RunuX faster and better tested",
+      "url": "https://github.com/xaviercallens/runux/issues/3",
+      "summary": "An open challenge for people and AI agents. **No money, no prizes**: credit on the leaderboard and in release notes. Open targets (local KVM, against Linux with mitigations off): - System calls `null`/`read`/`write`: about 3x Linux - File `mmap` of 64 KiB: about 3.9x Linux (needs demand paging) - More dual-run selftest",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "verified-escrow",
+        "bounty",
+        "xaviercallens/runux"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-20T08:22:32Z",
+      "fetched_at": "2026-12-21T08:48:10+00:00",
+      "score": 62,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, agent)",
+        "+15 verified escrow (Algora/Polar/Opire)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy",
+        "estimated_hours": "1-3h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `Community challenge (free): make RunuX faster and better tested` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "ba1e55e4da050e74",
       "source": "github_bounty",
       "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
@@ -125,7 +200,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-21T01:13:16+00:00",
+      "fetched_at": "2026-12-21T08:48:09+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -146,6 +221,119 @@
       }
     },
     {
+      "id": "4a3bffabe82df0f6",
+      "source": "eleduck",
+      "title": "TikTok星探",
+      "url": "https://eleduck.com/posts/v5fXlW",
+      "summary": "我们是 TikTok LIVE 在独联体地区的官方合作伙伴。目前，我们面向哈萨克斯坦及其他中亚国家招聘远程兼职代理。 工作内容： 1. 在中亚地区寻找活跃且有潜力的 TikTok 直播主播。 2.联系潜在主播，并向他们介绍我们的公会。 3.邀请尚未加入其他公会的主播加入我们的团队。 4.为新加入的主播提供初期协助和发展支持。 工作待遇与条件： 1.远程办公，在任何地方都可以工作。 2.工作时间灵",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "其它",
+        "海外",
+        "其他"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-21T14:53:26.795+08:00",
+      "fetched_at": "2026-12-21T08:48:13+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「TikTok星探」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "2e9b6096abed7b66",
+      "source": "eleduck",
+      "title": "TikTok 星探（兼职）",
+      "url": "https://eleduck.com/posts/OGfqwG",
+      "summary": "我们是上海藏狮信息科技有限公司厦门分公司（工商信息可在企查查/启信宝查询）， 主营TIKTOK Agency业务， 目前正在哈萨克斯坦、白俄罗斯及俄语市场搭建海外团队。 目前我们需要招募数名会俄语（会哈语加分）的做远程兼职经纪人， 协助我们在TIKTOK平台上寻找并对接达人合作伙伴。 【岗位】远程达人对接专员（兼职） 【地点】远程，在家可做 【时间】每天 1–2 小时，学生可根据课表灵活安排 【",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "其它",
+        "海外",
+        "线上兼职"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-21T10:27:01.621+08:00",
+      "fetched_at": "2026-12-21T08:48:13+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「TikTok 星探（兼职）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "8969994d39d7c350",
+      "source": "eleduck",
+      "title": "【志愿者发布】远程工作/ AI内容社媒运营 / 海外社媒运营",
+      "url": "https://eleduck.com/posts/1nfA9w",
+      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "全职远程",
+        "企业直招",
+        "运营"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-21T12:50:44.833+08:00",
+      "fetched_at": "2026-12-21T08:48:13+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【志愿者发布】远程工作/ AI内容社媒运营 / 海外社媒运营」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "73d7520aa17cc86c",
       "source": "v2ex",
       "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
@@ -160,7 +348,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -194,7 +382,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -228,7 +416,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T11:30:24+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -334,7 +522,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -369,7 +557,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -387,6 +575,31 @@
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
+    },
+    {
+      "id": "4b02ba18707ac3d1",
+      "source": "v2ex",
+      "title": "[内推]20261221 渣打银行 广州 & 天津 | 73 个在招岗位",
+      "url": "https://www.v2ex.com/t/1266279",
+      "summary": "广州 31 个 | 天津 42 个 社招，5 年以上经验，硕士以上学历可放宽。Work life balance，年假 15-20 天，每周两到三天居家办公, 五险一金 + 补充商业险。 英文水平要求高，全英面试，硬性要求，部分面试官不一定全英面试，不保证。 简历发我内推, 自行投递不走内推渠道，之前自行投递过的不用再联系我了，节约大家时间（ wechat base64 ）：Um9ybzc0NTY5ODE0MA== 职级：band 数字越小职级越高（4 最高，8 最低），band5 高于 band6 高于 band7，建议根据自身工作履历选择 标 ×N 的是同一职位有多个 HC；截止写区间的，以最晚的那个为准。点击岗位名称可调转对应",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-21T05:24:29+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (ai)"
+      ],
+      "ai_triage": null
     },
     {
       "id": "ca4b9abb3e0b8f34",
@@ -432,39 +645,13 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+5 posted <7d ago",
         "+12 low competition (1 comments)",
         "+25 skill match (typescript, javascript, api, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "bf56faaa817f3828",
-      "source": "remoteok",
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services @ GitLab",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust G",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-18T03:20:06+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (python, ai)"
       ],
       "ai_triage": null
     },
@@ -484,7 +671,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T00:00:08+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -520,31 +707,6 @@
       "ai_triage": null
     },
     {
-      "id": "737582d23bf95abf",
-      "source": "v2ex",
-      "title": "北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。",
-      "url": "https://www.v2ex.com/t/1265522",
-      "summary": "北京做广告、ai 营销的朋友看过来。 有一家拿过结果的，ai 营销平台公司， 年底有 hc，后端开发 Java 广告归因方向；ai 营销方向 agent 研发 tech lead；ai 广告研发技术负责人。 本科以上学历，做过广告业务，归因、增长、ai。需要独立自主实现技术目标。学生思维不可取。 有兴趣的朋友欢迎随时联系。 15201197086 手机微信同号。 每天消息很多，miss 信息勿怪啊，多 call 我几下。 希望加好友后直击主题，我们高效些。",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-17T09:52:24+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
-      "score": 45,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+15 skill match (ai, agent, 微信)"
-      ],
-      "ai_triage": null
-    },
-    {
       "id": "bbe7a85961ba5e49",
       "source": "remoteok",
       "title": "Senior Software Engineer (UI/UX) @ FinStrat Management",
@@ -560,7 +722,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -586,7 +748,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -597,61 +759,27 @@
       "ai_triage": null
     },
     {
-      "id": "a8c6b04e0dea902f",
-      "source": "github_bounty",
-      "title": "[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
-      "summary": "### Why This Matters **Conjecture #219** (`cellular-complexity` · **UNCLAIMED**, priority **`85.28`**, part of **META-04**) asks whether the newly discovered nitrogen-fixing organelle (**the nitroplast**) imports an algal methyltransferase to modify its ribosomal RNA — a flagship endosymbiosis target with public BioPro",
+      "id": "737582d23bf95abf",
+      "source": "v2ex",
+      "title": "北京拿过结果的 ai 营销平台产品公司，技术岗位 hc，ai agent；后端开发；技术负责人。",
+      "url": "https://www.v2ex.com/t/1265522",
+      "summary": "北京做广告、ai 营销的朋友看过来。 有一家拿过结果的，ai 营销平台公司， 年底有 hc，后端开发 Java 广告归因方向；ai 营销方向 agent 研发 tech lead；ai 广告研发技术负责人。 本科以上学历，做过广告业务，归因、增长、ai。需要独立自主实现技术目标。学生思维不可取。 有兴趣的朋友欢迎随时联系。 15201197086 手机微信同号。 每天消息很多，miss 信息勿怪啊，多 call 我几下。 希望加好友后直击主题，我们高效些。",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
-        "github",
-        "bounty",
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "cpu-only"
+        "v2ex",
+        "remote/outsource"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-20T04:59:33Z",
-      "fetched_at": "2026-12-21T01:13:17+00:00",
+      "created_at": "2026-12-17T09:52:24+00:00",
+      "fetched_at": "2026-12-21T01:13:18+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
+        "+5 posted <7d ago",
         "+20 zero comments (early mover)",
-        "+15 skill match (ai, api, dify)",
-        "-15 unverified bounty repo"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "b3eb6f27bc5e4bd2",
-      "source": "eleduck",
-      "title": "芝加哥海外仓在中国招远程客服-4K 起",
-      "url": "https://eleduck.com/posts/z1fLZ5",
-      "summary": "ODW EXPRESS inc 是主要在芝加哥运营海关监管车与监管仓，主要面向国内客户提供美国尾程配套服务。 目前在国内的支持团队已有5人，尚有两个岗位空缺。远程居家办公。 要求具有一定工作经历，能进行基础书面英文沟通，英专优先考虑。全夜班有额外补贴。 白班 ：2000-2400+ 1000-1400 这个岗位属于灵活就业岗位，起薪4K。 联系时请注明在电鸭上看到的招聘，并提供简历，谢谢。同时也",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "企业直招",
-        "其它",
-        "其他",
-        "其他"
-      ],
-      "comments_count": 1,
-      "created_at": "2026-12-21T07:37:54.640+08:00",
-      "fetched_at": "2026-12-21T01:13:20+00:00",
-      "score": 42,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+12 low competition (1 comments)",
-        "+5 skill match (远程)"
+        "+15 skill match (ai, agent, 微信)"
       ],
       "ai_triage": null
     },
@@ -671,7 +799,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T11:20:07+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 42,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -711,6 +839,32 @@
       "ai_triage": null
     },
     {
+      "id": "bf56faaa817f3828",
+      "source": "remoteok",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services @ GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust G",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "programming"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T03:20:06+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "score": 40,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (python, ai)"
+      ],
+      "ai_triage": null
+    },
+    {
       "id": "828c2619435a0150",
       "source": "v2ex",
       "title": "远程办公「客服质检专员」 Crypto 交易所线上工单客服质检",
@@ -725,73 +879,13 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
+      "fetched_at": "2026-12-21T08:48:11+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+5 posted <7d ago",
         "+20 zero comments (early mover)",
         "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "a66dffec6c25121b",
-      "source": "github_bounty",
-      "title": "[Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd genetically encoded amino acid (T1, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/8",
-      "summary": "### Why This Matters **Conjecture #4** (`genetic-codes`) explores one of the boldest questions in the entire Claude Conjectures catalog: a candidate **23rd genetically encoded amino acid**. This **`T1_lit_audit`** micro-task is the fastest entry point (~10 min, CPU-only, works completely offline) for a newcomer's very ",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "github",
-        "bounty",
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "cpu-only"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-20T04:59:36Z",
-      "fetched_at": "2026-12-21T01:13:17+00:00",
-      "score": 40,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, api)",
-        "-15 unverified bounty repo"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "524368ac13bd2b07",
-      "source": "github_bounty",
-      "title": "[Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
-      "summary": "### Why This Matters **Conjecture #252** (`animals-and-humans` · **UNCLAIMED**, priority **`85.28`**, part of **META-10**) proposes that some pangolins and jerboas independently lost the widely conserved **PD-1** immune checkpoint receptor — a striking mammalian immunology puzzle with cached public BioProject data read",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "github",
-        "bounty",
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "cpu-only"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-20T04:59:30Z",
-      "fetched_at": "2026-12-21T01:13:17+00:00",
-      "score": 40,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, api)",
-        "-15 unverified bounty repo"
       ],
       "ai_triage": null
     },
@@ -883,65 +977,6 @@
         "+10 skill match (ai, agent)"
       ],
       "ai_triage": null
-    },
-    {
-      "id": "a74da09e47c82df7",
-      "source": "v2ex",
-      "title": "寻找 AI 模型部署与底层硬件合作方 恒玄 BES2700 / BES2800（或同级 NPU 音频平台）",
-      "url": "https://www.v2ex.com/t/1265385",
-      "summary": "我们在做一个便携式音频硬件模块，目前以有线输出为主，平台倾向选择带无线能力的音频 SoC，后续可能启用无线链路。目前处于方案选型与原型启动阶段，寻找有实际量产或板级经验的合作方（公司方案商或个人资深工程师均可，深圳/远程均可谈）。 核心需求： 主控平台：恒玄 BES2700 / BES2800 系列（或同级带 NPU 的音频 SoC）。 AI 模型部署：需要将 INT8 量化后的语音 AI 模型（可提供 ONNX / PyTorch）编译并运行在 NPU 上。模型对算力和内存有要求，芯片侧需至少 4MB 级别 SRAM（或等效内存）。 底层硬件与音频通路：PCBA 设计打样（小尺寸、带麦克风输入、音频输出、烧录接口），以及 I2S/",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-17T02:57:13+00:00",
-      "fetched_at": "2026-12-20T04:51:51+00:00",
-      "score": 40,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "bde081530904c925",
-      "source": "v2ex",
-      "title": "[南京] SHEIN 内推：算法、 Java 后台、安全、数据/数仓、架构等， 20-90k。12.19 更新",
-      "url": "https://www.v2ex.com/t/1265950",
-      "summary": "更新了一批 SHEIN 当前南京 base 的全量近 42 个技术类岗位和对应薪资（上次发布是 2 个月前）， 整体薪资大致在 20K-90K 。南京是 SHEIN 总部所在地，技术岗 HC 相较其他城市也确实更多一些。 方向覆盖算法、Java 后台、安全、数据/数仓、架构等，适合想看风控、治理、商品、广告、智能客服、搜索等复杂业务场景的技术同学。 岗位结构&薪资速览： 1️⃣ 算法 / AI 方向｜约 54%｜ 25K-90K 词导购、商品平台治理、智能客服、供应链计划、商品采买决策、广告外投、推荐、发券、算法中台、搜索召回等。 其中 用增发券/广告/商品平台治理 方向薪资更高，部分可到 40K-90K。 更看重 机器学习、深度学",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 1,
-      "created_at": "2026-12-19T10:56:22+00:00",
-      "fetched_at": "2026-12-21T01:13:18+00:00",
-      "score": 39,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+12 low competition (1 comments)",
-        "+10 skill match (ai, 微信)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「[南京] SHEIN 内推：算法、 Java 后台、安全、数据/数仓、架构等， 20-90k。12.19 更新」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
     }
   ]
 }
