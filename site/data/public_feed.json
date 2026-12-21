@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-21T08:48:13+00:00"
+    "generated_at": "2026-12-21T19:47:31+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -18,18 +18,18 @@
   "stats": {
     "total_items": 30,
     "high_score_count": 4,
-    "estimated_pool_usd": 325.0,
+    "estimated_pool_usd": 1429.0,
     "source_breakdown": {
-      "eleduck": 8,
+      "eleduck": 10,
       "github_bounty": 5,
-      "v2ex": 10,
-      "remoteok": 7
+      "v2ex": 9,
+      "remoteok": 6
     },
-    "updated_utc": "2026-12-21T08:48:13+00:00",
-    "updated_cst": "2026-12-21 16:48 CST",
-    "last_run_fetched": 60,
+    "updated_utc": "2026-12-21T19:47:31+00:00",
+    "updated_cst": "2026-12-22 03:47 CST",
+    "last_run_fetched": 62,
     "last_run_new": 8,
-    "last_run_triaged": 5
+    "last_run_triaged": 1
   },
   "items": [
     {
@@ -65,44 +65,6 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "474842f00f8771b1",
-      "source": "eleduck",
-      "title": "南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职",
-      "url": "https://eleduck.com/posts/VvfkAV",
-      "summary": "岗位类型：长期项目制、可线下/可远程、优先南京本地（在校生/在职工程师均可） 工作性质：个人技术深度学习项目、非商业产品、无资金/私钥风险 一、工作内容（核心重点） 1. 带教 Dify 完整私有化部署 从零带我完成服务器环境搭建、Docker部署、基础配置、版本管理、服务启停、异常排错。 2. 全程实战 RAG 知识库搭建+精细化调优 文档解析、智能切片策略、向量库配置、混合检索、重排优化、召回",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "线下兼职",
-        "企业直招",
-        "AI工程师",
-        "南京"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-21T13:41:17.678+08:00",
-      "fetched_at": "2026-12-21T08:48:13+00:00",
-      "score": 65,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+20 skill match (ai, dify, 远程, 兼职)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -184,6 +146,44 @@
       }
     },
     {
+      "id": "3a42dcea3c35c0b5",
+      "source": "eleduck",
+      "title": "美国电商公司招聘｜AI运营助理｜8K起｜全职远程｜双休",
+      "url": "https://eleduck.com/posts/kRfr5l",
+      "summary": "关于我们 [链接] 是一家美国电商公司，目前正在推进企业内部 AI 项目。现招聘 1 名 AI Operations Assistant（人工智能运营助理），在 AI Director 的指导下参与 AI 项目和自动化实践。 岗位信息 薪资：人民币 8,000 元/月起，按月计算；具体签约和付款方式面试时沟通。 工作地点：中国境内居家远程办公，双休。 工作时间使用计时软件记录。 欢迎应届毕业生及具",
+      "budget_text": "¥8,000",
+      "budget_usd_est": 1104.0,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "全职远程",
+        "企业直招",
+        "运营",
+        "AI/人工智能"
+      ],
+      "comments_count": 6,
+      "created_at": "2026-12-21T17:01:21.110+08:00",
+      "fetched_at": "2026-12-21T19:47:30+00:00",
+      "score": 60,
+      "score_reasons": [
+        "+35 high explicit budget (¥8,000)",
+        "+20 posted <24h ago",
+        "-10 crowded (6 comments)",
+        "+15 skill match (ai, 远程, 自动化)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 ¥8,000，当前评论 6 条，初筛评分 60/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「美国电商公司招聘｜AI运营助理｜8K起｜全职远程｜双休」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "ba1e55e4da050e74",
       "source": "github_bounty",
       "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
@@ -200,7 +200,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-21T08:48:09+00:00",
+      "fetched_at": "2026-12-21T19:47:25+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -217,6 +217,78 @@
         "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
         "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
         "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "2e9b6096abed7b66",
+      "source": "eleduck",
+      "title": "TikTok 星探（兼职）",
+      "url": "https://eleduck.com/posts/OGfqwG",
+      "summary": "我们是上海藏狮信息科技有限公司厦门分公司（工商信息可在企查查/启信宝查询）， 主营TIKTOK Agency业务， 目前正在哈萨克斯坦、白俄罗斯及俄语市场搭建海外团队。 目前我们需要招募数名会俄语（会哈语加分）的做远程兼职经纪人， 协助我们在TIKTOK平台上寻找并对接达人合作伙伴。 【岗位】远程达人对接专员（兼职） 【地点】远程，在家可做 【时间】每天 1–2 小时，学生可根据课表灵活安排 【",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "其它",
+        "海外",
+        "线上兼职"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-21T10:27:01.621+08:00",
+      "fetched_at": "2026-12-21T19:47:30+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「TikTok 星探（兼职）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "73d7520aa17cc86c",
+      "source": "v2ex",
+      "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
+      "url": "https://www.v2ex.com/t/1265242",
+      "summary": "AI 视频内容工程师（AI 短剧/AIGC） 薪资范围：12-20k 岗位 JD 描述 负责 AI 短剧镜头生成，根据锁定剧本、角色资产、场景设定及分镜要求完成 AI 视频画面制作，保证人物与场景一致性、动作和镜头逻辑基本自然，按审核反馈完成返工，并对合格产出、一次通过率及算力使用效率负责。 一、岗位职责 1、根据剧本、角色资产、场景设定及分镜要求完成 AI 视频镜头生成。 2、控制人物脸型、服饰、发型、场景、道具及整体视觉风格的一致性。 3、处理人物漂移、肢体异常、动作不自然、场景跳变、构图失衡等常见 AI 生成问题。 4、根据镜头审核结果完成修改和重新生成，确保不合格镜头不流入后续剪辑。 5、合理控制生成次数、废片率及算力消耗，",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-16T09:31:26+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, ai, api, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -254,183 +326,6 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「TikTok星探」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "2e9b6096abed7b66",
-      "source": "eleduck",
-      "title": "TikTok 星探（兼职）",
-      "url": "https://eleduck.com/posts/OGfqwG",
-      "summary": "我们是上海藏狮信息科技有限公司厦门分公司（工商信息可在企查查/启信宝查询）， 主营TIKTOK Agency业务， 目前正在哈萨克斯坦、白俄罗斯及俄语市场搭建海外团队。 目前我们需要招募数名会俄语（会哈语加分）的做远程兼职经纪人， 协助我们在TIKTOK平台上寻找并对接达人合作伙伴。 【岗位】远程达人对接专员（兼职） 【地点】远程，在家可做 【时间】每天 1–2 小时，学生可根据课表灵活安排 【",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "企业直招",
-        "其它",
-        "海外",
-        "线上兼职"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-21T10:27:01.621+08:00",
-      "fetched_at": "2026-12-21T08:48:13+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (远程, 兼职)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「TikTok 星探（兼职）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "8969994d39d7c350",
-      "source": "eleduck",
-      "title": "【志愿者发布】远程工作/ AI内容社媒运营 / 海外社媒运营",
-      "url": "https://eleduck.com/posts/1nfA9w",
-      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "企业直招",
-        "运营"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-21T12:50:44.833+08:00",
-      "fetched_at": "2026-12-21T08:48:13+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「【志愿者发布】远程工作/ AI内容社媒运营 / 海外社媒运营」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "73d7520aa17cc86c",
-      "source": "v2ex",
-      "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
-      "url": "https://www.v2ex.com/t/1265242",
-      "summary": "AI 视频内容工程师（AI 短剧/AIGC） 薪资范围：12-20k 岗位 JD 描述 负责 AI 短剧镜头生成，根据锁定剧本、角色资产、场景设定及分镜要求完成 AI 视频画面制作，保证人物与场景一致性、动作和镜头逻辑基本自然，按审核反馈完成返工，并对合格产出、一次通过率及算力使用效率负责。 一、岗位职责 1、根据剧本、角色资产、场景设定及分镜要求完成 AI 视频镜头生成。 2、控制人物脸型、服饰、发型、场景、道具及整体视觉风格的一致性。 3、处理人物漂移、肢体异常、动作不自然、场景跳变、构图失衡等常见 AI 生成问题。 4、根据镜头审核结果完成修改和重新生成，确保不合格镜头不流入后续剪辑。 5、合理控制生成次数、废片率及算力消耗，",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+25 skill match (python, ai, api, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "316405ad46b1de93",
-      "source": "v2ex",
-      "title": "招<远程>高级 Web 前端开发工程师（Nuxt 方向）",
-      "url": "https://www.v2ex.com/t/1264681",
-      "summary": "岗位：高级 Web 前端开发工程师（Nuxt 方向） 薪资：面议 [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端渲染吞吐量及",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-14T14:18:12+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+25 skill match (typescript, javascript, api, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「招<远程>高级 Web 前端开发工程师（Nuxt 方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "6b80370d0a5cd552",
-      "source": "v2ex",
-      "title": "招聘：\r\nAI BD Director\r\n硬件拓展总监（深圳）\r\n高级服务端（Go）\r\n做市系统后端（Go），头部互联网大厂也可\r\n高级安全\r\n链上数据开发\r\nEVM 交易路由\r\nC++低延迟交易系统\r\nC++交易系统专家",
-      "url": "https://www.v2ex.com/t/1266086",
-      "summary": "@AI 硅谷 AI 背景团队，业务模式已跑通，现因业务扩张急招人才。 Position 一：BD Director, Partnerships｜AI 客户合作总监 Job Type: Full-Time ，Remote （中国或美国） Salary：RMB 50-70K/m +回款提成，上不封顶 PS： 1、负责全球优质 AI 公司的商务拓展与创始人关系维护，重点对接 AI 项目创始人及市场、增长负责人，推动产品 Launch 与 X（Twitter）推广合作。 2、开拓全球 AI 客户资源，推动商务洽谈、签约及回款。 3、维护客户长期关系，负责首单合作、复购及持续业务拓展。 4、拓展 VC、孵化器及创始人社群渠道，挖掘优质 AI ",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-20T11:30:24+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「招聘：\r\nAI BD Director\r\n硬件拓展总监（深圳）\r\n高级服务端（Go）\r\n做市系统后端（Go），头部互联网大厂也可\r\n高级安全\r\n链上数据开发\r\nEVM 交易路由\r\nC++低延迟交易系统\r\nC++交易系统专家」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -508,35 +403,67 @@
       }
     },
     {
-      "id": "9a22da5b4c302749",
-      "source": "v2ex",
-      "title": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
-      "url": "https://www.v2ex.com/t/1265829",
-      "summary": "帮朋友发一个内推, 简历直接给面试官 坐标：深圳留仙洞 公司：Momcozy 路特创新 岗位：P5-P6 DBA 岗，onsite 不支持远程 简历发：aXRrY2MyMDE1QG91dGxvb2suY29t 邮箱主题：{姓名}-{Momcozy DBA}-{手机号码} 下面是 JD 内容： ``` # 中高级数据库工程师（DBA） ### 岗位职责 1. 负责 MySQL、MongoDB、PostgreSQL、Redis、Elasticsearch（ES）等数据库的日常运维及稳定性保障。 2. 负责数据库性能优化、慢查询治理、SQL 审核及索引优化。 3. 负责数据库高可用建设、备份恢复、容灾演练及容量规划。 4. 负责数据库迁移",
+      "id": "d5149ebb51a237ac",
+      "source": "eleduck",
+      "title": "找小程序ui设计师",
+      "url": "https://eleduck.com/posts/rdf8E5",
+      "summary": "有交互 demo 小程序 30 个页面的视觉设计，需有地图标记点位、论坛等经验； 希望你是· 有作品集，做过小程序或 App 的完整项目（只做过海报的不合适） · 能出标注和切图 · 能接受“信息密度高”的界面：我们页面里表格多、星级多、数字多，不是那种一张大图配一行字的风格",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
-        "v2ex",
-        "remote/outsource"
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "外包零活",
+        "设计"
       ],
-      "comments_count": 0,
-      "created_at": "2026-12-18T14:43:41+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "comments_count": 2,
+      "created_at": "2026-12-21T23:18:40.653+08:00",
+      "fetched_at": "2026-12-21T19:47:30+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+15 skill match (python, 远程, 自动化)"
+        "+20 posted <24h ago",
+        "+12 low competition (2 comments)",
+        "+15 skill match (外包, 兼职, 小程序)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "474842f00f8771b1",
+      "source": "eleduck",
+      "title": "南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职",
+      "url": "https://eleduck.com/posts/VvfkAV",
+      "summary": "岗位类型：长期项目制、可线下/可远程、优先南京本地（在校生/在职工程师均可） 工作性质：个人技术深度学习项目、非商业产品、无资金/私钥风险 一、工作内容（核心重点） 1. 带教 Dify 完整私有化部署 从零带我完成服务器环境搭建、Docker部署、基础配置、版本管理、服务启停、异常排错。 2. 全程实战 RAG 知识库搭建+精细化调优 文档解析、智能切片策略、向量库配置、混合检索、重排优化、召回",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线下兼职",
+        "企业直招",
+        "AI工程师",
+        "南京"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-21T13:41:17.678+08:00",
+      "fetched_at": "2026-12-21T19:47:30+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+20 skill match (ai, dify, 远程, 兼职)"
       ],
       "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
         "difficulty": "Easy-Medium",
         "estimated_hours": "2-6h",
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "pitch_draft": "你好，看到你发布的「南京本地｜AI实战陪练（Dify私有化+RAG调优）长期兼职」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -557,7 +484,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -591,7 +518,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-21T05:24:29+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -631,11 +558,48 @@
       "ai_triage": null
     },
     {
-      "id": "fc5793a61d851164",
+      "id": "8969994d39d7c350",
+      "source": "eleduck",
+      "title": "【志愿者发布】远程工作/ AI内容社媒运营 / 海外社媒运营",
+      "url": "https://eleduck.com/posts/1nfA9w",
+      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "全职远程",
+        "企业直招",
+        "运营"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-21T12:50:44.833+08:00",
+      "fetched_at": "2026-12-21T19:47:30+00:00",
+      "score": 47,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【志愿者发布】远程工作/ AI内容社媒运营 / 海外社媒运营」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "6b80370d0a5cd552",
       "source": "v2ex",
-      "title": "远程线上办公（岗位长期稳定）\r\n高级 Web 前端开发工程师（Nuxt 方向）\r\n薪资范围 30-50k",
-      "url": "https://www.v2ex.com/t/1264692",
-      "summary": "远程 高级 Web 前端开发工程师（Nuxt 方向） 薪资范围 30-50k [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端",
+      "title": "招聘：\r\nAI BD Director\r\n硬件拓展总监（深圳）\r\n高级服务端（Go）\r\n做市系统后端（Go），头部互联网大厂也可\r\n高级安全\r\n链上数据开发\r\nEVM 交易路由\r\nC++低延迟交易系统\r\nC++交易系统专家",
+      "url": "https://www.v2ex.com/t/1266086",
+      "summary": "@AI 硅谷 AI 背景团队，业务模式已跑通，现因业务扩张急招人才。 Position 一：BD Director, Partnerships｜AI 客户合作总监 Job Type: Full-Time ，Remote （中国或美国） Salary：RMB 50-70K/m +回款提成，上不封顶 PS： 1、负责全球优质 AI 公司的商务拓展与创始人关系维护，重点对接 AI 项目创始人及市场、增长负责人，推动产品 Launch 与 X（Twitter）推广合作。 2、开拓全球 AI 客户资源，推动商务洽谈、签约及回款。 3、维护客户长期关系，负责首单合作、复购及持续业务拓展。 4、拓展 VC、孵化器及创始人社群渠道，挖掘优质 AI ",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
@@ -643,17 +607,26 @@
         "v2ex",
         "remote/outsource"
       ],
-      "comments_count": 1,
-      "created_at": "2026-12-14T15:30:06+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "comments_count": 0,
+      "created_at": "2026-12-20T11:30:24+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+12 low competition (1 comments)",
-        "+25 skill match (typescript, javascript, api, 远程)"
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
       ],
-      "ai_triage": null
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘：\r\nAI BD Director\r\n硬件拓展总监（深圳）\r\n高级服务端（Go）\r\n做市系统后端（Go），头部互联网大厂也可\r\n高级安全\r\n链上数据开发\r\nEVM 交易路由\r\nC++低延迟交易系统\r\nC++交易系统专家」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
     },
     {
       "id": "b40e3f7a876e9508",
@@ -671,7 +644,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T00:00:08+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -707,6 +680,40 @@
       "ai_triage": null
     },
     {
+      "id": "9a22da5b4c302749",
+      "source": "v2ex",
+      "title": "[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
+      "url": "https://www.v2ex.com/t/1265829",
+      "summary": "帮朋友发一个内推, 简历直接给面试官 坐标：深圳留仙洞 公司：Momcozy 路特创新 岗位：P5-P6 DBA 岗，onsite 不支持远程 简历发：aXRrY2MyMDE1QG91dGxvb2suY29t 邮箱主题：{姓名}-{Momcozy DBA}-{手机号码} 下面是 JD 内容： ``` # 中高级数据库工程师（DBA） ### 岗位职责 1. 负责 MySQL、MongoDB、PostgreSQL、Redis、Elasticsearch（ES）等数据库的日常运维及稳定性保障。 2. 负责数据库性能优化、慢查询治理、SQL 审核及索引优化。 3. 负责数据库高可用建设、备份恢复、容灾演练及容量规划。 4. 负责数据库迁移",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-18T14:43:41+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
+      "score": 45,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+15 skill match (python, 远程, 自动化)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「[内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "bbe7a85961ba5e49",
       "source": "remoteok",
       "title": "Senior Software Engineer (UI/UX) @ FinStrat Management",
@@ -722,7 +729,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -748,7 +755,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T05:00:08+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 45,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -784,6 +791,40 @@
       "ai_triage": null
     },
     {
+      "id": "316405ad46b1de93",
+      "source": "v2ex",
+      "title": "招<远程>高级 Web 前端开发工程师（Nuxt 方向）",
+      "url": "https://www.v2ex.com/t/1264681",
+      "summary": "岗位：高级 Web 前端开发工程师（Nuxt 方向） 薪资：面议 [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 1. 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（SSR / SSG / Hybrid 混合渲染）的技术选型与落地。 2. 全链路性能优化：针对首屏加载速度（FCP / LCP）、交互响应（INP）、服务端渲染吞吐量及",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-14T14:18:12+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
+      "score": 42,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "-8 stale (>7d)",
+        "+20 zero comments (early mover)",
+        "+25 skill match (typescript, javascript, api, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招<远程>高级 Web 前端开发工程师（Nuxt 方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "22790563150fc123",
       "source": "remoteok",
       "title": "Azure Cloud Engineer I @ Rackspace",
@@ -799,7 +840,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-19T11:20:07+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 42,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -854,7 +895,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-18T03:20:06+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -879,7 +920,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-17T02:48:16+00:00",
-      "fetched_at": "2026-12-21T08:48:11+00:00",
+      "fetched_at": "2026-12-21T19:47:27+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -890,91 +931,62 @@
       "ai_triage": null
     },
     {
-      "id": "7121efc41d90818c",
+      "id": "63386944de9125c1",
       "source": "github_bounty",
-      "title": "[Bounty · 0.8× Replication] Independently verify #138: RNA-only group I intron in a hypovirus (META-08, 41 BioProjects, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/5",
-      "summary": "### Why This Matters **Conjecture #138** (`mobile-dna` · **UNCLAIMED**, top Opportunity Score **`92.1`**) hypothesizes that a group I intron may persist solely as RNA by reverse-splicing into a hypovirus genome — backed by **41 public BioProjects & 16 SRR runs** and linked to **META-08**. An initial `T3_dnds_phylo` rec",
+      "title": "[radar] SN open bounty 2026-12-21T18:51",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1488",
+      "summary": "New SN OPEN_BOUNTY detected: ``` 1634436 Construction_and_Engineering 2 711 5000 5 4.9 9274 30890 top@Construction_and_Engineering OPEN_BOUNTY,LOW_COMP,SIGNAL,SELF_POST_OPP Show Your Build Weekly #15: Post Your Proof-of-Work 🔨 ⚡️ 1634527 AI 1 114 250000 2 2.2 9274 30890 recent@AI|top@AI|recent@Stacker_Stocks OPEN_BOUNT",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
         "github",
         "bounty",
-        "help wanted",
-        "good first issue",
+        "radar",
+        "sn",
         "bounty",
-        "cpu-only"
+        "relayhop/sn-monetization-runtime"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-20T04:59:27Z",
-      "fetched_at": "2026-12-21T01:13:17+00:00",
+      "created_at": "2026-12-21T18:51:06Z",
+      "fetched_at": "2026-12-21T19:47:25+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
-        "+10 skill match (ai, api)",
+        "+10 skill match (ai, mcp)",
         "-15 unverified bounty repo"
       ],
       "ai_triage": null
     },
     {
-      "id": "ca9f7ec80176513a",
+      "id": "7ecb8e9c4b7d199d",
       "source": "github_bounty",
-      "title": "[Bounty · 0.8× Replication] Independently verify #284: Archaeal TnpB relatives cleaving host tRNAs (META-06, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/4",
-      "summary": "### Why This Matters **Conjecture #284** (`gene-editors` · **UNCLAIMED** by any university lab) proposes that some archaeal relatives of the RNA-guided DNA nuclease TnpB cleave their host's tRNAs instead of DNA — sitting right at the hub of **META-06** (`#284 × #288 × #58 × #230 × #150`). `@liubendou` submitted the ini",
+      "title": "[radar] SN open bounty 2026-12-21T18:14",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1487",
+      "summary": "New SN OPEN_BOUNTY detected: ``` 1634527 AI 1 104 250000 1 1.5 9274 30890 recent@AI|top@AI OPEN_BOUNTY,LOW_COMP,FRESH,SIGNAL MCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena ```",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
         "github",
         "bounty",
-        "help wanted",
-        "good first issue",
+        "radar",
+        "sn",
         "bounty",
-        "cpu-only"
+        "relayhop/sn-monetization-runtime"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-20T04:59:24Z",
-      "fetched_at": "2026-12-21T01:13:17+00:00",
+      "created_at": "2026-12-21T18:14:05Z",
+      "fetched_at": "2026-12-21T19:47:25+00:00",
       "score": 40,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
-        "+10 skill match (ai, api)",
+        "+10 skill match (ai, mcp)",
         "-15 unverified bounty repo"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "df0860a6befdf20d",
-      "source": "remoteok",
-      "title": "Staff Engineer AI Native Commerce @ Reign",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-      "summary": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own terms. We set out to build the \"Shopify o",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "marketing",
-        "ops",
-        "engineer",
-        "ecommerce"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-15T16:00:22+00:00",
-      "fetched_at": "2026-12-20T12:01:53+00:00",
-      "score": 40,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, agent)"
       ],
       "ai_triage": null
     }
