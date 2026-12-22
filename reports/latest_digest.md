@@ -1,6 +1,6 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-23 01:31 CST` (`2026-12-22T17:31:48+00:00`)
+- 更新时间: `2026-12-23 06:59 CST` (`2026-12-22T22:59:08+00:00`)
 - 精选条数: **30** | 高胜率机会(>=60分): **11** | 估值资金池: **$35,934.00**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
@@ -214,23 +214,7 @@ Hi! I've reviewed `Two source-verification examples for the gig index; optional 
 Hi! I've reviewed `[options] Restrict an option to a set of choices ($5 bounty)` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 14. [55分 · Negotiable] Facebook 广告投手招聘！！
-- **来源**: `eleduck` | **评论竞争度**: 0 | **直达链接**: https://eleduck.com/posts/JpfwaJ
-- **AI 摘要**: 来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。
-- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
-- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
-- **执行步骤**:
-```text
-1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
-2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
-3. 先收 30%-50% 定金再交付完整源码与部署文档。
-```
-- **自荐/认领话术**:
-```text
-你好，看到你发布的「Facebook 广告投手招聘！！」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
-```
-
-## 15. [55分 · Negotiable] 招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）
+## 14. [55分 · Negotiable] 招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）
 - **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1265242
 - **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 62/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -244,4 +228,22 @@ Hi! I've reviewed `[options] Restrict an option to a set of choices ($5 bounty)`
 - **自荐/认领话术**:
 ```text
 你好，看到你发布的「招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
+```
+
+## 15. [55分 · Negotiable] 线上远程办公
+中高级-SSC 专员
+- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1266775
+- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。
+- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
+- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
+- **执行步骤**:
+```text
+1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
+2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
+3. 先收 30%-50% 定金再交付完整源码与部署文档。
+```
+- **自荐/认领话术**:
+```text
+你好，看到你发布的「线上远程办公
+中高级-SSC 专员」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```

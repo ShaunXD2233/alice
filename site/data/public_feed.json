@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-22T17:31:48+00:00"
+    "generated_at": "2026-12-22T22:59:08+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -20,16 +20,16 @@
     "high_score_count": 11,
     "estimated_pool_usd": 35934.0,
     "source_breakdown": {
-      "v2ex": 10,
+      "v2ex": 9,
       "eleduck": 10,
       "github_bounty": 8,
-      "remoteok": 2
+      "remoteok": 3
     },
-    "updated_utc": "2026-12-22T17:31:48+00:00",
-    "updated_cst": "2026-12-23 01:31 CST",
-    "last_run_fetched": 64,
-    "last_run_new": 10,
-    "last_run_triaged": 5
+    "updated_utc": "2026-12-22T22:59:08+00:00",
+    "updated_cst": "2026-12-23 06:59 CST",
+    "last_run_fetched": 65,
+    "last_run_new": 2,
+    "last_run_triaged": 1
   },
   "items": [
     {
@@ -47,7 +47,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T09:19:29+00:00",
-      "fetched_at": "2026-12-22T17:31:46+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
       "score": 92,
       "score_reasons": [
         "+35 high explicit budget ($12,000)",
@@ -81,7 +81,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T06:03:47+00:00",
-      "fetched_at": "2026-12-22T17:31:46+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
       "score": 92,
       "score_reasons": [
         "+35 high explicit budget ($8,000)",
@@ -119,7 +119,7 @@
       ],
       "comments_count": 5,
       "created_at": "2026-12-22T17:25:37.183+08:00",
-      "fetched_at": "2026-12-22T17:31:47+00:00",
+      "fetched_at": "2026-12-22T22:59:08+00:00",
       "score": 75,
       "score_reasons": [
         "+35 high explicit budget ($12,000)",
@@ -153,7 +153,7 @@
       ],
       "comments_count": 7,
       "created_at": "2026-12-22T06:41:23+00:00",
-      "fetched_at": "2026-12-22T17:31:46+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
       "score": 70,
       "score_reasons": [
         "+35 high explicit budget ($2,500)",
@@ -454,7 +454,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-22T17:31:43+00:00",
+      "fetched_at": "2026-12-22T22:59:04+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -513,44 +513,6 @@
       }
     },
     {
-      "id": "cb37f3c3baa78d06",
-      "source": "eleduck",
-      "title": "Facebook 广告投手招聘！！",
-      "url": "https://eleduck.com/posts/JpfwaJ",
-      "summary": "岗位概述 招聘 Facebook（Meta）广告投手，远程办公，主要负责孟加拉、柬埔寨、巴西三个市场的广告投放与优化，按月有效消耗和 CPA 考核，薪酬为底薪加阶梯提成。 岗位：Facebook 广告投手（远程） 主投市场：孟加拉、柬埔寨、巴西 工作地点：远程办公 汇报对象：投放负责人 岗位职责 负责孟加拉、柬埔寨、巴西市场的 Facebook 广告账户搭建、投放、优化与放量，把",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "企业直招",
-        "运营",
-        "社交/游戏",
-        "线上兼职"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-22T17:47:11.626+08:00",
-      "fetched_at": "2026-12-22T17:31:47+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (远程, 兼职)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「Facebook 广告投手招聘！！」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "73d7520aa17cc86c",
       "source": "v2ex",
       "title": "招聘<远程>AI 视频内容工程师（AI 短剧/AIGC）",
@@ -565,7 +527,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-16T09:31:26+00:00",
-      "fetched_at": "2026-12-22T17:31:46+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -599,7 +561,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-22T13:52:56+00:00",
-      "fetched_at": "2026-12-22T17:31:46+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -633,7 +595,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-22T10:18:04+00:00",
-      "fetched_at": "2026-12-22T17:31:46+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -648,6 +610,79 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「招聘： \r\nAI BD Director 硬件拓展总监（深圳）高级服务端（Go）做市系统后端（Go），头部互联网大厂也可 高级安全 链上数据开发 EVM 交易路由 C++低延迟交易系统 C++交易系统专家」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "27384bbab3b37420",
+      "source": "remoteok",
+      "title": "Frontend Engineer @ Airalo",
+      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "summary": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, bu",
+      "budget_text": "$72,400-$108,600/yr",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "programming"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-21T17:40:07+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+18 explicit remote salary ($72,400-$108,600/yr)",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 remoteok，预算 $72,400-$108,600/yr，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "3-8h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
+        "pitch_draft": "Hi! Regarding 'Frontend Engineer @ Airalo' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "cb37f3c3baa78d06",
+      "source": "eleduck",
+      "title": "Facebook 广告投手招聘！！",
+      "url": "https://eleduck.com/posts/JpfwaJ",
+      "summary": "岗位概述 招聘 Facebook（Meta）广告投手，远程办公，主要负责孟加拉、柬埔寨、巴西三个市场的广告投放与优化，按月有效消耗和 CPA 考核，薪酬为底薪加阶梯提成。 岗位：Facebook 广告投手（远程） 主投市场：孟加拉、柬埔寨、巴西 工作地点：远程办公 汇报对象：投放负责人 岗位职责 负责孟加拉、柬埔寨、巴西市场的 Facebook 广告账户搭建、投放、优化与放量，把",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "运营",
+        "社交/游戏",
+        "线上兼职"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-22T17:47:11.626+08:00",
+      "fetched_at": "2026-12-22T17:31:47+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「Facebook 广告投手招聘！！」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -741,14 +776,14 @@
         "运营",
         "AI/人工智能"
       ],
-      "comments_count": 13,
+      "comments_count": 14,
       "created_at": "2026-12-21T17:01:21.110+08:00",
-      "fetched_at": "2026-12-22T17:31:47+00:00",
+      "fetched_at": "2026-12-22T22:59:08+00:00",
       "score": 52,
       "score_reasons": [
         "+35 high explicit budget (¥8,000)",
         "+12 posted <72h ago",
-        "-10 crowded (13 comments)",
+        "-10 crowded (14 comments)",
         "+15 skill match (ai, 远程, 自动化)"
       ],
       "ai_triage": {
@@ -815,7 +850,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-22T05:43:59+00:00",
-      "fetched_at": "2026-12-22T17:31:46+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -907,7 +942,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-22T11:22:00.139+08:00",
-      "fetched_at": "2026-12-22T17:31:47+00:00",
+      "fetched_at": "2026-12-22T22:59:08+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -936,7 +971,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-22T18:41:47.350+08:00",
-      "fetched_at": "2026-12-22T17:31:47+00:00",
+      "fetched_at": "2026-12-22T22:59:08+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -962,7 +997,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-20T00:00:08+00:00",
-      "fetched_at": "2026-12-22T17:31:46+00:00",
+      "fetched_at": "2026-12-22T22:59:06+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1034,31 +1069,6 @@
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
-    },
-    {
-      "id": "3dd4452bca3ae847",
-      "source": "v2ex",
-      "title": "[北京五道口] AI 公司求运维 SRE",
-      "url": "https://www.v2ex.com/t/1265254",
-      "summary": "职位描述 1.负责公司阿里云、AWS 等公有云基础设施的日常管理、稳定性保障及持续优化，参与业务系统稳定性建设，通过自动化和工程化手段提升云资源管理效率与系统可靠性。 2.与研发团队协作，深入理解业务架构和核心链路，参与线上故障处理、稳定性治理及技术方案优化，保障业务系统稳定运行。 工作职责 1.负责公有云资源管理、容量规划、运行维护及成本优化，推动云资源规范化和自动化管理。 2.参与业务系统稳定性建设，完善监控告警、故障响应、风险识别及问题闭环机制。 3.使用 Python、Go 或 AI 辅助开发工具，推动日常运维工作的自动化和效率提升。 4.与研发团队协作，参与业务架构分析和技术方案评审，推动系统可靠性及运行效率优化。 职位要",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 2,
-      "created_at": "2026-12-16T10:12:55+00:00",
-      "fetched_at": "2026-12-20T04:51:51+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+12 low competition (2 comments)",
-        "+25 skill match (python, ai, agent, 自动化)"
-      ],
-      "ai_triage": null
     }
   ]
 }
