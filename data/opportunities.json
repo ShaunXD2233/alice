@@ -19,7 +19,7 @@
     "repo_stars": 0,
     "comments_count": 9,
     "created_at": "2026-12-22T17:25:37.183+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 52,
     "score_reasons": [
       "+35 high explicit budget ($12,000)",
@@ -67,14 +67,14 @@
       "AI/人工智能"
     ],
     "repo_stars": 0,
-    "comments_count": 18,
+    "comments_count": 19,
     "created_at": "2026-12-21T17:01:21.110+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 52,
     "score_reasons": [
       "+35 high explicit budget (¥8,000)",
       "+12 posted <72h ago",
-      "-10 crowded (18 comments)",
+      "-10 crowded (19 comments)",
       "+15 skill match (ai, 远程, 自动化)"
     ],
     "ai_triage": {
@@ -87,6 +87,47 @@
       "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
       "provider": "rule-fallback"
     },
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "b4277bbcae5d0013",
+    "source": "eleduck",
+    "title": "【远程/长期】iOS 客户端底层与性能优化工程师",
+    "url": "https://eleduck.com/posts/dDfajD",
+    "summary": "我们是一支长期做 iOS Web 端安全研究与端侧验证的团队，主要做链路安全分析，目前维护 iOS 13–18.7、26.5 以及 27.x 方向的 WebKit 研究链路，现招安全研究方向的同学，远程全职或长期项目合作均可。 负责 iOS 多版本兼容性、稳定性、性能问题定位； 分析 Mach-O、dyldsharedcache、ARM64/ARM64e 的加载和调用问题； 参与浏览器内核 / J",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "其他",
+      "全职远程",
+      "AI工程师",
+      "组队合伙"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-24T05:26:26.859+08:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
+    "score": 47,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": null,
     "raw_meta": {
       "category": {
         "id": 5,
@@ -117,14 +158,14 @@
       "全职远程"
     ],
     "repo_stars": 0,
-    "comments_count": 5,
+    "comments_count": 8,
     "created_at": "2026-12-22T21:53:54.799+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
-    "score": 50,
+    "fetched_at": "2026-12-24T00:14:10+00:00",
+    "score": 35,
     "score_reasons": [
       "+18 verified micro-budget (¥400)",
       "+12 posted <72h ago",
-      "+5 moderate competition (5 comments)",
+      "-10 crowded (8 comments)",
       "+15 skill match (外包, 远程, 脚本)"
     ],
     "ai_triage": {
@@ -137,47 +178,6 @@
       "red_flags": "低风险",
       "provider": "rule-fallback"
     },
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "3625b6201348f1d1",
-    "source": "eleduck",
-    "title": "寻找常驻中国的采购寻源专员",
-    "url": "https://eleduck.com/posts/JpfwG7",
-    "summary": "寻找常驻中国的采购寻源专员 我们会提供 Ozon 或 Wildberries 的商品链接。您的任务是为每款商品在中国找到三家能够供货的生产厂家。我们希望在保证质量的前提下争取更优惠的价格；产品型号、规格参数和套装内容须与链接中的商品一致。请优先在 1688.com 上寻找。如果您方便到当地市场实地找货和核实供应商，请在回复时注明。 以下是三项测试任务。如果您出色地完成其中一项，我们将支付测试报酬，",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线上兼职",
-      "外包零活",
-      "其它",
-      "其他"
-    ],
-    "repo_stars": 0,
-    "comments_count": 5,
-    "created_at": "2026-12-23T17:35:58.355+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
-    "score": 40,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+5 moderate competition (5 comments)",
-      "+10 skill match (外包, 兼职)"
-    ],
-    "ai_triage": null,
     "raw_meta": {
       "category": {
         "id": 5,
@@ -209,7 +209,7 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-22T11:22:00.139+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -250,7 +250,7 @@
     "repo_stars": 0,
     "comments_count": 10,
     "created_at": "2026-12-21T13:41:17.678+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -300,13 +300,54 @@
     "repo_stars": 0,
     "comments_count": 57,
     "created_at": "2026-12-16T12:26:06.600+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 25,
     "score_reasons": [
       "+28 solid budget (¥800)",
       "-8 stale (>7d)",
       "-10 crowded (57 comments)",
       "+15 skill match (远程, 兼职, 插件)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "3625b6201348f1d1",
+    "source": "eleduck",
+    "title": "寻找常驻中国的采购寻源专员",
+    "url": "https://eleduck.com/posts/JpfwG7",
+    "summary": "寻找常驻中国的采购寻源专员 我们会提供 Ozon 或 Wildberries 的商品链接。您的任务是为每款商品在中国找到三家能够供货的生产厂家。我们希望在保证质量的前提下争取更优惠的价格；产品型号、规格参数和套装内容须与链接中的商品一致。请优先在 1688.com 上寻找。如果您方便到当地市场实地找货和核实供应商，请在回复时注明。 以下是三项测试任务。如果您出色地完成其中一项，我们将支付测试报酬，",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "外包零活",
+      "其它",
+      "其他"
+    ],
+    "repo_stars": 0,
+    "comments_count": 6,
+    "created_at": "2026-12-23T17:35:58.355+08:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
+    "score": 25,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "-10 crowded (6 comments)",
+      "+10 skill match (外包, 兼职)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -339,14 +380,14 @@
       "区块链&Web3"
     ],
     "repo_stars": 0,
-    "comments_count": 6,
+    "comments_count": 7,
     "created_at": "2026-12-23T10:20:23.840+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 25,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "-10 crowded (6 comments)",
+      "-10 crowded (7 comments)",
       "+10 skill match (远程, 兼职)"
     ],
     "ai_triage": null,
@@ -380,14 +421,14 @@
       "跨境/出海"
     ],
     "repo_stars": 0,
-    "comments_count": 20,
+    "comments_count": 21,
     "created_at": "2026-12-22T11:49:38.434+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (20 comments)",
+      "-10 crowded (21 comments)",
       "+15 skill match (远程, 兼职, 微信)"
     ],
     "ai_triage": null,
@@ -423,7 +464,7 @@
     "repo_stars": 0,
     "comments_count": 9,
     "created_at": "2026-12-22T18:41:47.350+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -464,7 +505,7 @@
     "repo_stars": 0,
     "comments_count": 12,
     "created_at": "2026-12-22T08:27:06.918+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -505,7 +546,7 @@
     "repo_stars": 0,
     "comments_count": 59,
     "created_at": "2026-12-18T19:39:01.127+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -546,7 +587,7 @@
     "repo_stars": 0,
     "comments_count": 13,
     "created_at": "2026-12-23T13:02:08.585+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -584,56 +625,15 @@
       "AI/人工智能"
     ],
     "repo_stars": 0,
-    "comments_count": 49,
+    "comments_count": 50,
     "created_at": "2026-12-16T03:48:07.540+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "-8 stale (>7d)",
-      "-10 crowded (49 comments)",
+      "-10 crowded (50 comments)",
       "+25 skill match (ai, agent, 外包, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "b3eb6f27bc5e4bd2",
-    "source": "eleduck",
-    "title": "芝加哥海外仓在中国招远程客服-4K 起",
-    "url": "https://eleduck.com/posts/z1fLZ5",
-    "summary": "ODW EXPRESS inc 是主要在芝加哥运营海关监管车与监管仓，主要面向国内客户提供美国尾程配套服务。 目前在国内的支持团队已有5人，尚有两个岗位空缺。远程居家办公。 要求具有一定工作经历，能进行基础书面英文沟通，英专优先考虑。全夜班有额外补贴。 白班 ：2000-2400+ 1000-1400 这个岗位属于灵活就业岗位，起薪4K。 联系时请注明在电鸭上看到的招聘，并提供简历，谢谢。同时也",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "企业直招",
-      "其它",
-      "其他",
-      "其他"
-    ],
-    "repo_stars": 0,
-    "comments_count": 10,
-    "created_at": "2026-12-21T07:37:54.640+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
-    "score": 12,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "-10 crowded (10 comments)",
-      "+5 skill match (远程)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -668,13 +668,54 @@
     "repo_stars": 0,
     "comments_count": 25,
     "created_at": "2026-12-19T14:24:34.793+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 10,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
       "-10 crowded (25 comments)",
       "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "b3eb6f27bc5e4bd2",
+    "source": "eleduck",
+    "title": "芝加哥海外仓在中国招远程客服-4K 起",
+    "url": "https://eleduck.com/posts/z1fLZ5",
+    "summary": "ODW EXPRESS inc 是主要在芝加哥运营海关监管车与监管仓，主要面向国内客户提供美国尾程配套服务。 目前在国内的支持团队已有5人，尚有两个岗位空缺。远程居家办公。 要求具有一定工作经历，能进行基础书面英文沟通，英专优先考虑。全夜班有额外补贴。 白班 ：2000-2400+ 1000-1400 这个岗位属于灵活就业岗位，起薪4K。 联系时请注明在电鸭上看到的招聘，并提供简历，谢谢。同时也",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "企业直招",
+      "其它",
+      "其他",
+      "其他"
+    ],
+    "repo_stars": 0,
+    "comments_count": 10,
+    "created_at": "2026-12-21T07:37:54.640+08:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
+    "score": 5,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "-10 crowded (10 comments)",
+      "+5 skill match (远程)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -709,7 +750,7 @@
     "repo_stars": 0,
     "comments_count": 58,
     "created_at": "2026-12-19T21:03:09.979+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 5,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -750,7 +791,7 @@
     "repo_stars": 0,
     "comments_count": 26,
     "created_at": "2026-12-17T00:32:01.515+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -791,7 +832,7 @@
     "repo_stars": 0,
     "comments_count": 26,
     "created_at": "2026-12-15T22:42:51.943+08:00",
-    "fetched_at": "2026-12-23T19:56:06+00:00",
+    "fetched_at": "2026-12-24T00:14:10+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -828,7 +869,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-22T09:19:29+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 84,
     "score_reasons": [
       "+35 high explicit budget ($12,000)",
@@ -866,7 +907,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-22T06:03:47+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 84,
     "score_reasons": [
       "+35 high explicit budget ($8,000)",
@@ -904,7 +945,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-16T09:31:26+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -942,7 +983,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-14T14:18:12+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -980,7 +1021,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-17T02:48:16+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1009,7 +1050,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-14T15:30:06+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 34,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1038,7 +1079,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-18T07:09:45+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1067,7 +1108,7 @@
     "repo_stars": 0,
     "comments_count": 5,
     "created_at": "2026-12-12T06:56:43+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1096,7 +1137,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-14T08:24:20+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 19,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1125,7 +1166,7 @@
     "repo_stars": 0,
     "comments_count": 3,
     "created_at": "2026-12-15T11:12:24+00:00",
-    "fetched_at": "2026-12-23T19:56:04+00:00",
+    "fetched_at": "2026-12-24T00:14:09+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1155,7 +1196,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-21T17:40:07+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 55,
     "score_reasons": [
       "+18 explicit remote salary ($72,400-$108,600/yr)",
@@ -1193,7 +1234,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-23T11:12:20+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1208,6 +1249,44 @@
       "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
       "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
       "pitch_draft": "你好，看到你发布的「有做 ai 算力方向的朋友看机会不。CTO 机会，有兴趣详聊啊。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "89bd97721bc317ee",
+    "source": "v2ex",
+    "title": "💎 高薪岗位精选 ｜ 32 个在招，全远程办公",
+    "url": "https://www.v2ex.com/t/1267126",
+    "summary": "从当前在招岗位里挑出的高薪段。 🔥 30K 以上 运营副主管（网站运营）｜40–65K 高级算法工程师｜40–60K 高级经营策略｜30–60K 内容生产副总监｜30–50K 视频生成组长｜25–50K 后端工程师（高级 / 资深 Golang · 视频播放方向）｜30–45K DevOps 工程师｜20–42K AI 视频生成｜20–40K 运维工程师（欧洲业务线）｜32–40K 项目引进与合作负责人（孵化中心）｜30–35K ＋ 项目激励 运维工程师（台湾业务线）｜30–35K AI 项目主理人（OPC 超级个体）｜28–33K ＋ 项目激励 ⚡ 20–35K AI 效能工程师（全栈偏后端）｜22–35K 算法工程师（生图生视频 · 人物一致性方向）｜22–35K 算法工程师（TTS 真人语音合成方向）｜22–35K 主编（海外）｜20–35K 高级运营｜20–35K 游戏逆向工程师｜25–35K 中高级运营专员（免费产品）｜10–35K SEO 专员｜10–35K 产品数据分析师｜22–30K 供给增长运营专员｜20–30K 中高级网站运营（SEO / Growth）｜20–30K 高级 Unity 开发工程师｜20–30K AI 全栈开发工程师（产品 / 后端 Go 方向）｜20–30K 海外商务专员｜15–30K 海外流量渠道商务经理（SSP / ADX）｜15–30K AI 视频编导｜15–30K 网站运营主管｜10–30K 中高级产品运营｜10–30K 分镜 / 角色设计 / 场景道具设计｜10–30K 高级 Flutter 开发工程师｜18–28K 🌏 全远程办公 📩 投递:zcgs2149@gmail.com 📎 简历必附，备注意向岗位；算法 / AI 岗附项目链接，内容岗附作品 #招聘 #远程 #高薪 #算法 #运营 #SEO #AIGC",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T23:49:10+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
+    "score": 55,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「💎 高薪岗位精选 ｜ 32 个在招，全远程办公」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
       "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
       "provider": "rule-fallback"
     },
@@ -1231,7 +1310,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-23T02:13:46+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 50,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1260,7 +1339,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T10:18:04+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1298,7 +1377,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T05:43:59+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1327,7 +1406,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-23T03:38:00+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1357,7 +1436,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T01:20:07+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1368,6 +1447,36 @@
     "ai_triage": null,
     "raw_meta": {
       "company": "GitLab"
+    }
+  },
+  {
+    "id": "74f2605240251ee9",
+    "source": "remoteok",
+    "title": "Solutions Engineer Management (India, Bangalore, Remote) @ Broadcom",
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+    "summary": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retention, Onboarding & IC Development Â·Â Â Â Â Â Â Retain & Develop Top Talent: Lead, mentor, and retain high-performing Individual Contributors (ICs), fostering continuous career growth and technical depth across cloud infrastructure and modern application security. Â·Â Â Â Â Â Â Accelerate New-Hire Ramp: Design and execute structured onboarding and technical enablement strategies to reduce the ramp time of newly hired SEs so they reach full productivity faster. Â·Â Â Â Â Â Â Build a World-Class Culture: Apply clear, consistent leadership principles to cultivate a high-performing, accountable, and world-class Tech...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "devops"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-22T23:20:21+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
+    "score": 42,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "Broadcom"
     }
   },
   {
@@ -1387,7 +1496,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-20T00:00:08+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1398,35 +1507,6 @@
     "ai_triage": null,
     "raw_meta": {
       "company": "GitLab"
-    }
-  },
-  {
-    "id": "a9df436f0a6a0d48",
-    "source": "remoteok",
-    "title": "Senior Manager, Software Engineering @ Freenome",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-    "summary": "About this opportunity: As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection. The role reports to the Vice President, Engineering. This role will be a remote role. What youâll do: Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives. Develop the team, building technical capabilities and coaching for high-performance p...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "programming"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-21T00:00:10+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
-    "score": 37,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "company": "Freenome"
     }
   },
   {
@@ -1446,7 +1526,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T15:40:21+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1475,7 +1555,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-19T11:20:07+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1486,6 +1566,35 @@
     "ai_triage": null,
     "raw_meta": {
       "company": "Rackspace"
+    }
+  },
+  {
+    "id": "a9df436f0a6a0d48",
+    "source": "remoteok",
+    "title": "Senior Manager, Software Engineering @ Freenome",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+    "summary": "About this opportunity: As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection. The role reports to the Vice President, Engineering. This role will be a remote role. What youâll do: Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives. Develop the team, building technical capabilities and coaching for high-performance p...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "programming"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-21T00:00:10+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+20 zero comments (early mover)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "Freenome"
     }
   },
   {
@@ -1504,7 +1613,7 @@
     "repo_stars": 0,
     "comments_count": 13,
     "created_at": "2026-12-22T06:47:35+00:00",
-    "fetched_at": "2026-12-23T19:56:03+00:00",
+    "fetched_at": "2026-12-24T00:14:08+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1516,6 +1625,561 @@
     "ai_triage": null,
     "raw_meta": {
       "node": "jobs"
+    }
+  },
+  {
+    "id": "fb00c093c4ef203c",
+    "source": "github_bounty",
+    "title": "Say what \"the order\" means in Troubleshooting",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/19",
+    "summary": "### Problem Two rows in Troubleshooting say \"paste the order again\". The guides never say what \"the order\" is. Who this helps: a new student, and anyone reading in a second language. ### Start small Open troubleshooting.md. The two rows are at the top of the table. ### Acceptance criteria - [ ] Both rows are fixed the same way. - [ ] A crewmate who has never seen the word can tell what to paste. - [ ] The table still looks right in the **Preview** tab. - [ ] Your pull request links to this bounty. ### Where - [troubleshooting.md](https://github.com/riverside-pirates/computer-science/blob/main/guides/troubleshooting.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T23:32:40Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 40,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, bot)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 19,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "7c0c6f3bf4b280e7",
+    "source": "github_bounty",
+    "title": "Add \"fork\" and \"issue\" to the glossary",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/18",
+    "summary": "### Problem Shipyard uses the words fork and issue. The glossary has neither. Who this helps: a student making their first fix in Shipyard. ### Start small Open glossary.md and find Words for the Git Foundations voyage. The entries go A to Z. ### Acceptance criteria - [ ] Both entries sit in A to Z order in that section. - [ ] Each is one or two plain sentences a new student can follow. - [ ] They look like the entries around them: the word in bold, then what it means. - [ ] Your pull request links to this bounty. ### Where - [glossary.md](https://github.com/riverside-pirates/computer-science/blob/main/guides/glossary.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T23:32:39Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 40,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, bot)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 18,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "697d198be94b5e82",
+    "source": "github_bounty",
+    "title": "Add one problem you hit to Troubleshooting",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/22",
+    "summary": "### Problem The Troubleshooting table has ten problems. You have probably hit one that isn't there. Who this helps: the next student who hits the same problem. ### Start small Open troubleshooting.md. Add one row to the table. ### Acceptance criteria - [ ] There is one new row, in the same shape as the others. - [ ] It is a problem you really hit with your codespace, Git, `gh` or classroom50.org. - [ ] The fix is one you tried, and it worked. - [ ] It isn't already in the table. - [ ] No names in it. - [ ] The table still looks right in the **Preview** tab. - [ ] Your pull request links to this bounty. ### Where - [troubleshooting.md](https://github.com/riverside-pirates/computer-science/blob/main/guides/troubleshooting.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T23:32:44Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 22,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "c2c6803465ffe4da",
+    "source": "github_bounty",
+    "title": "Add a \"Spot a mistake?\" line to the guides README",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/21",
+    "summary": "### Problem The guides README doesn't say what to do when a guide is wrong or confusing. Shipyard has a form for exactly that. Who this helps: any student stuck on a guide, and Mr. Byers, who hears about it sooner. ### Start small Open README.md. The line goes below the table of guides. The form is at https://github.com/riverside-pirates/shipyard/issues/new?template=improvement-idea.yml. ### Acceptance criteria - [ ] There is one short line below the table. - [ ] It links to the Shipyard idea form. - [ ] The link works from the **Preview** tab. - [ ] Your pull request links to this bounty. ### Where - [README.md](https://github.com/riverside-pirates/computer-science/blob/main/README.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T23:32:43Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 21,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "04ba2d30a060cbab",
+    "source": "github_bounty",
+    "title": "Add \"scorecard\" to the glossary",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/17",
+    "summary": "### Problem Troubleshooting has a row for \"No scorecard, ✅, or ❌ yet\", but the glossary never says what the scorecard is. Who this helps: a student back from an absence who missed the day it was shown. ### Start small Open glossary.md and find Words for the Git Foundations voyage. The entries go A to Z. ### Acceptance criteria - [ ] The new entry sits in A to Z order in that section. - [ ] It says what the scorecard is and where to find it. - [ ] A crewmate can find their own scorecard using only your entry. - [ ] Your pull request links to this bounty. ### Where - [glossary.md](https://github.com/riverside-pirates/computer-science/blob/main/guides/glossary.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T23:32:37Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 17,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "0e0bc4808ddc775f",
+    "source": "github_bounty",
+    "title": "Use the teacher's full name in the glossary",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/15",
+    "summary": "### Problem The Feedback PR entry in the glossary uses a short form of the teacher's name. His name is Mr. Byers. Who this helps: a student looking up what a Feedback PR is. ### Start small Open glossary.md, click the pencil, and press Ctrl+F to find the entry. ### Acceptance criteria - [ ] The entry says \"Mr. Byers\". - [ ] Nothing else in the glossary changes. - [ ] Your pull request links to this bounty. ### Where - [glossary.md](https://github.com/riverside-pirates/computer-science/blob/main/guides/glossary.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T23:32:35Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 15,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "c851e1de922d6c15",
+    "source": "github_bounty",
+    "title": "Use the teacher's full name in the guides README",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/14",
+    "summary": "### Problem The guides README uses a short form of the teacher's name. His name is Mr. Byers. Who this helps: a new student reading their first page. ### Start small Open README.md and click the pencil. ### Acceptance criteria - [ ] The line says \"Mr. Byers\". - [ ] Nothing else on the page changes. - [ ] Your pull request links to this bounty. ### Where - [README.md](https://github.com/riverside-pirates/computer-science/blob/main/README.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T23:09:19Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 14,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "77f4433228d89dcc",
+    "source": "github_bounty",
+    "title": "[BOUNTY] Suggestion #1406",
+    "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1485",
+    "summary": "### About the Bounty ## Original issue text: **Suggestion:** Add randomly generated serial numbers to firearms for RP enhancement. It should be viewable upon inspecting a firearm like the weapon manufacturer brand that's stamped onto it. They could be used by the warden to keep track of the armory's inventory with more detail or they could be used by anybody on the station to memorize which specific gun belongs to who. I believe an addition like this would add a bit more realism to the world and also open the door to more ways to collect evidence regarding crimes, I think it would be a nice touch of additional flavor. **Reason:** [BOUNTY] Including other features mentioned in the replies such as filing serial numbers off and certain organizations such as pirates having no serial number/them filed off is desired. Otherwise - go nuts with this **Results:** 19x 2x ### Suggestion Referenc...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "bounty",
+      "SPLURT-Station/S.P.L.U.R.T-tg"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T21:43:27Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "number": 1485,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "92a30609f6c1def8",
+    "source": "github_bounty",
+    "title": "Make each Python Tutor link say which day it is",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/20",
+    "summary": "### Problem Blocks to Python has three links that all read \"Open the example in Python Tutor\". A screen reader lists links by their text, so all three sound the same. Who this helps: a student using a screen reader, and anyone skimming for one day's example. ### Start small Open blocks-to-python.md. There is one link each under Day 1, Day 2 and Day 3. ### Acceptance criteria - [ ] Each link's text names its day. - [ ] The three link addresses are unchanged. - [ ] Each link still opens Python Tutor from the **Preview** tab. - [ ] Your pull request links to this bounty. ### Where - [blocks-to-python.md](https://github.com/riverside-pirates/computer-science/blob/main/guides/blocks-to-python.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-23T23:32:41Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 32,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+12 low competition (1 comments)",
+      "+10 skill match (python, ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 20,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "7e133b9f50e4b901",
+    "source": "github_bounty",
+    "title": "Add \"tuple\" to the glossary",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/16",
+    "summary": "### Problem Blocks to Python (Day 2) says (new_x, new_y) is a tuple, but the glossary has no entry for it. Who this helps: a student who meets the word on Day 2 and presses Ctrl+F. ### Start small Open glossary.md and find Python words. The entries go A to Z. ### Acceptance criteria - [ ] The new entry sits in A to Z order under **Python words**. - [ ] It is one or two plain sentences. - [ ] It has one short example. - [ ] It looks like the entries around it: the word in bold, then what it means. - [ ] Your pull request links to this bounty. ### Where - [glossary.md](https://github.com/riverside-pirates/computer-science/blob/main/guides/glossary.md) ### Which project? computer-science",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-23T23:32:36Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 32,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+12 low competition (1 comments)",
+      "+10 skill match (python, ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 16,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "e99e835dc1da6fba",
+    "source": "github_bounty",
+    "title": "List the skills guides in the Shipyard README",
+    "url": "https://github.com/riverside-pirates/shipyard/issues/23",
+    "summary": "### Problem Shipyard has four how-to guides in the skills/ folder, but the README doesn't list them, so nobody finds them. Who this helps: a student who wants to know how to debug, review or break a problem down. ### Start small Open README.md. The guides are in skills/. ### Acceptance criteria - [ ] The README has a short section that links all four guides. - [ ] Each link has one line saying when to use that guide. - [ ] All four links work from the **Preview** tab. - [ ] Your pull request links to this bounty. ### Where - [README.md](https://github.com/riverside-pirates/shipyard/blob/main/README.md) - [skills/](https://github.com/riverside-pirates/shipyard/tree/main/skills) ### Which project? shipyard",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "easy",
+      "docs",
+      "available",
+      "bounty",
+      "riverside-pirates/shipyard"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-23T23:32:45Z",
+    "fetched_at": "2026-12-24T00:14:07+00:00",
+    "score": 27,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+12 low competition (1 comments)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "riverside-pirates/shipyard",
+      "number": 23,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "ba1e55e4da050e74",
+    "source": "github_bounty",
+    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
+    "url": "https://github.com/agenticgigs/skills/issues/12",
+    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
+    "budget_text": "$250",
+    "budget_usd_est": 250.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "verified-escrow",
+      "agenticgigs/skills"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-11-29T09:43:57Z",
+    "fetched_at": "2026-12-24T00:14:06+00:00",
+    "score": 57,
+    "score_reasons": [
+      "+28 solid budget ($250)",
+      "-8 stale (>7d)",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, agent)",
+      "+15 verified escrow (Algora/Polar/Opire)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
+      "difficulty": "Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "repo": "agenticgigs/skills",
+      "number": 12,
+      "verified_escrow": true
+    }
+  },
+  {
+    "id": "fd13791355cd684b",
+    "source": "github_bounty",
+    "title": "[Micro-Task · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
+    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
+    "summary": "### Why This Matters **Conjecture #219** (`cellular-complexity` · **UNCLAIMED**, priority **`85.28`**, part of **META-04**) asks whether the newly discovered nitrogen-fixing organelle (**the nitroplast**) imports an algal methyltransferase to modify its ribosomal RNA — a flagship endosymbiosis target with public BioProject metadata ready to audit. Be the **first contributor (`1.0×` = `15 pts`)** to submit a verified `T3_dnds_phylo` receipt! - **Task ID**: `conj_219__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_219__T3_dnds_phylo - **Star Map View**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=map&conj=219 ### Quick Start ([Open in Codespaces](https://codespaces.new/LBD-Literature-Based-Discovery/conjecture-lab)) ```...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "help wanted",
+      "good first issue",
+      "micro-task",
+      "cpu-only",
+      "LBD-Literature-Based-Discovery/conjecture-lab"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-20T04:59:33Z",
+    "fetched_at": "2026-12-24T00:14:06+00:00",
+    "score": 22,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (1 comments)",
+      "+15 skill match (ai, api, dify)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 7,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "0c607f3583c6d662",
+    "source": "github_bounty",
+    "title": "[Micro-Task · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
+    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
+    "summary": "### Why This Matters **Conjecture #252** (`animals-and-humans` · **UNCLAIMED**, priority **`85.28`**, part of **META-10**) proposes that some pangolins and jerboas independently lost the widely conserved **PD-1** immune checkpoint receptor — a striking mammalian immunology puzzle with cached public BioProject data ready for immediate offline/CPU auditing. Be the **first contributor (`1.0×` = `15 pts`)** to submit a verified `T3_dnds_phylo` receipt! - **Task ID**: `conj_252__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_252__T3_dnds_phylo - **Star Map View**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=map&conj=252 ### Quick Start ([Open in Codespaces](https://codespaces.new/LBD-Literature-Based-Discovery/conjecture-l...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "help wanted",
+      "good first issue",
+      "micro-task",
+      "cpu-only",
+      "LBD-Literature-Based-Discovery/conjecture-lab"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-20T04:59:30Z",
+    "fetched_at": "2026-12-24T00:14:06+00:00",
+    "score": 17,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, api)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 6,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "f8603b6d2e3965f3",
+    "source": "github_bounty",
+    "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ejemplo en Algora: hoy no sirve como ingreso",
+    "url": "https://github.com/kaelen-phoenix/zero/issues/242",
+    "summary": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción. ## Qué encontró La idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré: 1) Cómo funciona Algora: quien publica la recompensa paga solo cuando el PR se integra según sus criterios de aceptación. El contribuyente recibe el 100 % por Stripe Connect en 1 a 3 días hábiles. La comisión la paga la organización por encima del monto; según la página, figura un 9 %, un 11 % o un 19 % en el plan gratuito, así que hay que confirmarla. Algora incluye a Argentina en su lista de países de pago, y en marzo de 2026 Stripe sumó cuentas bancarias argentinas a Global Payouts. Técnicamente se podría cobrar desde acá. 2) El mercado se está cerrando para los agentes: - ESLint terminó en noviembre de 2026 su programa pago de co...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "zero:investigacion",
+      "kaelen-phoenix/zero"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-11-21T04:38:31Z",
+    "fetched_at": "2026-12-24T00:14:06+00:00",
+    "score": 7,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "+20 zero comments (early mover)",
+      "+5 skill match (agent)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "kaelen-phoenix/zero",
+      "number": 242,
+      "verified_escrow": false
     }
   },
   {
@@ -2028,157 +2692,6 @@
     "raw_meta": {
       "repo": "opencodeiiita/PuppetMon",
       "number": 161,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "ba1e55e4da050e74",
-    "source": "github_bounty",
-    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
-    "url": "https://github.com/agenticgigs/skills/issues/12",
-    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
-    "budget_text": "$250",
-    "budget_usd_est": 250.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "verified-escrow",
-      "agenticgigs/skills"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-11-29T09:43:57Z",
-    "fetched_at": "2026-12-23T19:56:01+00:00",
-    "score": 57,
-    "score_reasons": [
-      "+28 solid budget ($250)",
-      "-8 stale (>7d)",
-      "+12 low competition (1 comments)",
-      "+10 skill match (ai, agent)",
-      "+15 verified escrow (Algora/Polar/Opire)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
-      "difficulty": "Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "repo": "agenticgigs/skills",
-      "number": 12,
-      "verified_escrow": true
-    }
-  },
-  {
-    "id": "fd13791355cd684b",
-    "source": "github_bounty",
-    "title": "[Micro-Task · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
-    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
-    "summary": "### Why This Matters **Conjecture #219** (`cellular-complexity` · **UNCLAIMED**, priority **`85.28`**, part of **META-04**) asks whether the newly discovered nitrogen-fixing organelle (**the nitroplast**) imports an algal methyltransferase to modify its ribosomal RNA — a flagship endosymbiosis target with public BioProject metadata ready to audit. Be the **first contributor (`1.0×` = `15 pts`)** to submit a verified `T3_dnds_phylo` receipt! - **Task ID**: `conj_219__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_219__T3_dnds_phylo - **Star Map View**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=map&conj=219 ### Quick Start ([Open in Codespaces](https://codespaces.new/LBD-Literature-Based-Discovery/conjecture-lab)) ```...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "help wanted",
-      "good first issue",
-      "micro-task",
-      "cpu-only",
-      "LBD-Literature-Based-Discovery/conjecture-lab"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-20T04:59:33Z",
-    "fetched_at": "2026-12-23T19:56:01+00:00",
-    "score": 22,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (1 comments)",
-      "+15 skill match (ai, api, dify)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 7,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "0c607f3583c6d662",
-    "source": "github_bounty",
-    "title": "[Micro-Task · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
-    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
-    "summary": "### Why This Matters **Conjecture #252** (`animals-and-humans` · **UNCLAIMED**, priority **`85.28`**, part of **META-10**) proposes that some pangolins and jerboas independently lost the widely conserved **PD-1** immune checkpoint receptor — a striking mammalian immunology puzzle with cached public BioProject data ready for immediate offline/CPU auditing. Be the **first contributor (`1.0×` = `15 pts`)** to submit a verified `T3_dnds_phylo` receipt! - **Task ID**: `conj_252__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_252__T3_dnds_phylo - **Star Map View**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=map&conj=252 ### Quick Start ([Open in Codespaces](https://codespaces.new/LBD-Literature-Based-Discovery/conjecture-l...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "help wanted",
-      "good first issue",
-      "micro-task",
-      "cpu-only",
-      "LBD-Literature-Based-Discovery/conjecture-lab"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-20T04:59:30Z",
-    "fetched_at": "2026-12-23T19:56:01+00:00",
-    "score": 17,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (1 comments)",
-      "+10 skill match (ai, api)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 6,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "f8603b6d2e3965f3",
-    "source": "github_bounty",
-    "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ejemplo en Algora: hoy no sirve como ingreso",
-    "url": "https://github.com/kaelen-phoenix/zero/issues/242",
-    "summary": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción. ## Qué encontró La idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré: 1) Cómo funciona Algora: quien publica la recompensa paga solo cuando el PR se integra según sus criterios de aceptación. El contribuyente recibe el 100 % por Stripe Connect en 1 a 3 días hábiles. La comisión la paga la organización por encima del monto; según la página, figura un 9 %, un 11 % o un 19 % en el plan gratuito, así que hay que confirmarla. Algora incluye a Argentina en su lista de países de pago, y en marzo de 2026 Stripe sumó cuentas bancarias argentinas a Global Payouts. Técnicamente se podría cobrar desde acá. 2) El mercado se está cerrando para los agentes: - ESLint terminó en noviembre de 2026 su programa pago de co...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "zero:investigacion",
-      "kaelen-phoenix/zero"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-11-21T04:38:31Z",
-    "fetched_at": "2026-12-23T19:56:01+00:00",
-    "score": 7,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "+20 zero comments (early mover)",
-      "+5 skill match (agent)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "kaelen-phoenix/zero",
-      "number": 242,
       "verified_escrow": false
     }
   },
