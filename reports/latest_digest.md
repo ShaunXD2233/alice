@@ -1,6 +1,6 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-24 21:43 CST` (`2026-12-24T13:43:33+00:00`)
+- 更新时间: `2026-12-25 03:56 CST` (`2026-12-24T19:56:42+00:00`)
 - 精选条数: **30** | 高胜率机会(>=60分): **14** | 估值资金池: **$36,018.50**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
@@ -70,23 +70,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pr
 你好，看到你发布的「欧美 Web 全栈工程师 - 人需要在杭州」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 5. [70分 · Negotiable] 撸了一个极简码农远程工作聚合站—绿魔脚
-- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1267336
-- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。
-- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
-- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
-- **执行步骤**:
-```text
-1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
-2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
-3. 先收 30%-50% 定金再交付完整源码与部署文档。
-```
-- **自荐/认领话术**:
-```text
-你好，看到你发布的「撸了一个极简码农远程工作聚合站—绿魔脚」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
-```
-
-## 6. [70分 · Negotiable] [options] Accept unique prefixes of long option names
+## 5. [70分 · Negotiable] [options] Accept unique prefixes of long option names
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/dmarzzz/bounty-flagstem/issues/7
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 70/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -102,7 +86,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pr
 Hi! I've reviewed `[options] Accept unique prefixes of long option names` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 7. [70分 · Negotiable] [options] Convert option values with `type`
+## 6. [70分 · Negotiable] [options] Convert option values with `type`
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/dmarzzz/bounty-flagstem/issues/4
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 70/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -118,8 +102,8 @@ Hi! I've reviewed `[options] Accept unique prefixes of long option names` and re
 Hi! I've reviewed `[options] Convert option values with `type`` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 8. [65分 · ¥250] 【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑
-- **来源**: `eleduck` | **评论竞争度**: 1 | **直达链接**: https://eleduck.com/posts/BafvRD
+## 7. [65分 · ¥250] 【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑
+- **来源**: `eleduck` | **评论竞争度**: 2 | **直达链接**: https://eleduck.com/posts/BafvRD
 - **AI 摘要**: 来自 eleduck，预算 ¥250，当前评论 1 条，初筛评分 65/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
 - **风险提示**: 低风险
@@ -134,7 +118,7 @@ Hi! I've reviewed `[options] Convert option values with `type`` and reproduced t
 你好，看到你发布的「【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 9. [65分 · Negotiable] 高级前端开发工程师（PWA / Web 播放器方向）
+## 8. [65分 · Negotiable] 高级前端开发工程师（PWA / Web 播放器方向）
 - **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1267357
 - **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -150,7 +134,7 @@ Hi! I've reviewed `[options] Convert option values with `type`` and reproduced t
 你好，看到你发布的「高级前端开发工程师（PWA / Web 播放器方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 10. [65分 · Negotiable] [options] Suggest the closest option for a mistyped name
+## 9. [65分 · Negotiable] [options] Suggest the closest option for a mistyped name
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/dmarzzz/bounty-flagstem/issues/8
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -166,7 +150,7 @@ Hi! I've reviewed `[options] Convert option values with `type`` and reproduced t
 Hi! I've reviewed `[options] Suggest the closest option for a mistyped name` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 11. [65分 · Negotiable] [options] Read option defaults from environment variables
+## 10. [65分 · Negotiable] [options] Read option defaults from environment variables
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/dmarzzz/bounty-flagstem/issues/6
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -182,7 +166,7 @@ Hi! I've reviewed `[options] Suggest the closest option for a mistyped name` and
 Hi! I've reviewed `[options] Read option defaults from environment variables` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 12. [65分 · Negotiable] 【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议
+## 11. [65分 · Negotiable] 【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议
 - **来源**: `eleduck` | **评论竞争度**: 0 | **直达链接**: https://eleduck.com/posts/gYf3d3
 - **AI 摘要**: 来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -198,7 +182,7 @@ Hi! I've reviewed `[options] Read option defaults from environment variables` an
 你好，看到你发布的「【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 13. [65分 · Negotiable] Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)
+## 12. [65分 · Negotiable] Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/rafarfafara/nexus-1/issues/18
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -212,6 +196,22 @@ Hi! I've reviewed `[options] Read option defaults from environment variables` an
 - **自荐/认领话术**:
 ```text
 Hi! I've reviewed `Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
+```
+
+## 13. [62分 · Negotiable] 撸了一个极简码农远程工作聚合站—绿魔脚
+- **来源**: `v2ex` | **评论竞争度**: 1 | **直达链接**: https://www.v2ex.com/t/1267336
+- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。
+- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
+- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
+- **执行步骤**:
+```text
+1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
+2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
+3. 先收 30%-50% 定金再交付完整源码与部署文档。
+```
+- **自荐/认领话术**:
+```text
+你好，看到你发布的「撸了一个极简码农远程工作聚合站—绿魔脚」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
 ## 14. [62分 · Negotiable] Community challenge (free): make RunuX faster and better tested
