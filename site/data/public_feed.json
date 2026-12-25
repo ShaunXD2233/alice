@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-25T00:08:55+00:00"
+    "generated_at": "2026-12-25T05:51:52+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -18,17 +18,17 @@
   "stats": {
     "total_items": 30,
     "high_score_count": 14,
-    "estimated_pool_usd": 36218.5,
+    "estimated_pool_usd": 36116.47,
     "source_breakdown": {
       "github_bounty": 9,
-      "eleduck": 10,
-      "v2ex": 11
+      "v2ex": 11,
+      "eleduck": 10
     },
-    "updated_utc": "2026-12-25T00:08:55+00:00",
-    "updated_cst": "2026-12-25 08:08 CST",
-    "last_run_fetched": 59,
-    "last_run_new": 3,
-    "last_run_triaged": 1
+    "updated_utc": "2026-12-25T05:51:52+00:00",
+    "updated_cst": "2026-12-25 13:51 CST",
+    "last_run_fetched": 60,
+    "last_run_new": 11,
+    "last_run_triaged": 2
   },
   "items": [
     {
@@ -71,44 +71,6 @@
       }
     },
     {
-      "id": "c1285cdde336ce35",
-      "source": "eleduck",
-      "title": "远程民宿客服",
-      "url": "https://eleduck.com/posts/pqfyYk",
-      "summary": "远程兼职招聘｜Airbnb英文客服｜居家办公 岗位名称：Airbnb Remote Customer Support 工作地点： 中国大陆，居家办公 薪资预算： $200–300/月，具体根据工作安排及能力协商。 工作时间： 美国洛杉矶时间下午4:00至晚上12:00。 对应北京时间夏令时早上7:00至下午3:00，冬令时早上8:00至下午4:00。 工作内容 负责 Airbnb 平台客人消息回复",
-      "budget_text": "$200",
-      "budget_usd_est": 200.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "外包零活",
-        "运营",
-        "海外"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-25T06:12:33.617+08:00",
-      "fetched_at": "2026-12-25T00:08:54+00:00",
-      "score": 88,
-      "score_reasons": [
-        "+28 solid budget ($200)",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+20 skill match (ai, 外包, 远程, 兼职)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 $200，当前评论 0 条，初筛评分 88/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「远程民宿客服」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "b4dd123112edae39",
       "source": "v2ex",
       "title": "[远程] 海外 Web3 团队招技术负责人 / 高级后端工程师，5000-12000 USD/月，英文面试",
@@ -123,7 +85,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T09:19:29+00:00",
-      "fetched_at": "2026-12-25T00:08:52+00:00",
+      "fetched_at": "2026-12-25T05:51:49+00:00",
       "score": 84,
       "score_reasons": [
         "+35 high explicit budget ($12,000)",
@@ -157,7 +119,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T06:03:47+00:00",
-      "fetched_at": "2026-12-25T00:08:52+00:00",
+      "fetched_at": "2026-12-25T05:51:49+00:00",
       "score": 84,
       "score_reasons": [
         "+35 high explicit budget ($8,000)",
@@ -172,6 +134,44 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「[远程] 海外 Web3 团队招高级全栈 / 智能合约工程师，5000-8000 USD/月，英文面试」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "c1285cdde336ce35",
+      "source": "eleduck",
+      "title": "远程民宿客服",
+      "url": "https://eleduck.com/posts/pqfyYk",
+      "summary": "远程兼职招聘｜Airbnb英文客服｜居家办公 岗位名称：Airbnb Remote Customer Support 工作地点： 中国大陆，居家办公 薪资预算： $200–300/月，具体根据工作安排及能力协商。 工作时间： 美国洛杉矶时间下午4:00至晚上12:00。 对应北京时间夏令时早上7:00至下午3:00，冬令时早上8:00至下午4:00。 工作内容 负责 Airbnb 平台客人消息回复",
+      "budget_text": "$200",
+      "budget_usd_est": 200.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "全职远程",
+        "外包零活",
+        "运营",
+        "海外"
+      ],
+      "comments_count": 4,
+      "created_at": "2026-12-25T06:12:33.617+08:00",
+      "fetched_at": "2026-12-25T05:51:52+00:00",
+      "score": 73,
+      "score_reasons": [
+        "+28 solid budget ($200)",
+        "+20 posted <24h ago",
+        "+5 moderate competition (4 comments)",
+        "+20 skill match (ai, 外包, 远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 $200，当前评论 0 条，初筛评分 88/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「远程民宿客服」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "低风险",
         "provider": "rule-fallback"
       }
@@ -301,7 +301,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T10:08:31+00:00",
-      "fetched_at": "2026-12-25T00:08:52+00:00",
+      "fetched_at": "2026-12-25T05:51:49+00:00",
       "score": 65,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -434,40 +434,41 @@
       }
     },
     {
-      "id": "48f7edc096507b1b",
+      "id": "5a2d4c06148cb5e9",
       "source": "github_bounty",
-      "title": "Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)",
-      "url": "https://github.com/rafarfafara/nexus-1/issues/18",
-      "summary": "**Status: OPEN ? recognition bounty (no cash payment).** See [`BOUNTY.md`](https://github.com/rafarfafara/nexus-1/blob/main/BOUNTY.md) for full rules and tiers. We invite the external audit community ? including Murat Aslan and Hacker News readers ? to try to break NEXUS-CausalBench v2, the v3 exact-SCM prototype and t",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
+      "title": "🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/144",
+      "summary": "🤖 **Bounty Encontrado en Web3** - **Título:** [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with \"invali - **Monto:** $7 - **Plataforma:** Web3 - **Enlace:** [https://github.com/digitopia376-sketch/bounty-board/issues/115](https://github.com/digitop",
+      "budget_text": "$7.47",
+      "budget_usd_est": 7.47,
       "currency": "USD",
       "tags": [
         "github",
         "bounty",
         "verified-escrow",
         "bounty",
-        "rafarfafara/nexus-1"
+        "web3",
+        "alfrexo95/bounty-bot"
       ],
-      "comments_count": 0,
-      "created_at": "2026-12-19T23:18:11Z",
-      "fetched_at": "2026-12-20T21:30:00+00:00",
-      "score": 65,
+      "comments_count": 1,
+      "created_at": "2026-12-25T00:58:23Z",
+      "fetched_at": "2026-12-25T05:51:44+00:00",
+      "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)",
+        "+12 low competition (1 comments)",
+        "+10 skill match (ai, bot)",
         "+15 verified escrow (Algora/Polar/Opire)"
       ],
       "ai_triage": {
-        "summary_zh": "来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
+        "summary_zh": "来自 github_bounty，预算 $7.47，当前评论 1 条，初筛评分 62/100。",
         "difficulty": "Easy",
         "estimated_hours": "1-3h",
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-        "pitch_draft": "Hi! I've reviewed `Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "pitch_draft": "Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
         "provider": "rule-fallback"
       }
     },
@@ -484,14 +485,14 @@
         "v2ex",
         "remote/outsource"
       ],
-      "comments_count": 1,
+      "comments_count": 2,
       "created_at": "2026-12-24T09:16:09+00:00",
-      "fetched_at": "2026-12-25T00:08:52+00:00",
+      "fetched_at": "2026-12-25T05:51:49+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
-        "+12 low competition (1 comments)",
+        "+12 low competition (2 comments)",
         "+25 skill match (python, ai, agent, 远程)"
       ],
       "ai_triage": {
@@ -544,44 +545,6 @@
       }
     },
     {
-      "id": "ee063d9e4579fc7f",
-      "source": "eleduck",
-      "title": "【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑",
-      "url": "https://eleduck.com/posts/BafvRD",
-      "summary": "关于我们 我们是一家非洲地接社，业务涵盖坦桑尼亚、肯尼亚及其他非洲目的地。我们希望招募1位能独立创作内容的伙伴，面向中国游客制作小红书、视频号等平台的原创短视频。 合作内容 公司提供部分非洲实拍素材及产品资料，创作者需根据选题自主搜集、筛选并补充真实且具有合法使用授权的网络素材，完成视频剪辑，无需外出拍摄。 独立完成选题、脚本、素材筛选、剪辑、字幕、封面及成片交付；每条约30–60秒。 题材包括旅",
-      "budget_text": "¥250",
-      "budget_usd_est": 34.5,
-      "currency": "CNY",
-      "tags": [
-        "eleduck",
-        "remote",
-        "线上兼职",
-        "企业直招",
-        "运营",
-        "海外"
-      ],
-      "comments_count": 3,
-      "created_at": "2026-12-24T17:14:18.381+08:00",
-      "fetched_at": "2026-12-25T00:08:54+00:00",
-      "score": 58,
-      "score_reasons": [
-        "+18 verified micro-budget (¥250)",
-        "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
-        "+15 skill match (远程, 兼职, 脚本)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 ¥250，当前评论 1 条，初筛评分 65/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "ba1e55e4da050e74",
       "source": "github_bounty",
       "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
@@ -598,7 +561,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-25T00:08:49+00:00",
+      "fetched_at": "2026-12-25T05:51:43+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -657,40 +620,6 @@
       }
     },
     {
-      "id": "c0c97046344f0544",
-      "source": "v2ex",
-      "title": "高级 Flutter 开发工程师， Android 开发工程师",
-      "url": "https://www.v2ex.com/t/1267165",
-      "summary": "远程高级 Android 开发工程师（音视频 / 播放器方向） 薪资范围：30-40K ———— 岗位职责 1 负责视频播放类 App 的 Android 端架构设计、功能开发及迭代维护。 2 负责播放器的技术选型、架构设计及长期演进，基于 ExoPlayer/Media3、IJKPlayer 等方案完成封装与二次开发，覆盖点播、直播、多清晰度及码率自适应、倍速、字幕、弹幕、画中画、后台播放、锁屏控制、投屏、下载及离线缓存等能力。 3 负责短视频场景的播放体验优化，包括上下滑动秒开、预加载、播放器复用、边下边播，提升首帧速度、播放流畅度及稳定性。 4 负责建立首帧时间、卡顿率、播放失败率、拖动响应时间等播放质量指标的监控和上报体系，",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-24T02:15:12+00:00",
-      "fetched_at": "2026-12-25T00:08:52+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (远程, 插件)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「高级 Flutter 开发工程师， Android 开发工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "fbab081769c7eac1",
       "source": "v2ex",
       "title": "上海，招有经验的爬虫工程师，薪资 OPEN",
@@ -705,7 +634,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T10:13:02+00:00",
-      "fetched_at": "2026-12-25T00:08:52+00:00",
+      "fetched_at": "2026-12-25T05:51:49+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -739,7 +668,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T13:48:02+00:00",
-      "fetched_at": "2026-12-25T00:08:52+00:00",
+      "fetched_at": "2026-12-25T05:51:49+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -754,6 +683,40 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「线上岗位，技术大佬看过来\r\n后端工程师（高级/资深 Golang 开发工程师-视频播放方向）\r\n薪资范围 30-45k · 远程\r\n高级算法工程师 40-60k · 远程」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "46d4e82bbb311dca",
+      "source": "v2ex",
+      "title": "AI 短剧工作感兴趣的看这里（全远程办公）\r\nAI 短剧制作/AI 短剧编剧/AI 短剧工程师/AI 短剧导演/AI 短剧剧本审核专员（剧审）",
+      "url": "https://www.v2ex.com/t/1267519",
+      "summary": "AI 短剧制作 10-22k 招聘能独立完成整集短剧的制作师，投递须附本人视频作品，题材不限。 岗位职责 1. 根据剧本拆解剧情，设计分镜、角色和场景，明确每场戏的表演重点、镜头安排和情绪转折。 2. 独立完成从素材生成到单集交付的制作流程，包括角色与场景参考、视频生成、配音配乐、剪辑及成片包装。 3. 把控人物表演和镜头衔接。多人对话时，角色的视线、动作和情绪要接得上。连续剧集中，人物外形、声音和场景风格要保持一致。 4. 根据编剧、导演及运营反馈调整成片，能判断哪些问题需要重新生成，哪些可以通过剪辑或局部修改解决，按排期稳定交付。 5. 整理可复用的角色、场景、声音素材和制作模板，提高后续剧集的制作效率。 任职要求 1. 有 A",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-25T03:45:20+00:00",
+      "fetched_at": "2026-12-25T05:51:49+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「AI 短剧工作感兴趣的看这里（全远程办公）\r\nAI 短剧制作/AI 短剧编剧/AI 短剧工程师/AI 短剧导演/AI 短剧剧本审核专员（剧审）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -920,7 +883,7 @@
       ],
       "comments_count": 10,
       "created_at": "2026-12-22T17:25:37.183+08:00",
-      "fetched_at": "2026-12-25T00:08:54+00:00",
+      "fetched_at": "2026-12-25T05:51:52+00:00",
       "score": 52,
       "score_reasons": [
         "+35 high explicit budget ($12,000)",
@@ -978,49 +941,40 @@
       }
     },
     {
-      "id": "c83c8e55d80f3837",
+      "id": "8314d9d5c865357b",
       "source": "eleduck",
-      "title": "海外远程兼职：tk招募代理",
-      "url": "https://eleduck.com/posts/x0fmYB",
-      "summary": "目前我们目前正在哈萨克斯坦、白俄罗斯及俄语市场搭建海外团队； 招募数名会俄语（会哈语加分）的中国留学生做远程兼职代理； 协助我们在TIKTOK平台上寻找并对接达人合作伙伴。 【地点】远程，在家可做 【时间】每天 1–2 小时，学生可根据课表灵活安排 【薪资】按结果付费（每确认 5 名达人付 75 美元+提成） 【结算】首月按周结，次月起每半月结一次",
-      "budget_text": "$75",
-      "budget_usd_est": 75.0,
+      "title": "海外独立站兼职后端/全站程序员（Medusa V2, 远程,按工时计薪）",
+      "url": "https://eleduck.com/posts/0XfyRD",
+      "summary": "项目简介 我们在做一个面向海外客人的独立网店。后台用 Medusa v2（免费开源的网店后台程序），客人看到的网页另外做。网站支持 8 种语言，约一半客人用手机访问，有普通商品（盲盒）和定制商品。付款计划接入 Stripe、Airwallex、PayPal 三个通道。代码大部分由 AI 编程工具编写，需要一位有经验的程序员在关键节点把关。目前处于测试阶段，付款只用测试模式。 分工说明 前端（客人看",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
         "eleduck",
         "remote",
+        "开发",
+        "技术/开源",
         "线上兼职",
-        "其它",
-        "海外",
-        "内容/媒体"
+        "外包零活"
       ],
-      "comments_count": 2,
-      "created_at": "2026-12-18T16:24:21.788+08:00",
-      "fetched_at": "2026-12-20T12:01:55+00:00",
-      "score": 52,
+      "comments_count": 3,
+      "created_at": "2026-12-25T12:47:33.293+08:00",
+      "fetched_at": "2026-12-25T05:51:52+00:00",
+      "score": 50,
       "score_reasons": [
-        "+18 verified micro-budget ($75)",
-        "+12 posted <72h ago",
-        "+12 low competition (2 comments)",
-        "+10 skill match (远程, 兼职)"
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+20 skill match (ai, 外包, 远程, 兼职)"
       ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 $75，当前评论 0 条，初筛评分 68/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「海外远程兼职：tk招募代理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
+      "ai_triage": null
     },
     {
-      "id": "3ef70b07835963a1",
+      "id": "075d04aaa88fa045",
       "source": "eleduck",
-      "title": "【远程】台湾游戏团队招聘产品经理 35k-60k",
-      "url": "https://eleduck.com/posts/qzfRXx",
-      "summary": "工作地点： 全球远程办公，不限国家及地区 岗位职责： 负责公司核心产品的整体规划与设计，根据业务发展目标制定产品战略、产品路线图及阶段性迭代计划。 深入分析市场趋势、用户需求及竞品动态，挖掘业务机会，推动产品创新与优化。 负责产品需求调研、需求分析、PRD文档编写、原型设计及产品流程梳理。 协调研发、设计、测试、运营等跨职能团队，推动产品从需求立项到开发上线的全流程落地。 持续跟踪产品核心数据指标",
+      "title": "【志愿者发布】产品设计师/时尚配饰/全国远程",
+      "url": "https://eleduck.com/posts/OGfqKk",
+      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
@@ -1029,12 +983,11 @@
         "remote",
         "全职远程",
         "企业直招",
-        "产品",
-        "海外"
+        "设计"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-25T00:00:28.580+08:00",
-      "fetched_at": "2026-12-25T00:08:54+00:00",
+      "created_at": "2026-12-25T12:19:02.037+08:00",
+      "fetched_at": "2026-12-25T05:51:52+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1059,7 +1012,36 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T09:56:24+00:00",
-      "fetched_at": "2026-12-25T00:08:52+00:00",
+      "fetched_at": "2026-12-25T05:51:49+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "3ef70b07835963a1",
+      "source": "eleduck",
+      "title": "【远程】台湾游戏团队招聘产品经理 35k-60k",
+      "url": "https://eleduck.com/posts/qzfRXx",
+      "summary": "工作地点： 全球远程办公，不限国家及地区 岗位职责： 负责公司核心产品的整体规划与设计，根据业务发展目标制定产品战略、产品路线图及阶段性迭代计划。 深入分析市场趋势、用户需求及竞品动态，挖掘业务机会，推动产品创新与优化。 负责产品需求调研、需求分析、PRD文档编写、原型设计及产品流程梳理。 协调研发、设计、测试、运营等跨职能团队，推动产品从需求立项到开发上线的全流程落地。 持续跟踪产品核心数据指标",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "全职远程",
+        "企业直招",
+        "产品",
+        "海外"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-25T00:00:28.580+08:00",
+      "fetched_at": "2026-12-25T00:08:54+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
