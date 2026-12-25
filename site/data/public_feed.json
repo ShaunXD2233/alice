@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-25T05:51:52+00:00"
+    "generated_at": "2026-12-25T13:36:25+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,17 +17,18 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 14,
-    "estimated_pool_usd": 36116.47,
+    "high_score_count": 11,
+    "estimated_pool_usd": 36552.55,
     "source_breakdown": {
-      "github_bounty": 9,
-      "v2ex": 11,
-      "eleduck": 10
+      "github_bounty": 8,
+      "v2ex": 10,
+      "eleduck": 10,
+      "remoteok": 2
     },
-    "updated_utc": "2026-12-25T05:51:52+00:00",
-    "updated_cst": "2026-12-25 13:51 CST",
-    "last_run_fetched": 60,
-    "last_run_new": 11,
+    "updated_utc": "2026-12-25T13:36:25+00:00",
+    "updated_cst": "2026-12-25 21:36 CST",
+    "last_run_fetched": 56,
+    "last_run_new": 10,
     "last_run_triaged": 2
   },
   "items": [
@@ -85,11 +86,11 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T09:19:29+00:00",
-      "fetched_at": "2026-12-25T05:51:49+00:00",
-      "score": 84,
+      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "score": 77,
       "score_reasons": [
         "+35 high explicit budget ($12,000)",
-        "+12 posted <72h ago",
+        "+5 posted <7d ago",
         "+12 low competition (1 comments)",
         "+25 skill match (typescript, react, api, next.js)"
       ],
@@ -119,11 +120,11 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T06:03:47+00:00",
-      "fetched_at": "2026-12-25T05:51:49+00:00",
-      "score": 84,
+      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "score": 77,
       "score_reasons": [
         "+35 high explicit budget ($8,000)",
-        "+12 posted <72h ago",
+        "+5 posted <7d ago",
         "+12 low competition (1 comments)",
         "+25 skill match (typescript, react, api, next.js)"
       ],
@@ -134,44 +135,6 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「[远程] 海外 Web3 团队招高级全栈 / 智能合约工程师，5000-8000 USD/月，英文面试」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "c1285cdde336ce35",
-      "source": "eleduck",
-      "title": "远程民宿客服",
-      "url": "https://eleduck.com/posts/pqfyYk",
-      "summary": "远程兼职招聘｜Airbnb英文客服｜居家办公 岗位名称：Airbnb Remote Customer Support 工作地点： 中国大陆，居家办公 薪资预算： $200–300/月，具体根据工作安排及能力协商。 工作时间： 美国洛杉矶时间下午4:00至晚上12:00。 对应北京时间夏令时早上7:00至下午3:00，冬令时早上8:00至下午4:00。 工作内容 负责 Airbnb 平台客人消息回复",
-      "budget_text": "$200",
-      "budget_usd_est": 200.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "外包零活",
-        "运营",
-        "海外"
-      ],
-      "comments_count": 4,
-      "created_at": "2026-12-25T06:12:33.617+08:00",
-      "fetched_at": "2026-12-25T05:51:52+00:00",
-      "score": 73,
-      "score_reasons": [
-        "+28 solid budget ($200)",
-        "+20 posted <24h ago",
-        "+5 moderate competition (4 comments)",
-        "+20 skill match (ai, 外包, 远程, 兼职)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 $200，当前评论 0 条，初筛评分 88/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「远程民宿客服」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "低风险",
         "provider": "rule-fallback"
       }
@@ -206,6 +169,44 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「欧美 Web 全栈工程师 - 人需要在杭州」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "c98062d1e6cc50dc",
+      "source": "eleduck",
+      "title": "【全职远程｜旅游行业】新媒体运营（0到1）｜3000元底薪+客资提成",
+      "url": "https://eleduck.com/posts/EQfZJp",
+      "summary": "关于我们 我们是一家非洲地接社，业务涵盖坦桑尼亚、肯尼亚及其他非洲目的地。现招募一位具备账号从0到1运营经验的伙伴，负责小红书、视频号等平台的内容运营及推广，实现精准客资获取。 岗位职责 账号运营：独立负责账号定位、内容规划、选题策划、发布及日常维护。 内容创作：独立完成短视频脚本、素材搜集、剪辑、字幕、封面及图文笔记制作。公司提供部分非洲实拍素材及产品资料，需根据选题自主搜集、筛选并补充真实且具",
+      "budget_text": "¥3,000",
+      "budget_usd_est": 414.0,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "全职远程",
+        "企业直招",
+        "运营",
+        "海外"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-25T16:13:36.879+08:00",
+      "fetched_at": "2026-12-25T13:36:25+00:00",
+      "score": 70,
+      "score_reasons": [
+        "+35 high explicit budget (¥3,000)",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+10 skill match (远程, 脚本)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 ¥3,000，当前评论 3 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【全职远程｜旅游行业】新媒体运营（0到1）｜3000元底薪+客资提成」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "低风险",
         "provider": "rule-fallback"
       }
@@ -282,40 +283,6 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
         "pitch_draft": "Hi! I've reviewed `[options] Convert option values with `type`` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "f0717061ff8ac9c5",
-      "source": "v2ex",
-      "title": "高级前端开发工程师（PWA / Web 播放器方向）",
-      "url": "https://www.v2ex.com/t/1267357",
-      "summary": "远程岗位：高级前端开发工程师（PWA / Web 播放器方向） 薪资范围：30-40K 一、岗位职责 1 负责基于 Web 技术的播放器 App、Web 站点的架构设计、功能开发及迭代维护。 2 负责 PWA 技术方案设计及持续优化，提升应用首屏加载速度、二次启动速度、缓存效率及版本更新体验。 3 负责 Web 播放器的开发、封装及优化，提升视频加载速度、播放流畅度及稳定性。 4 负责产品 UI、样式及交互体验优化，提升页面切换、动画过渡、手势操作及滚动体验，使产品具备接近原生 App 的使用体验。 5 负责公共组件及组件库的设计与开发，提升代码复用性、扩展性及可维护性。 6 负责多端适配、性能监控、线上问题排查及异常处理，保障产品",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-24T10:08:31+00:00",
-      "fetched_at": "2026-12-25T05:51:49+00:00",
-      "score": 65,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+20 skill match (typescript, javascript, react, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「高级前端开发工程师（PWA / Web 播放器方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -452,7 +419,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-25T00:58:23Z",
-      "fetched_at": "2026-12-25T05:51:44+00:00",
+      "fetched_at": "2026-12-25T13:36:21+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -473,74 +440,40 @@
       }
     },
     {
-      "id": "26009277d049f7e6",
-      "source": "v2ex",
-      "title": "撸了一个极简码农远程工作聚合站—绿魔脚",
-      "url": "https://www.v2ex.com/t/1267336",
-      "summary": "从上次发帖以来，干海外远程工作已经 2 年多了，为了有个 backup，其实也经常会关注新的远程机会。 而平时找远程和出海开发岗位，经常要在电鸭、V2EX、远程岛、Hacker News、Ashby、Greenhouse、Remote OK 和一堆 Telegram 频道之间来回切，而且很多站挂着半年甚至一年前的僵尸岗。 所以顺手撸了一个极简聚合站 **绿魔脚 RemoteJob**：https://remotejob.work 目前做的几件小事： - **只保留近 30 天内有效岗位**（目前在招 840+ 个，超时自动下线，不留僵尸帖） - **专注程序员与 AI / 大模型 / Agent 方向**，支持按「AI 专区 / 出",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
+      "id": "c1285cdde336ce35",
+      "source": "eleduck",
+      "title": "远程民宿客服",
+      "url": "https://eleduck.com/posts/pqfyYk",
+      "summary": "远程兼职招聘｜Airbnb英文客服｜居家办公 岗位名称：Airbnb Remote Customer Support 工作地点： 中国大陆，居家办公 薪资预算： $200–300/月，具体根据工作安排及能力协商。 工作时间： 美国洛杉矶时间下午4:00至晚上12:00。 对应北京时间夏令时早上7:00至下午3:00，冬令时早上8:00至下午4:00。 工作内容 负责 Airbnb 平台客人消息回复",
+      "budget_text": "$200",
+      "budget_usd_est": 200.0,
       "currency": "USD",
       "tags": [
-        "v2ex",
-        "remote/outsource"
+        "eleduck",
+        "remote",
+        "全职远程",
+        "外包零活",
+        "运营",
+        "海外"
       ],
-      "comments_count": 2,
-      "created_at": "2026-12-24T09:16:09+00:00",
-      "fetched_at": "2026-12-25T05:51:49+00:00",
-      "score": 62,
+      "comments_count": 10,
+      "created_at": "2026-12-25T06:12:33.617+08:00",
+      "fetched_at": "2026-12-25T13:36:25+00:00",
+      "score": 58,
       "score_reasons": [
-        "+5 budget negotiable/unspecified",
+        "+28 solid budget ($200)",
         "+20 posted <24h ago",
-        "+12 low competition (2 comments)",
-        "+25 skill match (python, ai, agent, 远程)"
+        "-10 crowded (10 comments)",
+        "+20 skill match (ai, 外包, 远程, 兼职)"
       ],
       "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "summary_zh": "来自 eleduck，预算 $200，当前评论 0 条，初筛评分 88/100。",
         "difficulty": "Easy-Medium",
         "estimated_hours": "2-6h",
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「撸了一个极简码农远程工作聚合站—绿魔脚」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "2331354a097987d2",
-      "source": "github_bounty",
-      "title": "Community challenge (free): make RunuX faster and better tested",
-      "url": "https://github.com/xaviercallens/runux/issues/3",
-      "summary": "An open challenge for people and AI agents. **No money, no prizes**: credit on the leaderboard and in release notes. Open targets (local KVM, against Linux with mitigations off): - System calls `null`/`read`/`write`: about 3x Linux - File `mmap` of 64 KiB: about 3.9x Linux (needs demand paging) - More dual-run selftest",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "github",
-        "bounty",
-        "verified-escrow",
-        "bounty",
-        "xaviercallens/runux"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-20T08:22:32Z",
-      "fetched_at": "2026-12-21T08:48:10+00:00",
-      "score": 62,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, agent)",
-        "+15 verified escrow (Algora/Polar/Opire)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy",
-        "estimated_hours": "1-3h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-        "pitch_draft": "Hi! I've reviewed `Community challenge (free): make RunuX faster and better tested` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "pitch_draft": "你好，看到你发布的「远程民宿客服」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
         "provider": "rule-fallback"
       }
     },
@@ -561,7 +494,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-25T05:51:43+00:00",
+      "fetched_at": "2026-12-25T13:36:20+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -577,6 +510,74 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
         "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "f0717061ff8ac9c5",
+      "source": "v2ex",
+      "title": "高级前端开发工程师（PWA / Web 播放器方向）",
+      "url": "https://www.v2ex.com/t/1267357",
+      "summary": "远程岗位：高级前端开发工程师（PWA / Web 播放器方向） 薪资范围：30-40K 一、岗位职责 1 负责基于 Web 技术的播放器 App、Web 站点的架构设计、功能开发及迭代维护。 2 负责 PWA 技术方案设计及持续优化，提升应用首屏加载速度、二次启动速度、缓存效率及版本更新体验。 3 负责 Web 播放器的开发、封装及优化，提升视频加载速度、播放流畅度及稳定性。 4 负责产品 UI、样式及交互体验优化，提升页面切换、动画过渡、手势操作及滚动体验，使产品具备接近原生 App 的使用体验。 5 负责公共组件及组件库的设计与开发，提升代码复用性、扩展性及可维护性。 6 负责多端适配、性能监控、线上问题排查及异常处理，保障产品",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-24T10:08:31+00:00",
+      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "score": 57,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+20 skill match (typescript, javascript, react, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「高级前端开发工程师（PWA / Web 播放器方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "719e5317568ae647",
+      "source": "v2ex",
+      "title": "FANOW 招聘海外社媒发布助理",
+      "url": "https://www.v2ex.com/t/1267633",
+      "summary": "FANOW 是一款 AI 图文和短视频创作工具。现招聘 1 名海外社媒发布助理，负责 X、TikTok、Instagram、小红书和抖音的内容审核与发布。 团队提供账号和成稿。日常工作包括审核 AI 生成的内容、根据各平台的特点修改文案、检查发布预览及安排上线时间，无需剪辑视频。 全程远程，每周约 4–5 小时，时段自主安排。40 元/小时，周结，每周保底 160 元，超出 4 小时按原时薪另计。 希望应聘者熟悉至少一个平台的发布后台，能看懂基础英文提示，可借助翻译工具。 应聘邮箱：yao@fannaochushou.com",
+      "budget_text": "¥160",
+      "budget_usd_est": 22.08,
+      "currency": "CNY",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-25T08:43:34+00:00",
+      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 ¥160，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「FANOW 招聘海外社媒发布助理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "低风险",
         "provider": "rule-fallback"
       }
@@ -620,40 +621,6 @@
       }
     },
     {
-      "id": "fbab081769c7eac1",
-      "source": "v2ex",
-      "title": "上海，招有经验的爬虫工程师，薪资 OPEN",
-      "url": "https://www.v2ex.com/t/1267359",
-      "summary": "- 爬虫，最好是有 APP 端的爬虫经验，有逆向、安卓虚拟化相关的经验； - 薪资 OPEN，能力 OK 会给到匹配的有竞争力的薪资； - 学历要求至少本科; - 感兴趣的欢迎发送简历到 bugwhen@gmail.com",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-24T10:13:02+00:00",
-      "fetched_at": "2026-12-25T05:51:49+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 爬虫)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「上海，招有经验的爬虫工程师，薪资 OPEN」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "c3be8d9c68105c38",
       "source": "v2ex",
       "title": "线上岗位，技术大佬看过来\r\n后端工程师（高级/资深 Golang 开发工程师-视频播放方向）\r\n薪资范围 30-45k · 远程\r\n高级算法工程师 40-60k · 远程",
@@ -668,7 +635,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T13:48:02+00:00",
-      "fetched_at": "2026-12-25T05:51:49+00:00",
+      "fetched_at": "2026-12-25T13:36:23+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -702,7 +669,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-25T03:45:20+00:00",
-      "fetched_at": "2026-12-25T05:51:49+00:00",
+      "fetched_at": "2026-12-25T13:36:23+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -865,6 +832,40 @@
       }
     },
     {
+      "id": "26009277d049f7e6",
+      "source": "v2ex",
+      "title": "撸了一个极简码农远程工作聚合站—绿魔脚",
+      "url": "https://www.v2ex.com/t/1267336",
+      "summary": "从上次发帖以来，干海外远程工作已经 2 年多了，为了有个 backup，其实也经常会关注新的远程机会。 而平时找远程和出海开发岗位，经常要在电鸭、V2EX、远程岛、Hacker News、Ashby、Greenhouse、Remote OK 和一堆 Telegram 频道之间来回切，而且很多站挂着半年甚至一年前的僵尸岗。 所以顺手撸了一个极简聚合站 **绿魔脚 RemoteJob**：https://remotejob.work 目前做的几件小事： - **只保留近 30 天内有效岗位**（目前在招 840+ 个，超时自动下线，不留僵尸帖） - **专注程序员与 AI / 大模型 / Agent 方向**，支持按「AI 专区 / 出",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 2,
+      "created_at": "2026-12-24T09:16:09+00:00",
+      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "score": 54,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+12 low competition (2 comments)",
+        "+25 skill match (python, ai, agent, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「撸了一个极简码农远程工作聚合站—绿魔脚」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "6a4c32eef382ced0",
       "source": "eleduck",
       "title": "[远程] 海外 Web3 团队招技术负责人 / 全栈 / 后端 / 智能合约工程师，5000-12000 USD/月",
@@ -941,31 +942,28 @@
       }
     },
     {
-      "id": "8314d9d5c865357b",
-      "source": "eleduck",
-      "title": "海外独立站兼职后端/全站程序员（Medusa V2, 远程,按工时计薪）",
-      "url": "https://eleduck.com/posts/0XfyRD",
-      "summary": "项目简介 我们在做一个面向海外客人的独立网店。后台用 Medusa v2（免费开源的网店后台程序），客人看到的网页另外做。网站支持 8 种语言，约一半客人用手机访问，有普通商品（盲盒）和定制商品。付款计划接入 Stripe、Airwallex、PayPal 三个通道。代码大部分由 AI 编程工具编写，需要一位有经验的程序员在关键节点把关。目前处于测试阶段，付款只用测试模式。 分工说明 前端（客人看",
+      "id": "dcae0cc3c420d7c3",
+      "source": "remoteok",
+      "title": "AI/ML Engineer @ Solvative",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "summary": "AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamenta",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
-        "eleduck",
+        "remoteok",
         "remote",
-        "开发",
-        "技术/开源",
-        "线上兼职",
-        "外包零活"
+        "programming"
       ],
-      "comments_count": 3,
-      "created_at": "2026-12-25T12:47:33.293+08:00",
-      "fetched_at": "2026-12-25T05:51:52+00:00",
-      "score": 50,
+      "comments_count": 0,
+      "created_at": "2026-12-24T08:20:20+00:00",
+      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
-        "+20 skill match (ai, 外包, 远程, 兼职)"
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+15 skill match (ai, llm, api)"
       ],
       "ai_triage": null
     },
@@ -988,31 +986,6 @@
       "comments_count": 0,
       "created_at": "2026-12-25T12:19:02.037+08:00",
       "fetched_at": "2026-12-25T05:51:52+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "959760f84560bc3e",
-      "source": "v2ex",
-      "title": "渗透测试工程师（广州）",
-      "url": "https://www.v2ex.com/t/1267350",
-      "summary": "嗨，想找个渗透测试伙伴～ Base：广州 岗位：渗透测试工程师 薪资：15k—25k 你会负责 --对系统和应用做渗透测试，发现、记录并汇报技术漏洞 --参与并主导红队行动：远程渗透、提权，拿下目标网络 --结合技术发现和客户业务限制，一起制定合适的缓解方案 --和跨职能团队一起评估安全控制、技术和流程，找漏洞、提主动措施 --给客户和利益相关方提供网络安全策略、风险缓解、事件响应方面的建议 希望你 --有 2 年以上渗透测试/红队实操经验 --熟悉网络安全原则（网络、Web 开发、漏洞类别）和行业最佳实践（OWASP Top 10、MITRE ATT&CK） --沟通和演示能力不错 加分项 有或愿意考 OSCP、CRTP、eWPT",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-24T09:56:24+00:00",
-      "fetched_at": "2026-12-25T05:51:49+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1078,6 +1051,41 @@
         "+5 skill match (兼职)"
       ],
       "ai_triage": null
+    },
+    {
+      "id": "703a838182e3cded",
+      "source": "remoteok",
+      "title": "SDE II Frontend (Contract) @ Netomi",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "summary": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, low",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "programming"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-17T06:40:06+00:00",
+      "fetched_at": "2026-12-22T02:05:51+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+20 skill match (javascript, ai, agent, automation)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "3-8h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
+        "pitch_draft": "Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
     }
   ]
 }
