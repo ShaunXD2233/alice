@@ -19,7 +19,7 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-25T16:13:36.879+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 70,
     "score_reasons": [
       "+35 high explicit budget (¥3,000)",
@@ -67,14 +67,14 @@
       "海外"
     ],
     "repo_stars": 0,
-    "comments_count": 3,
+    "comments_count": 5,
     "created_at": "2026-12-24T17:14:18.381+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 50,
     "score_reasons": [
       "+18 verified micro-budget (¥250)",
       "+12 posted <72h ago",
-      "+5 moderate competition (3 comments)",
+      "+5 moderate competition (5 comments)",
       "+15 skill match (远程, 兼职, 脚本)"
     ],
     "ai_triage": {
@@ -117,14 +117,14 @@
       "其他"
     ],
     "repo_stars": 0,
-    "comments_count": 0,
+    "comments_count": 1,
     "created_at": "2026-12-25T23:52:16.607+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
-    "score": 45,
+    "fetched_at": "2026-12-25T23:55:28+00:00",
+    "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "+20 zero comments (early mover)"
+      "+12 low competition (1 comments)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -157,14 +157,14 @@
       "外包零活"
     ],
     "repo_stars": 0,
-    "comments_count": 7,
+    "comments_count": 9,
     "created_at": "2026-12-25T12:47:33.293+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "-10 crowded (7 comments)",
+      "-10 crowded (9 comments)",
       "+20 skill match (ai, 外包, 远程, 兼职)"
     ],
     "ai_triage": null,
@@ -198,14 +198,14 @@
       "AI/人工智能"
     ],
     "repo_stars": 0,
-    "comments_count": 12,
+    "comments_count": 13,
     "created_at": "2026-12-25T14:18:01.456+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "-10 crowded (12 comments)",
+      "-10 crowded (13 comments)",
       "+15 skill match (ai, 远程, 兼职)"
     ],
     "ai_triage": null,
@@ -241,7 +241,7 @@
     "repo_stars": 0,
     "comments_count": 21,
     "created_at": "2026-12-25T13:22:03.888+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -280,14 +280,14 @@
       "全职远程"
     ],
     "repo_stars": 0,
-    "comments_count": 20,
+    "comments_count": 21,
     "created_at": "2026-12-22T21:53:54.799+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 28,
     "score_reasons": [
       "+18 verified micro-budget (¥400)",
       "+5 posted <7d ago",
-      "-10 crowded (20 comments)",
+      "-10 crowded (21 comments)",
       "+15 skill match (外包, 远程, 脚本)"
     ],
     "ai_triage": {
@@ -332,7 +332,7 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-25T01:59:57.308+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -371,14 +371,14 @@
       "南京"
     ],
     "repo_stars": 0,
-    "comments_count": 25,
+    "comments_count": 26,
     "created_at": "2026-12-21T13:41:17.678+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 20,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
-      "-10 crowded (25 comments)",
+      "-10 crowded (26 comments)",
       "+20 skill match (ai, dify, 远程, 兼职)"
     ],
     "ai_triage": {
@@ -423,7 +423,7 @@
     "repo_stars": 0,
     "comments_count": 26,
     "created_at": "2026-12-24T05:26:26.859+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -464,7 +464,7 @@
     "repo_stars": 0,
     "comments_count": 30,
     "created_at": "2026-12-23T17:35:58.355+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -505,7 +505,7 @@
     "repo_stars": 0,
     "comments_count": 14,
     "created_at": "2026-12-23T10:20:23.840+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -546,7 +546,7 @@
     "repo_stars": 0,
     "comments_count": 28,
     "created_at": "2026-12-22T11:49:38.434+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -587,7 +587,7 @@
     "repo_stars": 0,
     "comments_count": 54,
     "created_at": "2026-12-16T03:48:07.540+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -628,7 +628,7 @@
     "repo_stars": 0,
     "comments_count": 14,
     "created_at": "2026-12-22T18:41:47.350+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 10,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -669,7 +669,7 @@
     "repo_stars": 0,
     "comments_count": 13,
     "created_at": "2026-12-22T08:27:06.918+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 10,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -710,7 +710,7 @@
     "repo_stars": 0,
     "comments_count": 24,
     "created_at": "2026-12-23T13:02:08.585+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -750,7 +750,7 @@
     "repo_stars": 0,
     "comments_count": 64,
     "created_at": "2026-12-19T21:03:09.979+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 5,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -791,7 +791,7 @@
     "repo_stars": 0,
     "comments_count": 65,
     "created_at": "2026-12-18T19:39:01.127+08:00",
-    "fetched_at": "2026-12-25T19:46:33+00:00",
+    "fetched_at": "2026-12-25T23:55:28+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -828,7 +828,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-22T09:19:29+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 77,
     "score_reasons": [
       "+35 high explicit budget ($12,000)",
@@ -866,7 +866,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-22T06:03:47+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 77,
     "score_reasons": [
       "+35 high explicit budget ($8,000)",
@@ -904,7 +904,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T10:08:31+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 57,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -942,7 +942,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-25T08:43:34+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -980,7 +980,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-25T03:45:20+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1018,7 +1018,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-24T09:16:09+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 54,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1057,7 +1057,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T08:20:20+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 52,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1086,7 +1086,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T13:48:02+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1124,7 +1124,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T10:13:02+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1162,7 +1162,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T02:15:12+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1200,7 +1200,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T09:56:24+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1211,36 +1211,6 @@
     "ai_triage": null,
     "raw_meta": {
       "node": "jobs"
-    }
-  },
-  {
-    "id": "74f2605240251ee9",
-    "source": "remoteok",
-    "title": "Solutions Engineer Management (India, Bangalore, Remote) @ Broadcom",
-    "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
-    "summary": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retention, Onboarding & IC Development Â·Â Â Â Â Â Â Retain & Develop Top Talent: Lead, mentor, and retain high-performing Individual Contributors (ICs), fostering continuous career growth and technical depth across cloud infrastructure and modern application security. Â·Â Â Â Â Â Â Accelerate New-Hire Ramp: Design and execute structured onboarding and technical enablement strategies to reduce the ramp time of newly hired SEs so they reach full productivity faster. Â·Â Â Â Â Â Â Build a World-Class Culture: Apply clear, consistent leadership principles to cultivate a high-performing, accountable, and world-class Tech...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "devops"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-22T23:20:21+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
-    "score": 42,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+5 skill match (ai)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "company": "Broadcom"
     }
   },
   {
@@ -1259,7 +1229,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-25T01:46:29+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1288,7 +1258,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-25T12:03:16+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1317,7 +1287,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-24T04:09:40+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 39,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1346,7 +1316,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-23T23:49:10+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 39,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1369,6 +1339,36 @@
     }
   },
   {
+    "id": "74f2605240251ee9",
+    "source": "remoteok",
+    "title": "Solutions Engineer Management (India, Bangalore, Remote) @ Broadcom",
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+    "summary": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retention, Onboarding & IC Development Â·Â Â Â Â Â Â Retain & Develop Top Talent: Lead, mentor, and retain high-performing Individual Contributors (ICs), fostering continuous career growth and technical depth across cloud infrastructure and modern application security. Â·Â Â Â Â Â Â Accelerate New-Hire Ramp: Design and execute structured onboarding and technical enablement strategies to reduce the ramp time of newly hired SEs so they reach full productivity faster. Â·Â Â Â Â Â Â Build a World-Class Culture: Apply clear, consistent leadership principles to cultivate a high-performing, accountable, and world-class Tech...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "devops"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-22T23:20:21+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "company": "Broadcom"
+    }
+  },
+  {
     "id": "27979055b2051642",
     "source": "remoteok",
     "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager @ GitLab",
@@ -1385,7 +1385,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T01:20:07+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1414,7 +1414,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-23T03:38:00+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 34,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1444,7 +1444,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T15:40:21+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1472,7 +1472,7 @@
     "repo_stars": 0,
     "comments_count": 16,
     "created_at": "2026-12-24T09:02:12+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1501,7 +1501,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-18T07:09:45+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 19,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1530,7 +1530,7 @@
     "repo_stars": 0,
     "comments_count": 7,
     "created_at": "2026-12-24T16:25:18+00:00",
-    "fetched_at": "2026-12-25T19:46:31+00:00",
+    "fetched_at": "2026-12-25T23:55:26+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1563,7 +1563,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-25T00:58:23Z",
-    "fetched_at": "2026-12-25T19:46:30+00:00",
+    "fetched_at": "2026-12-25T23:55:25+00:00",
     "score": 62,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1586,6 +1586,367 @@
       "repo": "alfrexo95/bounty-bot",
       "number": 144,
       "verified_escrow": true
+    }
+  },
+  {
+    "id": "2e6b8d0cb6ebba97",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-25T05:46",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1501",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 10973 1000 112 16.4 296278 2098 recent@bitcoin|top@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-25T05:46:02Z",
+    "fetched_at": "2026-12-25T23:55:25+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1501,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "cf3e1cf3ee77e816",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-25T13:32",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1504",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 11104 1000 123 24.2 296278 2099 recent@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] 1636182 Stacker_Sports 3 1176 2100 18 21.7 232181 4523 recent@Stacker_Sports|top@Stacker_Sports OPEN_BOUNTY,HOT,SELF_POST_OPP Christmas Day NFL Pick 'em ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-25T13:32:37Z",
+    "fetched_at": "2026-12-25T23:55:25+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1504,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "86d7d140c34e0676",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-25T13:32",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1503",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 11104 1000 123 24.1 296278 2099 recent@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-25T13:32:18Z",
+    "fetched_at": "2026-12-25T23:55:25+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1503,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "e6cc987595c003ff",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-25T06:23",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1502",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 11104 1000 119 17.0 296278 2098 recent@bitcoin|top@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-25T06:23:29Z",
+    "fetched_at": "2026-12-25T23:55:25+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1502,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "efe19576454f0e9d",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-25T14:11",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1505",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 11104 1000 123 24.8 296278 2099 recent@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-25T14:11:26Z",
+    "fetched_at": "2026-12-25T23:55:25+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1505,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "6438a09bfd677ca8",
+    "source": "github_bounty",
+    "title": "[BUG] Settings tabs overlap on phones (configuracion.html)",
+    "url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/445",
+    "summary": "## 🐛 Bug Description On phones, the tab labels on the settings page (General, Apariencia, Notificaciones, Blockchain, Avanzado) are printed on top of each other and are hard to read. ## 📍 Location - **File/Component:** `configuracion.html`, `.tab-btn` in the `@media (max-width: 768px)` block, together with `css/mobile-responsive-fixes.css` line 329 - **URL:** https://latanda.online/configuracion.html ## 🔄 Steps to Reproduce 1. Log in on a phone. 2. Tap the profile picture, then \"Configuración\". 3. Look at the tab bar at the top. ## ✅ Expected Behavior Every tab label can be read and stays inside its own button. ## ❌ Actual Behavior All five tabs are squeezed into one row. At 411 px each button is 61 px wide, but \"Notificaciones\" with its icon needs 100 px plus padding. The labels run over their neighbours. **Cause:** The page sets `min-width: 100px` for the tabs on mobile. On touch de...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "bug",
+      "bounty",
+      "INDIGOAZUL/la-tanda-web"
+    ],
+    "repo_stars": 0,
+    "comments_count": 2,
+    "created_at": "2026-12-25T16:04:00Z",
+    "fetched_at": "2026-12-25T23:55:25+00:00",
+    "score": 27,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+12 low competition (2 comments)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "INDIGOAZUL/la-tanda-web",
+      "number": 445,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "ba1e55e4da050e74",
+    "source": "github_bounty",
+    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
+    "url": "https://github.com/agenticgigs/skills/issues/12",
+    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
+    "budget_text": "$250",
+    "budget_usd_est": 250.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "verified-escrow",
+      "agenticgigs/skills"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-11-29T09:43:57Z",
+    "fetched_at": "2026-12-25T23:55:24+00:00",
+    "score": 57,
+    "score_reasons": [
+      "+28 solid budget ($250)",
+      "-8 stale (>7d)",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, agent)",
+      "+15 verified escrow (Algora/Polar/Opire)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
+      "difficulty": "Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "repo": "agenticgigs/skills",
+      "number": 12,
+      "verified_escrow": true
+    }
+  },
+  {
+    "id": "8d3df2c5365d98df",
+    "source": "github_bounty",
+    "title": "[Micro-Task · 0.8× Replication] Independently verify #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
+    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
+    "summary": "### Why This Matters **Conjecture #219** (`cellular-complexity` · **SUBMITTED**, priority **`85.28`**, part of **META-04**) asks whether the newly discovered nitrogen-fixing organelle (**the nitroplast**) imports an algal methyltransferase to modify its ribosomal RNA — a flagship endosymbiosis target with public BioProject metadata ready to audit. `@orbitnorth` submitted the initial `T3_dnds_phylo` receipt (#16). **Independent `0.8×` (`12 pts`) replication by a second contributor is now open to flip this task from `SUBMITTED` → `VERIFIED`** and earn permanent `CONTRIBUTORS.md` & `CITATION.cff` credit! - **Task ID**: `conj_219__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_219__T3_dnds_phylo - **Star Map View**: https://lbd-literature-based-d...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "help wanted",
+      "good first issue",
+      "micro-task",
+      "cpu-only",
+      "LBD-Literature-Based-Discovery/conjecture-lab"
+    ],
+    "repo_stars": 0,
+    "comments_count": 2,
+    "created_at": "2026-12-20T04:59:33Z",
+    "fetched_at": "2026-12-25T23:55:24+00:00",
+    "score": 17,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (2 comments)",
+      "+10 skill match (api, dify)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 7,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "1f229ffca01f3581",
+    "source": "github_bounty",
+    "title": "[Micro-Task · 0.8× Replication] Independently verify #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
+    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
+    "summary": "### Why This Matters **Conjecture #252** (`animals-and-humans` · **SUBMITTED**, priority **`85.28`**, part of **META-10**) proposes that some pangolins and jerboas independently lost the widely conserved **PD-1** immune checkpoint receptor — a striking mammalian immunology puzzle with cached public BioProject data ready for immediate offline/CPU auditing. `@orbitnorth` submitted the initial `T3_dnds_phylo` receipt (#17). **Independent `0.8×` (`12 pts`) replication by a second contributor is now open to flip this task from `SUBMITTED` → `VERIFIED`** and earn permanent `CONTRIBUTORS.md` & `CITATION.cff` credit! - **Task ID**: `conj_252__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_252__T3_dnds_phylo - **Star Map View**: https://lbd-literature...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "help wanted",
+      "good first issue",
+      "micro-task",
+      "cpu-only",
+      "LBD-Literature-Based-Discovery/conjecture-lab"
+    ],
+    "repo_stars": 0,
+    "comments_count": 2,
+    "created_at": "2026-12-20T04:59:30Z",
+    "fetched_at": "2026-12-25T23:55:24+00:00",
+    "score": 12,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (2 comments)",
+      "+5 skill match (api)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 6,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "f8603b6d2e3965f3",
+    "source": "github_bounty",
+    "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ejemplo en Algora: hoy no sirve como ingreso",
+    "url": "https://github.com/kaelen-phoenix/zero/issues/242",
+    "summary": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción. ## Qué encontró La idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré: 1) Cómo funciona Algora: quien publica la recompensa paga solo cuando el PR se integra según sus criterios de aceptación. El contribuyente recibe el 100 % por Stripe Connect en 1 a 3 días hábiles. La comisión la paga la organización por encima del monto; según la página, figura un 9 %, un 11 % o un 19 % en el plan gratuito, así que hay que confirmarla. Algora incluye a Argentina en su lista de países de pago, y en marzo de 2026 Stripe sumó cuentas bancarias argentinas a Global Payouts. Técnicamente se podría cobrar desde acá. 2) El mercado se está cerrando para los agentes: - ESLint terminó en noviembre de 2026 su programa pago de co...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "zero:investigacion",
+      "kaelen-phoenix/zero"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-11-21T04:38:31Z",
+    "fetched_at": "2026-12-25T23:55:24+00:00",
+    "score": 7,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "+20 zero comments (early mover)",
+      "+5 skill match (agent)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "kaelen-phoenix/zero",
+      "number": 242,
+      "verified_escrow": false
     }
   },
   {
@@ -1659,41 +2020,6 @@
     }
   },
   {
-    "id": "2e6b8d0cb6ebba97",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-25T05:46",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1501",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 10973 1000 112 16.4 296278 2098 recent@bitcoin|top@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-25T05:46:02Z",
-    "fetched_at": "2026-12-25T19:46:30+00:00",
-    "score": 30,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1501,
-      "verified_escrow": false
-    }
-  },
-  {
     "id": "1ed6c74789855c93",
     "source": "github_bounty",
     "title": "[radar] SN open bounty 2026-12-25T00:16",
@@ -1725,332 +2051,6 @@
     "raw_meta": {
       "repo": "relayhop/sn-monetization-runtime",
       "number": 1500,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "cf3e1cf3ee77e816",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-25T13:32",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1504",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 11104 1000 123 24.2 296278 2099 recent@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] 1636182 Stacker_Sports 3 1176 2100 18 21.7 232181 4523 recent@Stacker_Sports|top@Stacker_Sports OPEN_BOUNTY,HOT,SELF_POST_OPP Christmas Day NFL Pick 'em ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-25T13:32:37Z",
-    "fetched_at": "2026-12-25T19:46:30+00:00",
-    "score": 30,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1504,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "86d7d140c34e0676",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-25T13:32",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1503",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 11104 1000 123 24.1 296278 2099 recent@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-25T13:32:18Z",
-    "fetched_at": "2026-12-25T19:46:30+00:00",
-    "score": 30,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1503,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "e6cc987595c003ff",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-25T06:23",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1502",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 11104 1000 119 17.0 296278 2098 recent@bitcoin|top@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-25T06:23:29Z",
-    "fetched_at": "2026-12-25T19:46:30+00:00",
-    "score": 30,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1502,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "efe19576454f0e9d",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-25T14:11",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1505",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 11104 1000 123 24.8 296278 2099 recent@bitcoin OPEN_BOUNTY,HOT Christmas greeting card v4 [100x gift inside] ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-25T14:11:26Z",
-    "fetched_at": "2026-12-25T19:46:30+00:00",
-    "score": 30,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1505,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "6438a09bfd677ca8",
-    "source": "github_bounty",
-    "title": "[BUG] Settings tabs overlap on phones (configuracion.html)",
-    "url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/445",
-    "summary": "## 🐛 Bug Description On phones, the tab labels on the settings page (General, Apariencia, Notificaciones, Blockchain, Avanzado) are printed on top of each other and are hard to read. ## 📍 Location - **File/Component:** `configuracion.html`, `.tab-btn` in the `@media (max-width: 768px)` block, together with `css/mobile-responsive-fixes.css` line 329 - **URL:** https://latanda.online/configuracion.html ## 🔄 Steps to Reproduce 1. Log in on a phone. 2. Tap the profile picture, then \"Configuración\". 3. Look at the tab bar at the top. ## ✅ Expected Behavior Every tab label can be read and stays inside its own button. ## ❌ Actual Behavior All five tabs are squeezed into one row. At 411 px each button is 61 px wide, but \"Notificaciones\" with its icon needs 100 px plus padding. The labels run over their neighbours. **Cause:** The page sets `min-width: 100px` for the tabs on mobile. On touch de...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "bug",
-      "bounty",
-      "INDIGOAZUL/la-tanda-web"
-    ],
-    "repo_stars": 0,
-    "comments_count": 2,
-    "created_at": "2026-12-25T16:04:00Z",
-    "fetched_at": "2026-12-25T19:46:30+00:00",
-    "score": 27,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+12 low competition (2 comments)",
-      "+5 skill match (ai)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "INDIGOAZUL/la-tanda-web",
-      "number": 445,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "ba1e55e4da050e74",
-    "source": "github_bounty",
-    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
-    "url": "https://github.com/agenticgigs/skills/issues/12",
-    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
-    "budget_text": "$250",
-    "budget_usd_est": 250.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "verified-escrow",
-      "agenticgigs/skills"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-11-29T09:43:57Z",
-    "fetched_at": "2026-12-25T19:46:29+00:00",
-    "score": 57,
-    "score_reasons": [
-      "+28 solid budget ($250)",
-      "-8 stale (>7d)",
-      "+12 low competition (1 comments)",
-      "+10 skill match (ai, agent)",
-      "+15 verified escrow (Algora/Polar/Opire)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
-      "difficulty": "Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "repo": "agenticgigs/skills",
-      "number": 12,
-      "verified_escrow": true
-    }
-  },
-  {
-    "id": "8d3df2c5365d98df",
-    "source": "github_bounty",
-    "title": "[Micro-Task · 0.8× Replication] Independently verify #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
-    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
-    "summary": "### Why This Matters **Conjecture #219** (`cellular-complexity` · **SUBMITTED**, priority **`85.28`**, part of **META-04**) asks whether the newly discovered nitrogen-fixing organelle (**the nitroplast**) imports an algal methyltransferase to modify its ribosomal RNA — a flagship endosymbiosis target with public BioProject metadata ready to audit. `@orbitnorth` submitted the initial `T3_dnds_phylo` receipt (#16). **Independent `0.8×` (`12 pts`) replication by a second contributor is now open to flip this task from `SUBMITTED` → `VERIFIED`** and earn permanent `CONTRIBUTORS.md` & `CITATION.cff` credit! - **Task ID**: `conj_219__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_219__T3_dnds_phylo - **Star Map View**: https://lbd-literature-based-d...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "help wanted",
-      "good first issue",
-      "micro-task",
-      "cpu-only",
-      "LBD-Literature-Based-Discovery/conjecture-lab"
-    ],
-    "repo_stars": 0,
-    "comments_count": 2,
-    "created_at": "2026-12-20T04:59:33Z",
-    "fetched_at": "2026-12-25T19:46:29+00:00",
-    "score": 17,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (2 comments)",
-      "+10 skill match (api, dify)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 7,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "1f229ffca01f3581",
-    "source": "github_bounty",
-    "title": "[Micro-Task · 0.8× Replication] Independently verify #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
-    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
-    "summary": "### Why This Matters **Conjecture #252** (`animals-and-humans` · **SUBMITTED**, priority **`85.28`**, part of **META-10**) proposes that some pangolins and jerboas independently lost the widely conserved **PD-1** immune checkpoint receptor — a striking mammalian immunology puzzle with cached public BioProject data ready for immediate offline/CPU auditing. `@orbitnorth` submitted the initial `T3_dnds_phylo` receipt (#17). **Independent `0.8×` (`12 pts`) replication by a second contributor is now open to flip this task from `SUBMITTED` → `VERIFIED`** and earn permanent `CONTRIBUTORS.md` & `CITATION.cff` credit! - **Task ID**: `conj_252__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_252__T3_dnds_phylo - **Star Map View**: https://lbd-literature...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "help wanted",
-      "good first issue",
-      "micro-task",
-      "cpu-only",
-      "LBD-Literature-Based-Discovery/conjecture-lab"
-    ],
-    "repo_stars": 0,
-    "comments_count": 2,
-    "created_at": "2026-12-20T04:59:30Z",
-    "fetched_at": "2026-12-25T19:46:29+00:00",
-    "score": 12,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (2 comments)",
-      "+5 skill match (api)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 6,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "f8603b6d2e3965f3",
-    "source": "github_bounty",
-    "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ejemplo en Algora: hoy no sirve como ingreso",
-    "url": "https://github.com/kaelen-phoenix/zero/issues/242",
-    "summary": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción. ## Qué encontró La idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré: 1) Cómo funciona Algora: quien publica la recompensa paga solo cuando el PR se integra según sus criterios de aceptación. El contribuyente recibe el 100 % por Stripe Connect en 1 a 3 días hábiles. La comisión la paga la organización por encima del monto; según la página, figura un 9 %, un 11 % o un 19 % en el plan gratuito, así que hay que confirmarla. Algora incluye a Argentina en su lista de países de pago, y en marzo de 2026 Stripe sumó cuentas bancarias argentinas a Global Payouts. Técnicamente se podría cobrar desde acá. 2) El mercado se está cerrando para los agentes: - ESLint terminó en noviembre de 2026 su programa pago de co...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "zero:investigacion",
-      "kaelen-phoenix/zero"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-11-21T04:38:31Z",
-    "fetched_at": "2026-12-25T19:46:29+00:00",
-    "score": 7,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "+20 zero comments (early mover)",
-      "+5 skill match (agent)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "kaelen-phoenix/zero",
-      "number": 242,
       "verified_escrow": false
     }
   },
