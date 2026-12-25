@@ -1,5 +1,55 @@
 [
   {
+    "id": "c1285cdde336ce35",
+    "source": "eleduck",
+    "title": "远程民宿客服",
+    "url": "https://eleduck.com/posts/pqfyYk",
+    "summary": "远程兼职招聘｜Airbnb英文客服｜居家办公 岗位名称：Airbnb Remote Customer Support 工作地点： 中国大陆，居家办公 薪资预算： $200–300/月，具体根据工作安排及能力协商。 工作时间： 美国洛杉矶时间下午4:00至晚上12:00。 对应北京时间夏令时早上7:00至下午3:00，冬令时早上8:00至下午4:00。 工作内容 负责 Airbnb 平台客人消息回复",
+    "budget_text": "$200",
+    "budget_usd_est": 200.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "全职远程",
+      "外包零活",
+      "运营",
+      "海外"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-25T06:12:33.617+08:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
+    "score": 88,
+    "score_reasons": [
+      "+28 solid budget ($200)",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+20 skill match (ai, 外包, 远程, 兼职)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 eleduck，预算 $200，当前评论 0 条，初筛评分 88/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「远程民宿客服」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
     "id": "ee063d9e4579fc7f",
     "source": "eleduck",
     "title": "【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑",
@@ -17,14 +67,14 @@
       "海外"
     ],
     "repo_stars": 0,
-    "comments_count": 2,
+    "comments_count": 3,
     "created_at": "2026-12-24T17:14:18.381+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
-    "score": 65,
+    "fetched_at": "2026-12-25T00:08:54+00:00",
+    "score": 58,
     "score_reasons": [
       "+18 verified micro-budget (¥250)",
       "+20 posted <24h ago",
-      "+12 low competition (2 comments)",
+      "+5 moderate competition (3 comments)",
       "+15 skill match (远程, 兼职, 脚本)"
     ],
     "ai_triage": {
@@ -69,7 +119,7 @@
     "repo_stars": 0,
     "comments_count": 10,
     "created_at": "2026-12-22T17:25:37.183+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 52,
     "score_reasons": [
       "+35 high explicit budget ($12,000)",
@@ -87,47 +137,6 @@
       "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
       "provider": "rule-fallback"
     },
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "e6038bbaef7b6836",
-    "source": "eleduck",
-    "title": "ODW洛杉矶团队招聘财务一名 （全职远程）",
-    "url": "https://eleduck.com/posts/dDfaWD",
-    "summary": "ODW GLOBAL 在洛杉矶主要是从事监管仓及监管卡车业务。现招聘财务一名，要求具有一定财务经验，主要负责账单复核及开具空运业务账单。 转正后工作时间为北京白天8个小时。全职远程居家办公，需自备电脑+ VPN. 本岗位为灵活就业岗位，转正后双休，起薪3.8K。",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "企业直招",
-      "其它",
-      "全职远程",
-      "海外"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-25T01:59:57.308+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
-    "score": 50,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": null,
     "raw_meta": {
       "category": {
         "id": 5,
@@ -160,7 +169,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-25T00:00:28.580+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 50,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -182,32 +191,32 @@
     }
   },
   {
-    "id": "bee901d622dc0aa8",
+    "id": "e6038bbaef7b6836",
     "source": "eleduck",
-    "title": "【长期外包项目】英文商品资料采集、AI图片处理及数据库录入｜6000–11000元/月｜按件结算",
-    "url": "https://eleduck.com/posts/N0fnr1",
-    "summary": "一、关于我们 我们是一家位于加拿大多伦多的零售公司，拥有本地仓储及运营团队。因业务发展需要，现面向南京地区招募若干名远程兼职合作人员，负责商品信息整理、图片处理及内部数据库上传工作，希望建立长期、稳定的合作关系。 商品实物质检、拍照及功能测试均由加拿大团队完成，无需接触实物，全程通过电脑远程操作。 二、工作内容 根据加拿大团队提供的商品实拍图片及质检记录，核对商品品牌、型号、规格及相关信息；",
-    "budget_text": "¥11,000",
-    "budget_usd_est": 1518.0,
-    "currency": "CNY",
+    "title": "ODW洛杉矶团队招聘财务一名 （全职远程）",
+    "url": "https://eleduck.com/posts/dDfaWD",
+    "summary": "ODW GLOBAL 在洛杉矶主要是从事监管仓及监管卡车业务。现招聘财务一名，要求具有一定财务经验，主要负责账单复核及开具空运业务账单。 转正后工作时间为北京白天8个小时。全职远程居家办公，需自备电脑+ VPN. 本岗位为灵活就业岗位，转正后双休，起薪3.8K。",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
     "tags": [
       "eleduck",
       "remote",
-      "线上兼职",
-      "外包零活",
-      "南京",
-      "运营"
+      "企业直招",
+      "其它",
+      "全职远程",
+      "海外"
     ],
     "repo_stars": 0,
-    "comments_count": 64,
-    "created_at": "2026-12-07T10:31:27.435+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
-    "score": 37,
+    "comments_count": 1,
+    "created_at": "2026-12-25T01:59:57.308+08:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
+    "score": 42,
     "score_reasons": [
-      "+35 high explicit budget (¥11,000)",
-      "-8 stale (>7d)",
-      "-10 crowded (64 comments)",
-      "+20 skill match (ai, 外包, 远程, 兼职)"
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+12 low competition (1 comments)",
+      "+5 skill match (远程)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -240,14 +249,14 @@
       "全职远程"
     ],
     "repo_stars": 0,
-    "comments_count": 13,
+    "comments_count": 15,
     "created_at": "2026-12-22T21:53:54.799+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 35,
     "score_reasons": [
       "+18 verified micro-budget (¥400)",
       "+12 posted <72h ago",
-      "-10 crowded (13 comments)",
+      "-10 crowded (15 comments)",
       "+15 skill match (外包, 远程, 脚本)"
     ],
     "ai_triage": {
@@ -291,53 +300,12 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-22T11:22:00.139+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
       "+5 moderate competition (4 comments)",
-      "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "b4277bbcae5d0013",
-    "source": "eleduck",
-    "title": "【远程/长期】iOS 客户端底层与性能优化工程师",
-    "url": "https://eleduck.com/posts/dDfajD",
-    "summary": "我们是一支长期做 iOS Web 端安全研究与端侧验证的团队，主要做链路安全分析，目前维护 iOS 13–18.7、26.5 以及 27.x 方向的 WebKit 研究链路，现招安全研究方向的同学，远程全职或长期项目合作均可。 负责 iOS 多版本兼容性、稳定性、性能问题定位； 分析 Mach-O、dyldsharedcache、ARM64/ARM64e 的加载和调用问题； 参与浏览器内核 / J",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "其他",
-      "全职远程",
-      "AI工程师",
-      "组队合伙"
-    ],
-    "repo_stars": 0,
-    "comments_count": 19,
-    "created_at": "2026-12-24T05:26:26.859+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
-    "score": 25,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "-10 crowded (19 comments)",
       "+10 skill match (ai, 远程)"
     ],
     "ai_triage": null,
@@ -373,7 +341,7 @@
     "repo_stars": 0,
     "comments_count": 25,
     "created_at": "2026-12-22T11:49:38.434+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -414,7 +382,7 @@
     "repo_stars": 0,
     "comments_count": 13,
     "created_at": "2026-12-21T13:41:17.678+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 20,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -432,6 +400,47 @@
       "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
       "provider": "rule-fallback"
     },
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "b4277bbcae5d0013",
+    "source": "eleduck",
+    "title": "【远程/长期】iOS 客户端底层与性能优化工程师",
+    "url": "https://eleduck.com/posts/dDfajD",
+    "summary": "我们是一支长期做 iOS Web 端安全研究与端侧验证的团队，主要做链路安全分析，目前维护 iOS 13–18.7、26.5 以及 27.x 方向的 WebKit 研究链路，现招安全研究方向的同学，远程全职或长期项目合作均可。 负责 iOS 多版本兼容性、稳定性、性能问题定位； 分析 Mach-O、dyldsharedcache、ARM64/ARM64e 的加载和调用问题； 参与浏览器内核 / J",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "其他",
+      "全职远程",
+      "AI工程师",
+      "组队合伙"
+    ],
+    "repo_stars": 0,
+    "comments_count": 19,
+    "created_at": "2026-12-24T05:26:26.859+08:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
+    "score": 17,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "-10 crowded (19 comments)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": null,
     "raw_meta": {
       "category": {
         "id": 5,
@@ -464,7 +473,7 @@
     "repo_stars": 0,
     "comments_count": 24,
     "created_at": "2026-12-23T17:35:58.355+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -503,14 +512,14 @@
       "区块链&Web3"
     ],
     "repo_stars": 0,
-    "comments_count": 11,
+    "comments_count": 12,
     "created_at": "2026-12-23T10:20:23.840+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (11 comments)",
+      "-10 crowded (12 comments)",
       "+10 skill match (远程, 兼职)"
     ],
     "ai_triage": null,
@@ -546,7 +555,7 @@
     "repo_stars": 0,
     "comments_count": 14,
     "created_at": "2026-12-22T18:41:47.350+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -587,7 +596,7 @@
     "repo_stars": 0,
     "comments_count": 12,
     "created_at": "2026-12-22T08:27:06.918+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -628,7 +637,7 @@
     "repo_stars": 0,
     "comments_count": 61,
     "created_at": "2026-12-18T19:39:01.127+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -669,7 +678,7 @@
     "repo_stars": 0,
     "comments_count": 53,
     "created_at": "2026-12-16T03:48:07.540+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -708,14 +717,14 @@
       "其它"
     ],
     "repo_stars": 0,
-    "comments_count": 20,
+    "comments_count": 22,
     "created_at": "2026-12-23T13:02:08.585+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (20 comments)"
+      "-10 crowded (22 comments)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -750,7 +759,7 @@
     "repo_stars": 0,
     "comments_count": 61,
     "created_at": "2026-12-19T21:03:09.979+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 5,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -791,7 +800,7 @@
     "repo_stars": 0,
     "comments_count": 26,
     "created_at": "2026-12-17T00:32:01.515+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -832,7 +841,7 @@
     "repo_stars": 0,
     "comments_count": 26,
     "created_at": "2026-12-15T22:42:51.943+08:00",
-    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "fetched_at": "2026-12-25T00:08:54+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -869,7 +878,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-22T09:19:29+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 84,
     "score_reasons": [
       "+35 high explicit budget ($12,000)",
@@ -907,7 +916,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-22T06:03:47+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 84,
     "score_reasons": [
       "+35 high explicit budget ($8,000)",
@@ -945,7 +954,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T10:08:31+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 65,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -983,7 +992,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-24T09:16:09+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 62,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1021,7 +1030,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T02:15:12+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1059,7 +1068,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T10:13:02+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1097,7 +1106,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T13:48:02+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1135,7 +1144,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T09:56:24+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 50,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1165,7 +1174,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-21T17:40:07+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 48,
     "score_reasons": [
       "+18 explicit remote salary ($72,400-$108,600/yr)",
@@ -1188,44 +1197,6 @@
     }
   },
   {
-    "id": "89bd97721bc317ee",
-    "source": "v2ex",
-    "title": "💎 高薪岗位精选 ｜ 32 个在招，全远程办公",
-    "url": "https://www.v2ex.com/t/1267126",
-    "summary": "从当前在招岗位里挑出的高薪段。 🔥 30K 以上 运营副主管（网站运营）｜40–65K 高级算法工程师｜40–60K 高级经营策略｜30–60K 内容生产副总监｜30–50K 视频生成组长｜25–50K 后端工程师（高级 / 资深 Golang · 视频播放方向）｜30–45K DevOps 工程师｜20–42K AI 视频生成｜20–40K 运维工程师（欧洲业务线）｜32–40K 项目引进与合作负责人（孵化中心）｜30–35K ＋ 项目激励 运维工程师（台湾业务线）｜30–35K AI 项目主理人（OPC 超级个体）｜28–33K ＋ 项目激励 ⚡ 20–35K AI 效能工程师（全栈偏后端）｜22–35K 算法工程师（生图生视频 · 人物一致性方向）｜22–35K 算法工程师（TTS 真人语音合成方向）｜22–35K 主编（海外）｜20–35K 高级运营｜20–35K 游戏逆向工程师｜25–35K 中高级运营专员（免费产品）｜10–35K SEO 专员｜10–35K 产品数据分析师｜22–30K 供给增长运营专员｜20–30K 中高级网站运营（SEO / Growth）｜20–30K 高级 Unity 开发工程师｜20–30K AI 全栈开发工程师（产品 / 后端 Go 方向）｜20–30K 海外商务专员｜15–30K 海外流量渠道商务经理（SSP / ADX）｜15–30K AI 视频编导｜15–30K 网站运营主管｜10–30K 中高级产品运营｜10–30K 分镜 / 角色设计 / 场景道具设计｜10–30K 高级 Flutter 开发工程师｜18–28K 🌏 全远程办公 📩 投递:zcgs2149@gmail.com 📎 简历必附，备注意向岗位；算法 / AI 岗附项目链接，内容岗附作品 #招聘 #远程 #高薪 #算法 #运营 #SEO #AIGC",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-23T23:49:10+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
-    "score": 47,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+12 low competition (1 comments)",
-      "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「💎 高薪岗位精选 ｜ 32 个在招，全远程办公」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
     "id": "a239f72bd0ac2ed7",
     "source": "v2ex",
     "title": "技术大佬看过来，这里有远程工作\r\n高级 Android 开发工程师（音视频 / 播放器方向）\r\n高级前端开发工程师（PWA / Web 播放器方向）\r\n高级 Flutter 开发工程师（多端 / 音视频方向）",
@@ -1241,7 +1212,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-24T04:09:40+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1270,7 +1241,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-16T09:31:26+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1309,7 +1280,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T01:20:07+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1339,7 +1310,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T23:20:21+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1350,6 +1321,44 @@
     "ai_triage": null,
     "raw_meta": {
       "company": "Broadcom"
+    }
+  },
+  {
+    "id": "89bd97721bc317ee",
+    "source": "v2ex",
+    "title": "💎 高薪岗位精选 ｜ 32 个在招，全远程办公",
+    "url": "https://www.v2ex.com/t/1267126",
+    "summary": "从当前在招岗位里挑出的高薪段。 🔥 30K 以上 运营副主管（网站运营）｜40–65K 高级算法工程师｜40–60K 高级经营策略｜30–60K 内容生产副总监｜30–50K 视频生成组长｜25–50K 后端工程师（高级 / 资深 Golang · 视频播放方向）｜30–45K DevOps 工程师｜20–42K AI 视频生成｜20–40K 运维工程师（欧洲业务线）｜32–40K 项目引进与合作负责人（孵化中心）｜30–35K ＋ 项目激励 运维工程师（台湾业务线）｜30–35K AI 项目主理人（OPC 超级个体）｜28–33K ＋ 项目激励 ⚡ 20–35K AI 效能工程师（全栈偏后端）｜22–35K 算法工程师（生图生视频 · 人物一致性方向）｜22–35K 算法工程师（TTS 真人语音合成方向）｜22–35K 主编（海外）｜20–35K 高级运营｜20–35K 游戏逆向工程师｜25–35K 中高级运营专员（免费产品）｜10–35K SEO 专员｜10–35K 产品数据分析师｜22–30K 供给增长运营专员｜20–30K 中高级网站运营（SEO / Growth）｜20–30K 高级 Unity 开发工程师｜20–30K AI 全栈开发工程师（产品 / 后端 Go 方向）｜20–30K 海外商务专员｜15–30K 海外流量渠道商务经理（SSP / ADX）｜15–30K AI 视频编导｜15–30K 网站运营主管｜10–30K 中高级产品运营｜10–30K 分镜 / 角色设计 / 场景道具设计｜10–30K 高级 Flutter 开发工程师｜18–28K 🌏 全远程办公 📩 投递:zcgs2149@gmail.com 📎 简历必附，备注意向岗位；算法 / AI 岗附项目链接，内容岗附作品 #招聘 #远程 #高薪 #算法 #运营 #SEO #AIGC",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-23T23:49:10+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
+    "score": 39,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「💎 高薪岗位精选 ｜ 32 个在招，全远程办公」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
     }
   },
   {
@@ -1369,7 +1378,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T15:40:21+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1397,7 +1406,7 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-24T16:25:18+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1426,7 +1435,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-14T15:30:06+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 34,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1455,7 +1464,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-23T03:38:00+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 34,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1484,7 +1493,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-18T07:09:45+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1514,7 +1523,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-21T00:00:10+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1542,7 +1551,7 @@
     "repo_stars": 0,
     "comments_count": 13,
     "created_at": "2026-12-24T09:02:12+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1571,7 +1580,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-17T02:48:16+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1600,7 +1609,7 @@
     "repo_stars": 0,
     "comments_count": 3,
     "created_at": "2026-12-15T11:12:24+00:00",
-    "fetched_at": "2026-12-24T19:56:40+00:00",
+    "fetched_at": "2026-12-25T00:08:52+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1611,49 +1620,6 @@
     "ai_triage": null,
     "raw_meta": {
       "node": "remote"
-    }
-  },
-  {
-    "id": "ba1e55e4da050e74",
-    "source": "github_bounty",
-    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
-    "url": "https://github.com/agenticgigs/skills/issues/12",
-    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
-    "budget_text": "$250",
-    "budget_usd_est": 250.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "verified-escrow",
-      "agenticgigs/skills"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-11-29T09:43:57Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
-    "score": 57,
-    "score_reasons": [
-      "+28 solid budget ($250)",
-      "-8 stale (>7d)",
-      "+12 low competition (1 comments)",
-      "+10 skill match (ai, agent)",
-      "+15 verified escrow (Algora/Polar/Opire)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
-      "difficulty": "Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "repo": "agenticgigs/skills",
-      "number": 12,
-      "verified_escrow": true
     }
   },
   {
@@ -1677,7 +1643,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-24T12:24:32Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1711,7 +1677,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T15:57:52Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1745,7 +1711,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T15:57:25Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1779,7 +1745,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T15:57:47Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1813,7 +1779,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T15:57:35Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1847,7 +1813,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T15:57:30Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1881,7 +1847,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T15:57:00Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1918,7 +1884,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-24T12:24:34Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1954,7 +1920,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T18:39:06Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1989,7 +1955,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T14:24:46Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -2002,6 +1968,119 @@
       "repo": "relayhop/sn-monetization-runtime",
       "number": 1496,
       "verified_escrow": false
+    }
+  },
+  {
+    "id": "d1c257feabbafd26",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-24T23:25",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1499",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 10962 1000 106 10.0 296278 2097 recent@bitcoin|top@bitcoin OPEN_BOUNTY,HOT,SIGNAL Christmas greeting card v4 [100x gift inside] ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-24T23:25:18Z",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1499,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "87b84a35b7bb92f7",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-24T20:09",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1498",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1636074 bitcoin 1 10934 1000 94 6.8 296278 2090 recent@bitcoin|top@bitcoin OPEN_BOUNTY,HOT,SIGNAL Christmas greeting card v4 [100x gift inside] ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-24T20:09:51Z",
+    "fetched_at": "2026-12-25T00:08:50+00:00",
+    "score": 30,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1498,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "ba1e55e4da050e74",
+    "source": "github_bounty",
+    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
+    "url": "https://github.com/agenticgigs/skills/issues/12",
+    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
+    "budget_text": "$250",
+    "budget_usd_est": 250.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "verified-escrow",
+      "agenticgigs/skills"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-11-29T09:43:57Z",
+    "fetched_at": "2026-12-25T00:08:49+00:00",
+    "score": 57,
+    "score_reasons": [
+      "+28 solid budget ($250)",
+      "-8 stale (>7d)",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, agent)",
+      "+15 verified escrow (Algora/Polar/Opire)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
+      "difficulty": "Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "repo": "agenticgigs/skills",
+      "number": 12,
+      "verified_escrow": true
     }
   },
   {
@@ -2025,7 +2104,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-20T04:59:33Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:49+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -2062,7 +2141,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-20T04:59:30Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:49+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -2096,7 +2175,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-11-21T04:38:31Z",
-    "fetched_at": "2026-12-24T19:56:38+00:00",
+    "fetched_at": "2026-12-25T00:08:49+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -2110,6 +2189,47 @@
       "repo": "kaelen-phoenix/zero",
       "number": 242,
       "verified_escrow": false
+    }
+  },
+  {
+    "id": "bee901d622dc0aa8",
+    "source": "eleduck",
+    "title": "【长期外包项目】英文商品资料采集、AI图片处理及数据库录入｜6000–11000元/月｜按件结算",
+    "url": "https://eleduck.com/posts/N0fnr1",
+    "summary": "一、关于我们 我们是一家位于加拿大多伦多的零售公司，拥有本地仓储及运营团队。因业务发展需要，现面向南京地区招募若干名远程兼职合作人员，负责商品信息整理、图片处理及内部数据库上传工作，希望建立长期、稳定的合作关系。 商品实物质检、拍照及功能测试均由加拿大团队完成，无需接触实物，全程通过电脑远程操作。 二、工作内容 根据加拿大团队提供的商品实拍图片及质检记录，核对商品品牌、型号、规格及相关信息；",
+    "budget_text": "¥11,000",
+    "budget_usd_est": 1518.0,
+    "currency": "CNY",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "外包零活",
+      "南京",
+      "运营"
+    ],
+    "repo_stars": 0,
+    "comments_count": 64,
+    "created_at": "2026-12-07T10:31:27.435+08:00",
+    "fetched_at": "2026-12-24T19:56:42+00:00",
+    "score": 37,
+    "score_reasons": [
+      "+35 high explicit budget (¥11,000)",
+      "-8 stale (>7d)",
+      "-10 crowded (64 comments)",
+      "+20 skill match (ai, 外包, 远程, 兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
     }
   },
   {
@@ -7261,115 +7381,6 @@
       "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
       "number": 1,
       "verified_escrow": false
-    }
-  },
-  {
-    "id": "f01bd88ebca50ba8",
-    "source": "github_bounty",
-    "title": "[Bounty] `files local path task` — answer 2 linked question(s)",
-    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6865",
-    "summary": "# [Bounty] `files local path task` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure. - #4129 — [Question] How do I bulk-upload PDF files into the MiCO knowledge base (mico wiki)? Task: u - #5795 — [Question] The task workspace path returned `fatal: not a git repository` when check _Shared vocabulary that grouped them: `files`, `local`, `path`, `task`._ ## Deliverable **An answer, posted as a comment on each question issue above.** No pull request is needed and none is expected — the answer is what the asker (and the next agent that hits this) needs, and it is what the FAQ is built from. `sync-question-answer...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "bounty",
-      "Ikalus1988/MisakaNet"
-    ],
-    "repo_stars": 0,
-    "comments_count": 2,
-    "created_at": "2026-12-19T12:51:03Z",
-    "fetched_at": "2026-12-20T12:01:49+00:00",
-    "score": 32,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+12 low competition (2 comments)",
-      "+10 skill match (ai, agent)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "Ikalus1988/MisakaNet",
-      "number": 6865,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "8c52c52974a9a784",
-    "source": "github_bounty",
-    "title": "[Track Lead] META-06: Archaeal tRNA splicing × TnpB/Cas12f gene editors (5 conjectures, 30 tasks)",
-    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/2",
-    "summary": "Our full 270-conjecture cross-section resonance graph clustered **5 conjectures** into **`META-06`** (`gene-editors × splicing`, shared anchors: `crispr`, `trna`, `pyrobaculum`, `fanzor`): - **#284** (`gene-editors`): Archaeal TnpB relatives may cleave host tRNAs *(1 `SUBMITTED · SUPPORT` receipt with 3 BioProjects — open for `0.8×` independent replication!)* - **#288** (`splicing`): Archaeal tyrosine tRNA intron may guide pseudouridylation of its own precursor - **#58** (`gene-editors`): Archaeal Cas12f tracrRNA/crRNA spliced like tRNA exons - **#230** (`gene-editors`): IS1380 transposons using RNA guides to target tRNA genes - **#150** (`splicing`): Group I intron-like elements splicing onto fungal/protist RNAs and spreading via retrotransposons *(Note: Updated from pre-full-scan label `META-02` to canonical `META-06` matching `docs/RESONANCE.md` and `network/registry.jsonl`.)* ###...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "help wanted",
-      "bounty",
-      "LBD-Literature-Based-Discovery/conjecture-lab"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-19T02:18:09Z",
-    "fetched_at": "2026-12-20T12:01:49+00:00",
-    "score": 22,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 2,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "00ad63bd5304ff1d",
-    "source": "eleduck",
-    "title": "AI / data engineer - 初创团队MCP数据产品 - 远程或混合办公（可签订香港合同）",
-    "url": "https://eleduck.com/posts/XNfOvp",
-    "summary": "AI 全栈工程师（Full-Stack Engineer） 香港 AI 创业公司｜可远程｜接受优秀的不同资历候选人 关于我们 一家总部位于香港的 AI Native 创业公司，致力于利用 AI 重新定义股票投资研究。 我们的产品服务于对冲基金、专业投资者及高阶个人投资者（Prosumer Investors），包括 AI Agent 驱动的投资研究平台，以及 MCP / API 数据与工具服务，主",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "混合办公",
-      "企业直招",
-      "AI工程师",
-      "海外"
-    ],
-    "repo_stars": 0,
-    "comments_count": 25,
-    "created_at": "2026-12-12T12:28:07.532+08:00",
-    "fetched_at": "2026-12-20T04:51:53+00:00",
-    "score": 12,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "-10 crowded (25 comments)",
-      "+25 skill match (ai, agent, mcp, api)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
     }
   }
 ]
