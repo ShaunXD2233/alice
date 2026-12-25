@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-25T13:36:25+00:00"
+    "generated_at": "2026-12-25T19:46:33+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,19 +17,19 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 11,
-    "estimated_pool_usd": 36552.55,
+    "high_score_count": 10,
+    "estimated_pool_usd": 36587.05,
     "source_breakdown": {
       "github_bounty": 8,
-      "v2ex": 10,
+      "v2ex": 9,
       "eleduck": 10,
-      "remoteok": 2
+      "remoteok": 3
     },
-    "updated_utc": "2026-12-25T13:36:25+00:00",
-    "updated_cst": "2026-12-25 21:36 CST",
-    "last_run_fetched": 56,
-    "last_run_new": 10,
-    "last_run_triaged": 2
+    "updated_utc": "2026-12-25T19:46:33+00:00",
+    "updated_cst": "2026-12-26 03:46 CST",
+    "last_run_fetched": 55,
+    "last_run_new": 3,
+    "last_run_triaged": 0
   },
   "items": [
     {
@@ -86,7 +86,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T09:19:29+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "fetched_at": "2026-12-25T19:46:31+00:00",
       "score": 77,
       "score_reasons": [
         "+35 high explicit budget ($12,000)",
@@ -120,7 +120,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T06:03:47+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "fetched_at": "2026-12-25T19:46:31+00:00",
       "score": 77,
       "score_reasons": [
         "+35 high explicit budget ($8,000)",
@@ -190,14 +190,14 @@
         "运营",
         "海外"
       ],
-      "comments_count": 3,
+      "comments_count": 4,
       "created_at": "2026-12-25T16:13:36.879+08:00",
-      "fetched_at": "2026-12-25T13:36:25+00:00",
+      "fetched_at": "2026-12-25T19:46:33+00:00",
       "score": 70,
       "score_reasons": [
         "+35 high explicit budget (¥3,000)",
         "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
+        "+5 moderate competition (4 comments)",
         "+10 skill match (远程, 脚本)"
       ],
       "ai_triage": {
@@ -364,43 +364,6 @@
       }
     },
     {
-      "id": "a331501c5691c54e",
-      "source": "eleduck",
-      "title": "【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议",
-      "url": "https://eleduck.com/posts/gYf3d3",
-      "summary": "【项目】娱乐直播工会内部工具：运营上传两位主播的截图、短视频回放和后台数据，工具自动调用多模态大模型，生成\"画面/话术/互动\"逐项对比诊断报告，指出最可能影响进入率和停留的问题，并给出调整动作与 A/B 测试方案。 【功能范围】网页版；上传表单（截图/短视频/后台指标）；后端拼接提示词调用豆包或通义多模态 API；自动生成结构化报告并落库，历史可回看；提示词模板可后台改。 【合作方式】先做一个\"上",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "企业直招",
-        "AI工程师",
-        "线上兼职"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-21T15:56:59.897+08:00",
-      "fetched_at": "2026-12-21T08:48:13+00:00",
-      "score": 65,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+20 skill match (ai, api, 远程, 兼职)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「【远程兼职】主播直播间 AI 诊断网页工具｜找个人开发者｜预算面议」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "5a2d4c06148cb5e9",
       "source": "github_bounty",
       "title": "🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [",
@@ -419,7 +382,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-25T00:58:23Z",
-      "fetched_at": "2026-12-25T13:36:21+00:00",
+      "fetched_at": "2026-12-25T19:46:30+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -494,7 +457,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-25T13:36:20+00:00",
+      "fetched_at": "2026-12-25T19:46:29+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -529,7 +492,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T10:08:31+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "fetched_at": "2026-12-25T19:46:31+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -563,7 +526,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-25T08:43:34+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "fetched_at": "2026-12-25T19:46:31+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -621,40 +584,6 @@
       }
     },
     {
-      "id": "c3be8d9c68105c38",
-      "source": "v2ex",
-      "title": "线上岗位，技术大佬看过来\r\n后端工程师（高级/资深 Golang 开发工程师-视频播放方向）\r\n薪资范围 30-45k · 远程\r\n高级算法工程师 40-60k · 远程",
-      "url": "https://www.v2ex.com/t/1267386",
-      "summary": "后端工程师（高级/资深 Golang 开发工程师-视频播放方向） 薪资范围 30-45k · 远程 岗位职责： 1. 负责短剧、长短视频平台后端核心服务的设计与开发，包括播放、会员、支付、内容分发等业务模块； 2. 负责播放链路的后端优化：播放地址签发与鉴权、多 CDN 调度与选线、地域优先、失败重试与降级，持续提升首帧速度和播放成功率； 3. 负责视频资源库、转码、切片（HLS/DASH）、防盗链、加密等媒体处理链路的建设与维护； 4. 参与多站点（站群）统一架构建设，抽象公共服务，支持多产品快速复制上线； 5. 负责高并发场景下的性能优化、容量评估和故障排查，保障线上服务稳定； 6. 参与技术方案评审和代码评审，沉淀技术规范，带",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-24T13:48:02+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「线上岗位，技术大佬看过来\r\n后端工程师（高级/资深 Golang 开发工程师-视频播放方向）\r\n薪资范围 30-45k · 远程\r\n高级算法工程师 40-60k · 远程」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "46d4e82bbb311dca",
       "source": "v2ex",
       "title": "AI 短剧工作感兴趣的看这里（全远程办公）\r\nAI 短剧制作/AI 短剧编剧/AI 短剧工程师/AI 短剧导演/AI 短剧剧本审核专员（剧审）",
@@ -669,7 +598,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-25T03:45:20+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "fetched_at": "2026-12-25T19:46:31+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -846,7 +775,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-24T09:16:09+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "fetched_at": "2026-12-25T19:46:31+00:00",
       "score": 54,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -957,7 +886,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T08:20:20+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "fetched_at": "2026-12-25T19:46:31+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -966,6 +895,44 @@
         "+15 skill match (ai, llm, api)"
       ],
       "ai_triage": null
+    },
+    {
+      "id": "ee063d9e4579fc7f",
+      "source": "eleduck",
+      "title": "【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑",
+      "url": "https://eleduck.com/posts/BafvRD",
+      "summary": "关于我们 我们是一家非洲地接社，业务涵盖坦桑尼亚、肯尼亚及其他非洲目的地。我们希望招募1位能独立创作内容的伙伴，面向中国游客制作小红书、视频号等平台的原创短视频。 合作内容 公司提供部分非洲实拍素材及产品资料，创作者需根据选题自主搜集、筛选并补充真实且具有合法使用授权的网络素材，完成视频剪辑，无需外出拍摄。 独立完成选题、脚本、素材筛选、剪辑、字幕、封面及成片交付；每条约30–60秒。 题材包括旅",
+      "budget_text": "¥250",
+      "budget_usd_est": 34.5,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "企业直招",
+        "运营",
+        "海外"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-24T17:14:18.381+08:00",
+      "fetched_at": "2026-12-25T19:46:33+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+18 verified micro-budget (¥250)",
+        "+12 posted <72h ago",
+        "+5 moderate competition (3 comments)",
+        "+15 skill match (远程, 兼职, 脚本)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 ¥250，当前评论 1 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
     },
     {
       "id": "075d04aaa88fa045",
@@ -1083,6 +1050,41 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
         "pitch_draft": "Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "27384bbab3b37420",
+      "source": "remoteok",
+      "title": "Frontend Engineer @ Airalo",
+      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "summary": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, bu",
+      "budget_text": "$72,400-$108,600/yr",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "programming"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-21T17:40:07+00:00",
+      "fetched_at": "2026-12-25T13:36:23+00:00",
+      "score": 48,
+      "score_reasons": [
+        "+18 explicit remote salary ($72,400-$108,600/yr)",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 remoteok，预算 $72,400-$108,600/yr，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "3-8h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
+        "pitch_draft": "Hi! Regarding 'Frontend Engineer @ Airalo' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
