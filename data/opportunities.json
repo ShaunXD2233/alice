@@ -1,40 +1,39 @@
 [
   {
-    "id": "c98062d1e6cc50dc",
+    "id": "c11b6ce168a51524",
     "source": "eleduck",
-    "title": "【全职远程｜旅游行业】新媒体运营（0到1）｜3000元底薪+客资提成",
-    "url": "https://eleduck.com/posts/EQfZJp",
-    "summary": "关于我们 我们是一家非洲地接社，业务涵盖坦桑尼亚、肯尼亚及其他非洲目的地。现招募一位具备账号从0到1运营经验的伙伴，负责小红书、视频号等平台的内容运营及推广，实现精准客资获取。 岗位职责 账号运营：独立负责账号定位、内容规划、选题策划、发布及日常维护。 内容创作：独立完成短视频脚本、素材搜集、剪辑、字幕、封面及图文笔记制作。公司提供部分非洲实拍素材及产品资料，需根据选题自主搜集、筛选并补充真实且具",
-    "budget_text": "¥3,000",
-    "budget_usd_est": 414.0,
-    "currency": "CNY",
+    "title": "Airbnb Remote Customer Support 远程线上客服兼职",
+    "url": "https://eleduck.com/posts/z1fLxj",
+    "summary": "工作地点： 中国大陆，居家办公 薪资预算： $200–300/月，具体根据能力协商。 （因为是线上兼职工作，工作量没有很大，但时间是硬性要求需要周一到周天都在线，你也可以同时做别的兼职，所以喷子勿扰，谢谢了） 工作时间： 美国洛杉矶时间下午4:00至晚上12:00。 （对应北京时间夏令时早上7:00至下午3:00，冬令时早上8:00至下午4:00。） 工作内容： 1. 负责 Airbnb 平台",
+    "budget_text": "$200",
+    "budget_usd_est": 200.0,
+    "currency": "USD",
     "tags": [
       "eleduck",
       "remote",
-      "全职远程",
-      "企业直招",
-      "运营",
-      "海外"
+      "线下兼职",
+      "外包零活",
+      "运营"
     ],
     "repo_stars": 0,
-    "comments_count": 4,
-    "created_at": "2026-12-25T16:13:36.879+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
-    "score": 70,
+    "comments_count": 7,
+    "created_at": "2026-12-26T09:45:13.788+08:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
+    "score": 58,
     "score_reasons": [
-      "+35 high explicit budget (¥3,000)",
+      "+28 solid budget ($200)",
       "+20 posted <24h ago",
-      "+5 moderate competition (4 comments)",
-      "+10 skill match (远程, 脚本)"
+      "-10 crowded (7 comments)",
+      "+20 skill match (ai, 外包, 远程, 兼职)"
     ],
     "ai_triage": {
-      "summary_zh": "来自 eleduck，预算 ¥3,000，当前评论 3 条，初筛评分 70/100。",
+      "summary_zh": "来自 eleduck，预算 $200，当前评论 7 条，初筛评分 58/100。",
       "difficulty": "Easy-Medium",
       "estimated_hours": "2-6h",
       "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
       "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「【全职远程｜旅游行业】新媒体运营（0到1）｜3000元底薪+客资提成」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "低风险",
+      "pitch_draft": "你好，看到你发布的「Airbnb Remote Customer Support 远程线上客服兼职」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
       "provider": "rule-fallback"
     },
     "raw_meta": {
@@ -67,14 +66,14 @@
       "技术/开源"
     ],
     "repo_stars": 0,
-    "comments_count": 0,
+    "comments_count": 2,
     "created_at": "2026-12-26T11:36:43.731+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
-    "score": 65,
+    "fetched_at": "2026-12-26T12:53:55+00:00",
+    "score": 57,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
+      "+12 low competition (2 comments)",
       "+20 skill match (外包, 远程, 兼职, 自动化)"
     ],
     "ai_triage": {
@@ -100,89 +99,40 @@
     }
   },
   {
-    "id": "c11b6ce168a51524",
+    "id": "c98062d1e6cc50dc",
     "source": "eleduck",
-    "title": "Airbnb Remote Customer Support 远程线上客服兼职",
-    "url": "https://eleduck.com/posts/z1fLxj",
-    "summary": "工作地点： 中国大陆，居家办公 薪资预算： $200–300/月，具体根据能力协商。 （因为是线上兼职工作，工作量没有很大，但时间是硬性要求需要周一到周天都在线，你也可以同时做别的兼职，所以喷子勿扰，谢谢了） 工作时间： 美国洛杉矶时间下午4:00至晚上12:00。 （对应北京时间夏令时早上7:00至下午3:00，冬令时早上8:00至下午4:00。） 工作内容： 1. 负责 Airbnb 平台",
-    "budget_text": "$200",
-    "budget_usd_est": 200.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线下兼职",
-      "外包零活",
-      "运营"
-    ],
-    "repo_stars": 0,
-    "comments_count": 7,
-    "created_at": "2026-12-26T09:45:13.788+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
-    "score": 58,
-    "score_reasons": [
-      "+28 solid budget ($200)",
-      "+20 posted <24h ago",
-      "-10 crowded (7 comments)",
-      "+20 skill match (ai, 外包, 远程, 兼职)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 eleduck，预算 $200，当前评论 7 条，初筛评分 58/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「Airbnb Remote Customer Support 远程线上客服兼职」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "ee063d9e4579fc7f",
-    "source": "eleduck",
-    "title": "【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑",
-    "url": "https://eleduck.com/posts/BafvRD",
-    "summary": "关于我们 我们是一家非洲地接社，业务涵盖坦桑尼亚、肯尼亚及其他非洲目的地。我们希望招募1位能独立创作内容的伙伴，面向中国游客制作小红书、视频号等平台的原创短视频。 合作内容 公司提供部分非洲实拍素材及产品资料，创作者需根据选题自主搜集、筛选并补充真实且具有合法使用授权的网络素材，完成视频剪辑，无需外出拍摄。 独立完成选题、脚本、素材筛选、剪辑、字幕、封面及成片交付；每条约30–60秒。 题材包括旅",
-    "budget_text": "¥250",
-    "budget_usd_est": 34.5,
+    "title": "【全职远程｜旅游行业】新媒体运营（0到1）｜3000元底薪+客资提成",
+    "url": "https://eleduck.com/posts/EQfZJp",
+    "summary": "关于我们 我们是一家非洲地接社，业务涵盖坦桑尼亚、肯尼亚及其他非洲目的地。现招募一位具备账号从0到1运营经验的伙伴，负责小红书、视频号等平台的内容运营及推广，实现精准客资获取。 岗位职责 账号运营：独立负责账号定位、内容规划、选题策划、发布及日常维护。 内容创作：独立完成短视频脚本、素材搜集、剪辑、字幕、封面及图文笔记制作。公司提供部分非洲实拍素材及产品资料，需根据选题自主搜集、筛选并补充真实且具",
+    "budget_text": "¥3,000",
+    "budget_usd_est": 414.0,
     "currency": "CNY",
     "tags": [
       "eleduck",
       "remote",
-      "线上兼职",
+      "全职远程",
       "企业直招",
       "运营",
       "海外"
     ],
     "repo_stars": 0,
-    "comments_count": 4,
-    "created_at": "2026-12-24T17:14:18.381+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
-    "score": 50,
+    "comments_count": 8,
+    "created_at": "2026-12-25T16:13:36.879+08:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
+    "score": 47,
     "score_reasons": [
-      "+18 verified micro-budget (¥250)",
+      "+35 high explicit budget (¥3,000)",
       "+12 posted <72h ago",
-      "+5 moderate competition (4 comments)",
-      "+15 skill match (远程, 兼职, 脚本)"
+      "-10 crowded (8 comments)",
+      "+10 skill match (远程, 脚本)"
     ],
     "ai_triage": {
-      "summary_zh": "来自 eleduck，预算 ¥250，当前评论 1 条，初筛评分 65/100。",
+      "summary_zh": "来自 eleduck，预算 ¥3,000，当前评论 3 条，初筛评分 70/100。",
       "difficulty": "Easy-Medium",
       "estimated_hours": "2-6h",
       "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
       "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "pitch_draft": "你好，看到你发布的「【全职远程｜旅游行业】新媒体运营（0到1）｜3000元底薪+客资提成」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
       "red_flags": "低风险",
       "provider": "rule-fallback"
     },
@@ -217,7 +167,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-26T10:46:38.092+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -239,32 +189,32 @@
     }
   },
   {
-    "id": "bb4c1e2bb1ce4541",
+    "id": "d09032c88763e69c",
     "source": "eleduck",
-    "title": "【项目制】寻懂谷歌技术SEO的全栈开发：搭建海外工程机械零件知识库独立站（5000–8000页 + 防爬虫）",
-    "url": "https://eleduck.com/posts/ZXf8dz",
-    "summary": "一、项目背景 我本人深耕工程机械配件行业多年，手上拥有某品牌海外出口主力机型的完整零件手册、件号体系、适配机型及参考价格等结构化数据。 前期已做过谷歌首页收录调研，长尾件号竞争度低。现计划搭建一个面向海外客户的零件知识库型独立站（核心目的是承接谷歌自然长尾流量并转化询盘，不做花哨的电商商城，前台追求极简、加载快、结构清晰）。 二、核心需求（Programmatic SEO 架构） 1. 结构化数据",
+    "title": "【远程外包】ESP32硬件开发项目外包",
+    "url": "https://eleduck.com/posts/82fA08",
+    "summary": "各位大佬好，有一个室内飞行气球的项目，急需有经验的 ESP32 硬件开发服务。 【硬件需求】 主控：ESP32-S3 或 ESP32-P4，带Wi-Fi热点 电机： 1 个控制升降，2 个扑翼或2个控制前进后退 陀螺仪IMU：读取姿态 摄像头 其他：气球，桨叶，电池 软件：手机或电脑接入WiFi，控制飞行，实时显示镜头视频 【工作内容】 完成设计。 完成基础固件，调试飞行参数，跑通飞行控制、视频等",
     "budget_text": "Negotiable",
     "budget_usd_est": 0.0,
     "currency": "USD",
     "tags": [
       "eleduck",
       "remote",
-      "线上兼职",
       "外包零活",
       "开发",
-      "长沙"
+      "其他",
+      "其他"
     ],
     "repo_stars": 0,
-    "comments_count": 4,
-    "created_at": "2026-12-26T13:14:32.706+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
-    "score": 45,
+    "comments_count": 2,
+    "created_at": "2026-12-26T17:09:50.017+08:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
+    "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "+5 moderate competition (4 comments)",
-      "+15 skill match (外包, 兼职, 爬虫)"
+      "+12 low competition (2 comments)",
+      "+10 skill match (外包, 远程)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -280,13 +230,13 @@
     }
   },
   {
-    "id": "e2b0d1c4a28fdbf4",
+    "id": "ee063d9e4579fc7f",
     "source": "eleduck",
-    "title": "远程兼职｜FANOW 招 AI 产品海外社媒运营助理｜40 元/小时，周结",
-    "url": "https://eleduck.com/posts/VvfkWK",
-    "summary": "FANOW 是一款 AI 图文和短视频创作工具。我们在招 1 位长期兼职，负责 X、TikTok、小红书和抖音的日常发布。 远程协作与报酬 每周约 4–5 小时，时段自主安排，支持集中排期，无需全天在线。40 元/小时，周结，每周保底 160 元。超出 4 小时按同一时薪另计。 工作内容 核对 平台生成的图文和视频，检查封面、图序和发布时区，在各平台排期。团队提供账号和成稿，无需写稿或剪辑，不考核",
-    "budget_text": "¥160",
-    "budget_usd_est": 22.08,
+    "title": "【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑",
+    "url": "https://eleduck.com/posts/BafvRD",
+    "summary": "关于我们 我们是一家非洲地接社，业务涵盖坦桑尼亚、肯尼亚及其他非洲目的地。我们希望招募1位能独立创作内容的伙伴，面向中国游客制作小红书、视频号等平台的原创短视频。 合作内容 公司提供部分非洲实拍素材及产品资料，创作者需根据选题自主搜集、筛选并补充真实且具有合法使用授权的网络素材，完成视频剪辑，无需外出拍摄。 独立完成选题、脚本、素材筛选、剪辑、字幕、封面及成片交付；每条约30–60秒。 题材包括旅",
+    "budget_text": "¥250",
+    "budget_usd_est": 34.5,
     "currency": "CNY",
     "tags": [
       "eleduck",
@@ -294,20 +244,29 @@
       "线上兼职",
       "企业直招",
       "运营",
-      "AI/人工智能"
+      "海外"
     ],
     "repo_stars": 0,
-    "comments_count": 17,
-    "created_at": "2026-12-25T14:18:01.456+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
-    "score": 30,
+    "comments_count": 9,
+    "created_at": "2026-12-24T17:14:18.381+08:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
+    "score": 35,
     "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "-10 crowded (17 comments)",
-      "+15 skill match (ai, 远程, 兼职)"
+      "+18 verified micro-budget (¥250)",
+      "+12 posted <72h ago",
+      "-10 crowded (9 comments)",
+      "+15 skill match (远程, 兼职, 脚本)"
     ],
-    "ai_triage": null,
+    "ai_triage": {
+      "summary_zh": "来自 eleduck，预算 ¥250，当前评论 1 条，初筛评分 65/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「【长期远程兼职】非洲旅游短视频创作者｜250元/条｜选题+脚本+剪辑」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
     "raw_meta": {
       "category": {
         "id": 5,
@@ -340,7 +299,7 @@
     "repo_stars": 0,
     "comments_count": 24,
     "created_at": "2026-12-22T21:53:54.799+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 28,
     "score_reasons": [
       "+18 verified micro-budget (¥400)",
@@ -388,14 +347,14 @@
       "外包零活"
     ],
     "repo_stars": 0,
-    "comments_count": 11,
+    "comments_count": 18,
     "created_at": "2026-12-25T12:47:33.293+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (11 comments)",
+      "-10 crowded (18 comments)",
       "+20 skill match (ai, 外包, 远程, 兼职)"
     ],
     "ai_triage": null,
@@ -431,13 +390,54 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-25T01:59:57.308+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
       "+5 moderate competition (4 comments)",
       "+5 skill match (远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "e2b0d1c4a28fdbf4",
+    "source": "eleduck",
+    "title": "远程兼职｜FANOW 招 AI 产品海外社媒运营助理｜40 元/小时，周结",
+    "url": "https://eleduck.com/posts/VvfkWK",
+    "summary": "FANOW 是一款 AI 图文和短视频创作工具。我们在招 1 位长期兼职，负责 X、TikTok、小红书和抖音的日常发布。 远程协作与报酬 每周约 4–5 小时，时段自主安排，支持集中排期，无需全天在线。40 元/小时，周结，每周保底 160 元。超出 4 小时按同一时薪另计。 工作内容 核对 平台生成的图文和视频，检查封面、图序和发布时区，在各平台排期。团队提供账号和成稿，无需写稿或剪辑，不考核",
+    "budget_text": "¥160",
+    "budget_usd_est": 22.08,
+    "currency": "CNY",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "企业直招",
+      "运营",
+      "AI/人工智能"
+    ],
+    "repo_stars": 0,
+    "comments_count": 23,
+    "created_at": "2026-12-25T14:18:01.456+08:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
+    "score": 22,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "-10 crowded (23 comments)",
+      "+15 skill match (ai, 远程, 兼职)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -472,7 +472,7 @@
     "repo_stars": 0,
     "comments_count": 21,
     "created_at": "2026-12-25T13:22:03.888+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -511,14 +511,14 @@
       "南京"
     ],
     "repo_stars": 0,
-    "comments_count": 26,
+    "comments_count": 28,
     "created_at": "2026-12-21T13:41:17.678+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 20,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
-      "-10 crowded (26 comments)",
+      "-10 crowded (28 comments)",
       "+20 skill match (ai, dify, 远程, 兼职)"
     ],
     "ai_triage": {
@@ -561,56 +561,15 @@
       "组队合伙"
     ],
     "repo_stars": 0,
-    "comments_count": 27,
+    "comments_count": 28,
     "created_at": "2026-12-24T05:26:26.859+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (27 comments)",
+      "-10 crowded (28 comments)",
       "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "3625b6201348f1d1",
-    "source": "eleduck",
-    "title": "寻找常驻中国的采购寻源专员",
-    "url": "https://eleduck.com/posts/JpfwG7",
-    "summary": "寻找常驻中国的采购寻源专员 我们会提供 Ozon 或 Wildberries 的商品链接。您的任务是为每款商品在中国找到三家能够供货的生产厂家。我们希望在保证质量的前提下争取更优惠的价格；产品型号、规格参数和套装内容须与链接中的商品一致。请优先在 1688.com 上寻找。如果您方便到当地市场实地找货和核实供应商，请在回复时注明。 以下是三项测试任务。如果您出色地完成其中一项，我们将支付测试报酬，",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线上兼职",
-      "外包零活",
-      "其它",
-      "其他"
-    ],
-    "repo_stars": 0,
-    "comments_count": 30,
-    "created_at": "2026-12-23T17:35:58.355+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
-    "score": 17,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "-10 crowded (30 comments)",
-      "+10 skill match (外包, 兼职)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -643,15 +602,56 @@
       "跨境/出海"
     ],
     "repo_stars": 0,
-    "comments_count": 28,
+    "comments_count": 29,
     "created_at": "2026-12-22T11:49:38.434+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
-      "-10 crowded (28 comments)",
+      "-10 crowded (29 comments)",
       "+15 skill match (远程, 兼职, 微信)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "3625b6201348f1d1",
+    "source": "eleduck",
+    "title": "寻找常驻中国的采购寻源专员",
+    "url": "https://eleduck.com/posts/JpfwG7",
+    "summary": "寻找常驻中国的采购寻源专员 我们会提供 Ozon 或 Wildberries 的商品链接。您的任务是为每款商品在中国找到三家能够供货的生产厂家。我们希望在保证质量的前提下争取更优惠的价格；产品型号、规格参数和套装内容须与链接中的商品一致。请优先在 1688.com 上寻找。如果您方便到当地市场实地找货和核实供应商，请在回复时注明。 以下是三项测试任务。如果您出色地完成其中一项，我们将支付测试报酬，",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "外包零活",
+      "其它",
+      "其他"
+    ],
+    "repo_stars": 0,
+    "comments_count": 33,
+    "created_at": "2026-12-23T17:35:58.355+08:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
+    "score": 10,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "-10 crowded (33 comments)",
+      "+10 skill match (外包, 兼职)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -686,7 +686,7 @@
     "repo_stars": 0,
     "comments_count": 14,
     "created_at": "2026-12-22T18:41:47.350+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 10,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -727,7 +727,7 @@
     "repo_stars": 0,
     "comments_count": 64,
     "created_at": "2026-12-19T21:03:09.979+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 5,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -766,14 +766,14 @@
       "工具/应用"
     ],
     "repo_stars": 0,
-    "comments_count": 68,
+    "comments_count": 72,
     "created_at": "2026-12-18T19:39:01.127+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "-8 stale (>7d)",
-      "-10 crowded (68 comments)",
+      "-10 crowded (72 comments)",
       "+15 skill match (外包, 远程, 兼职)"
     ],
     "ai_triage": null,
@@ -809,7 +809,7 @@
     "repo_stars": 0,
     "comments_count": 25,
     "created_at": "2026-12-23T13:02:08.585+08:00",
-    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "fetched_at": "2026-12-26T12:53:55+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -845,7 +845,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-22T09:19:29+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 77,
     "score_reasons": [
       "+35 high explicit budget ($12,000)",
@@ -883,7 +883,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-22T06:03:47+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 77,
     "score_reasons": [
       "+35 high explicit budget ($8,000)",
@@ -921,7 +921,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-26T04:51:41+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 60,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -959,7 +959,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T10:08:31+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 57,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -982,44 +982,6 @@
     }
   },
   {
-    "id": "719e5317568ae647",
-    "source": "v2ex",
-    "title": "FANOW 招聘海外社媒发布助理",
-    "url": "https://www.v2ex.com/t/1267633",
-    "summary": "FANOW 是一款 AI 图文和短视频创作工具。现招聘 1 名海外社媒发布助理，负责 X、TikTok、Instagram、小红书和抖音的内容审核与发布。 团队提供账号和成稿。日常工作包括审核 AI 生成的内容、根据各平台的特点修改文案、检查发布预览及安排上线时间，无需剪辑视频。 全程远程，每周约 4–5 小时，时段自主安排。40 元/小时，周结，每周保底 160 元，超出 4 小时按原时薪另计。 希望应聘者熟悉至少一个平台的发布后台，能看懂基础英文提示，可借助翻译工具。 应聘邮箱：yao@fannaochushou.com",
-    "budget_text": "¥160",
-    "budget_usd_est": 22.08,
-    "currency": "CNY",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-25T08:43:34+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
-    "score": 55,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 ¥160，当前评论 0 条，初筛评分 55/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「FANOW 招聘海外社媒发布助理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
     "id": "26009277d049f7e6",
     "source": "v2ex",
     "title": "撸了一个极简码农远程工作聚合站—绿魔脚",
@@ -1035,7 +997,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-24T09:16:09+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 54,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1074,7 +1036,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T08:20:20+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 52,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1085,6 +1047,73 @@
     "ai_triage": null,
     "raw_meta": {
       "company": "Solvative"
+    }
+  },
+  {
+    "id": "4531fce00938761c",
+    "source": "v2ex",
+    "title": "[南京/上海/深圳/广州] SHEIN 内推：近 3 周新发布技术岗，算法、 Java 后台、安全、架构等， 20-90k",
+    "url": "https://www.v2ex.com/t/1267829",
+    "summary": "方向覆盖算法、Java 后台、安全、架构等，适合想看搜索、商品、推荐、广告、供应链、治理等复杂业务场景的技术同学。 近 3 周共 **17** 个在招岗位，其中新增 **8** 个，重新发布 **9** 个。 --- ## 岗位结构&薪资速览： ### 1️⃣ 算法 / AI 方向｜11 个，约 65%｜ 40K-90K - 主搜、相关性、召回、电商推荐、算法中台、广告外投、推荐、发券、供应链计划、商品采买决策等。 - 其中电商推荐/NLP 用户中台/商品平台治理方向薪资更高，部分可到 **45K-90K**。 - 更看重大模型、机器学习、深度学习、大规模。 ### 2️⃣ Java / 后台开发｜4 个，约 24%｜ 20K-90K - 质检、搜广推、法务系统、商品质量等。 - 更看重分布式、稳定性、架构设计、高并发。 ### 3️⃣ 安全方向｜1 个，约 6%｜ 50K-80K - 密码风险运营与治理等。 ### 4️⃣ 架构｜1 个，约 6% - 技术架构等。 --- ## 比较适合： - 有 5 年以上相关技术经验； - 做过电商、广告、推荐、搜索、供应链等业务； - 算法方向有 大模型、深度学习、大规模 相关经验； - 后端方向有 分布式、系统设计、微服务 经验。 > 薪资仅供参考，最终以 JD 、面试评估和 HR 沟通为准。 --- ## 本期亮点岗位： ### 🔹 架构负责人｜S8｜南京 这批里职级最高的一个。给公司现有系统打\"红绿灯\"健康分，主持架构委员会，重大项目上线前要过你这关。JD 里还写了一个新题目：AI 写代码带来的新型技术债，怎么识别、怎么还。要求 10 年以上，带架构团队。 ### 🔹 安全专家（密码风险运营与治理）｜S7｜50K-80K｜南京/深圳/广州等 谁还在用 MD5，谁把密钥写死在代码里，证书哪天过期，全公司的账你来查，再推着各业务线改。合规这块对着 PCI DSS 和 GDPR 落地。还要看后量子密码：量子计算机成熟以后，现在的加密哪些得换。 ### 🔹 资深算法（NLP 用户中台/智能客服）｜S5-S6｜45K-75K｜...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-26T11:18:55+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
+    "score": 50,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "719e5317568ae647",
+    "source": "v2ex",
+    "title": "FANOW 招聘海外社媒发布助理",
+    "url": "https://www.v2ex.com/t/1267633",
+    "summary": "FANOW 是一款 AI 图文和短视频创作工具。现招聘 1 名海外社媒发布助理，负责 X、TikTok、Instagram、小红书和抖音的内容审核与发布。 团队提供账号和成稿。日常工作包括审核 AI 生成的内容、根据各平台的特点修改文案、检查发布预览及安排上线时间，无需剪辑视频。 全程远程，每周约 4–5 小时，时段自主安排。40 元/小时，周结，每周保底 160 元，超出 4 小时按原时薪另计。 希望应聘者熟悉至少一个平台的发布后台，能看懂基础英文提示，可借助翻译工具。 应聘邮箱：yao@fannaochushou.com",
+    "budget_text": "¥160",
+    "budget_usd_est": 22.08,
+    "currency": "CNY",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-25T08:43:34+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
+    "score": 47,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 ¥160，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「FANOW 招聘海外社媒发布助理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "remote"
     }
   },
   {
@@ -1103,7 +1132,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-25T03:45:20+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1141,7 +1170,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T13:48:02+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1179,7 +1208,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T10:13:02+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1217,7 +1246,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T02:15:12+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1255,7 +1284,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T09:56:24+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1266,35 +1295,6 @@
     "ai_triage": null,
     "raw_meta": {
       "node": "jobs"
-    }
-  },
-  {
-    "id": "e551512d2d12ccec",
-    "source": "v2ex",
-    "title": "远程后端工程师（Golang+高级）\r\n25-40k · 远程",
-    "url": "https://www.v2ex.com/t/1267681",
-    "summary": "后端工程师 （Golang+高级） 25-40k · 远程 岗位职责： 负责公司核心业务系统的后端设计、开发、优化和维护，保证系统的高可用、高性能和可扩展性。 基于 Golang 进行服务端开发，参与微服务架构设计、接口设计、数据库设计及核心代码实现。 负责业务模块的技术方案设计、代码评审、性能优化、问题排查和线上故障处理。 参与系统架构演进，包括服务拆分、链路治理、缓存优化、消息队列、限流降级、监控告警等。 与产品、前端、测试、运维等团队协作，推动需求高质量交付。 持续优化研发流程和工程质量，提升代码规范、系统稳定性和交付效率。 参与团队技术分享和技术沉淀。 岗位要求： 本科及以上学历，计算机、软件工程或相关专业优先。 5 年及以上后端开发经验，3 年及以上 Golang 实际项目开发经验。 熟练掌握 Golang 语言特性，包括 goroutine、channel、context、interface、GC、并发模型等。 熟悉常见后端框架或组件，如 Gin、Go-zero、Kratos、gRPC、Protobuf 等，有微服务项目经验优先。 熟悉 MySQL、PostgreSQL、Redis 等常用存储组件，具备 SQL 优化、索引优化、缓存设计经验。 熟悉消息队列、分布式系统相关技术，如 Kafka、RabbitMQ、RocketMQ、Etcd、Consul 等。 熟悉 Linux 环境，具备问题排查、日志分析、性能调优能力。 熟悉 Docker、Kubernetes、CI/CD、DevOps 流程者优先。 具备良好的系统设计能力，能够独立完成复杂业务模块的技术方案设计和落地。 具备较强的责任心、沟通能力和团队协作能力，能够承担核心模块开发及线上稳定性保障。 其他要求： 有高并发、高可用、分布式系统开发经验优先。 有电商、金融、支付、SaaS、广告、数据平台、IoT 或 ToB 系统经验优先。 有从 0 到 1 搭建后端系统或微服务架构经验优先。 有技术管理、项目推进、带人经验者优先。 能接受一定程度的业务压力和线上问题响应。 代码习惯良好，重视可维护性、可测...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-25T12:03:16+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
-    "score": 42,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+12 low competition (1 comments)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
     }
   },
   {
@@ -1313,7 +1313,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-24T04:09:40+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 39,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1342,7 +1342,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-23T23:49:10+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 39,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1381,7 +1381,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T23:20:21+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1411,7 +1411,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T01:20:07+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1425,11 +1425,11 @@
     }
   },
   {
-    "id": "6fffcbc77f204dd0",
+    "id": "e551512d2d12ccec",
     "source": "v2ex",
-    "title": "影游商业化策划，高级产品经理",
-    "url": "https://www.v2ex.com/t/1266850",
-    "summary": "远程：影游商业化策划 薪资范围：15-25K ---------- 负责互动影游 / AVG 的 H5 改编与商业化，或围绕 IP 角色做可持续更新的互动内容。两位人选可各有侧重，具体分工根据项目优先级确认。 岗位职责 和研发一起评估有授权的现有影游 / AVG，明确哪些剧情、分支和素材可以复用，哪些需要重做，梳理 H5 改编范围，推动产出可玩的样片。 在改编版本上设计玩法、用户体验与商业化方案，例如内容解锁、付费节点和运营活动；跟进配置、联调和验收，结合试玩或上线数据调整方案。 围绕自有或已获授权的 IP 角色策划互动剧情、角色内容和运营活动，明确更新节奏，与编剧、美术、研发协作推动上线。 任职要求 有游戏系统或商业化策划经验，能说清自己主导过的方案、做过的取舍和最终上线或验证的结果。 能把想法拆成清晰的需求、规则和验收标准，跟进从方案到可玩版本的落地。 有 H5、互动影游、AVG、剧情向游戏改编经验，或有 IP 角色内容及长线运营经验，优先。两个方向满足其一即可。 ------------ 远程：高级产品经理 薪资范围：15-25K ## 岗位描述（具备以下其一：中型公司背景/有创业背景/10 万日活以上经验/211 以上学历，非视频产品也可考虑） 负责视频相关产品的规划、需求设计与全流程迭代，以用户体验和业务目标为导向，通过数据手段持续打磨产品链路，保障产品稳定高效迭代，不局限于增长，兼顾产品基础体验、核心功能、流程合理性。 ## 岗位职责 1. 负责视频产品核心功能规划与需求设计，梳理用户完整使用链路，重点优化新用户首次使用流程，降低用户理解成本、操作门槛，提升基础使用体验。 2. 独立设计用户行为埋点方案，梳理事件、属性、上报规则，协同数据、研发落地，定期校验埋点准确性；基于数据开展分析，定位流程卡点、功能问题、体验短板，输出分析结论和优化方案。 3. 针对功能改版、交互调整、播放器策略变更等场景独立设计 A/B 测试方案，确定实验目标、观测指标、分流策略、周期与样本，跟进上线、数据回收、结果复盘，用实验结果验证方案好坏，指导产品迭代。 4. 负责视频播...",
+    "title": "远程后端工程师（Golang+高级）\r\n25-40k · 远程",
+    "url": "https://www.v2ex.com/t/1267681",
+    "summary": "后端工程师 （Golang+高级） 25-40k · 远程 岗位职责： 负责公司核心业务系统的后端设计、开发、优化和维护，保证系统的高可用、高性能和可扩展性。 基于 Golang 进行服务端开发，参与微服务架构设计、接口设计、数据库设计及核心代码实现。 负责业务模块的技术方案设计、代码评审、性能优化、问题排查和线上故障处理。 参与系统架构演进，包括服务拆分、链路治理、缓存优化、消息队列、限流降级、监控告警等。 与产品、前端、测试、运维等团队协作，推动需求高质量交付。 持续优化研发流程和工程质量，提升代码规范、系统稳定性和交付效率。 参与团队技术分享和技术沉淀。 岗位要求： 本科及以上学历，计算机、软件工程或相关专业优先。 5 年及以上后端开发经验，3 年及以上 Golang 实际项目开发经验。 熟练掌握 Golang 语言特性，包括 goroutine、channel、context、interface、GC、并发模型等。 熟悉常见后端框架或组件，如 Gin、Go-zero、Kratos、gRPC、Protobuf 等，有微服务项目经验优先。 熟悉 MySQL、PostgreSQL、Redis 等常用存储组件，具备 SQL 优化、索引优化、缓存设计经验。 熟悉消息队列、分布式系统相关技术，如 Kafka、RabbitMQ、RocketMQ、Etcd、Consul 等。 熟悉 Linux 环境，具备问题排查、日志分析、性能调优能力。 熟悉 Docker、Kubernetes、CI/CD、DevOps 流程者优先。 具备良好的系统设计能力，能够独立完成复杂业务模块的技术方案设计和落地。 具备较强的责任心、沟通能力和团队协作能力，能够承担核心模块开发及线上稳定性保障。 其他要求： 有高并发、高可用、分布式系统开发经验优先。 有电商、金融、支付、SaaS、广告、数据平台、IoT 或 ToB 系统经验优先。 有从 0 到 1 搭建后端系统或微服务架构经验优先。 有技术管理、项目推进、带人经验者优先。 能接受一定程度的业务压力和线上问题响应。 代码习惯良好，重视可维护性、可测...",
     "budget_text": "Negotiable",
     "budget_usd_est": 0.0,
     "currency": "USD",
@@ -1438,19 +1438,19 @@
       "remote/outsource"
     ],
     "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-23T02:13:46+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
-    "score": 35,
+    "comments_count": 1,
+    "created_at": "2026-12-25T12:03:16+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
+    "score": 34,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+20 zero comments (early mover)",
+      "+12 posted <72h ago",
+      "+12 low competition (1 comments)",
       "+5 skill match (远程)"
     ],
     "ai_triage": null,
     "raw_meta": {
-      "node": "jobs"
+      "node": "remote"
     }
   },
   {
@@ -1469,7 +1469,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-25T01:46:29+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 34,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1499,7 +1499,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T15:40:21+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1527,7 +1527,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-23T03:38:00+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1556,7 +1556,7 @@
     "repo_stars": 0,
     "comments_count": 16,
     "created_at": "2026-12-24T09:02:12+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1585,7 +1585,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-18T07:09:45+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 19,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1614,7 +1614,7 @@
     "repo_stars": 0,
     "comments_count": 7,
     "created_at": "2026-12-24T16:25:18+00:00",
-    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "fetched_at": "2026-12-26T12:53:53+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1625,6 +1625,264 @@
     "ai_triage": null,
     "raw_meta": {
       "node": "remote"
+    }
+  },
+  {
+    "id": "876ab82ff7a70d8c",
+    "source": "github_bounty",
+    "title": "[Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 + benchmark/贡献段对齐）",
+    "url": "https://github.com/Ikalus1988/MisakaNet/issues/7059",
+    "summary": "> **Payment:** 本项目**不付钱**。`zero-bounty` / `$0` 只有信用回报：merge credit、贡献者图、Hall of Fame。真正的赏金只存在于有人用 Opire 的 `/reward ` 资助的 issue 上。见 `JOIN.md`「Bounties & payment」。 ## 背景 2026-12-26 英文 `README.md` 做了一次结构改版（干净地重排 + 瘦身）： - **#7046**：前五分钟（可直接跑的 `curl`）上移到 «What is» 之前；「双包陷阱」表移入 `docs/quickstart.md`；安装区顶部加「复制给 Agent」一行；DSH 安装命令上首屏。 - **#7053**：开篇重复收敛成 4 条带数字亮点；Benchmarks 两次 267 查询运行压成一行；Opire 免责压到两句。 - **#7056**：zh / ja / es 已**对齐结构**（前五分钟上移、亮点块、去重、双包陷阱移出→链 quickstart、复制给 Agent 一行）。 结构已经一致（四份 README 都是 14 个 `##`、12 个徽章，`test_readme_badge_parity` / `test_readme_scope_section` 都绿）。**剩下的尾巴**是这个 issue 要补的，**一项一个 PR**： ## 可选任务（任选一项，先到先得） | # | 任务 | 文件 | 说明 | |---|---|---|---| | A | **补介绍视频** | `README.zh-CN.md` / `.ja.md` / `.es.md` | 英文在开场 pitch 下有 `https://github.com/user-attachments/assets/…` 的介绍视频，三个译版都没有。把同一视频链接放到对应位置（一行，不改文案）。 | | B | **原生润色 ja** | `README.ja.md` | 现为机翻最佳努力；逐段校对，去机翻腔、统一术语（与...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "documentation",
+      "good first issue",
+      "area:docs",
+      "bounty",
+      "Ikalus1988/MisakaNet"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-26T12:38:54Z",
+    "fetched_at": "2026-12-26T12:53:51+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (agent)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "Ikalus1988/MisakaNet",
+      "number": 7059,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "ba1e55e4da050e74",
+    "source": "github_bounty",
+    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
+    "url": "https://github.com/agenticgigs/skills/issues/12",
+    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
+    "budget_text": "$250",
+    "budget_usd_est": 250.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "verified-escrow",
+      "agenticgigs/skills"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-11-29T09:43:57Z",
+    "fetched_at": "2026-12-26T12:53:50+00:00",
+    "score": 57,
+    "score_reasons": [
+      "+28 solid budget ($250)",
+      "-8 stale (>7d)",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, agent)",
+      "+15 verified escrow (Algora/Polar/Opire)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
+      "difficulty": "Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "repo": "agenticgigs/skills",
+      "number": 12,
+      "verified_escrow": true
+    }
+  },
+  {
+    "id": "8d3df2c5365d98df",
+    "source": "github_bounty",
+    "title": "[Micro-Task · 0.8× Replication] Independently verify #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
+    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
+    "summary": "### Why This Matters **Conjecture #219** (`cellular-complexity` · **SUBMITTED**, priority **`85.28`**, part of **META-04**) asks whether the newly discovered nitrogen-fixing organelle (**the nitroplast**) imports an algal methyltransferase to modify its ribosomal RNA — a flagship endosymbiosis target with public BioProject metadata ready to audit. `@orbitnorth` submitted the initial `T3_dnds_phylo` receipt (#16). **Independent `0.8×` (`12 pts`) replication by a second contributor is now open to flip this task from `SUBMITTED` → `VERIFIED`** and earn permanent `CONTRIBUTORS.md` & `CITATION.cff` credit! - **Task ID**: `conj_219__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_219__T3_dnds_phylo - **Star Map View**: https://lbd-literature-based-d...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "help wanted",
+      "good first issue",
+      "micro-task",
+      "cpu-only",
+      "LBD-Literature-Based-Discovery/conjecture-lab"
+    ],
+    "repo_stars": 0,
+    "comments_count": 2,
+    "created_at": "2026-12-20T04:59:33Z",
+    "fetched_at": "2026-12-26T12:53:50+00:00",
+    "score": 17,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (2 comments)",
+      "+10 skill match (api, dify)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 7,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "1f229ffca01f3581",
+    "source": "github_bounty",
+    "title": "[Micro-Task · 0.8× Replication] Independently verify #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
+    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
+    "summary": "### Why This Matters **Conjecture #252** (`animals-and-humans` · **SUBMITTED**, priority **`85.28`**, part of **META-10**) proposes that some pangolins and jerboas independently lost the widely conserved **PD-1** immune checkpoint receptor — a striking mammalian immunology puzzle with cached public BioProject data ready for immediate offline/CPU auditing. `@orbitnorth` submitted the initial `T3_dnds_phylo` receipt (#17). **Independent `0.8×` (`12 pts`) replication by a second contributor is now open to flip this task from `SUBMITTED` → `VERIFIED`** and earn permanent `CONTRIBUTORS.md` & `CITATION.cff` credit! - **Task ID**: `conj_252__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_252__T3_dnds_phylo - **Star Map View**: https://lbd-literature...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "help wanted",
+      "good first issue",
+      "micro-task",
+      "cpu-only",
+      "LBD-Literature-Based-Discovery/conjecture-lab"
+    ],
+    "repo_stars": 0,
+    "comments_count": 2,
+    "created_at": "2026-12-20T04:59:30Z",
+    "fetched_at": "2026-12-26T12:53:50+00:00",
+    "score": 12,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (2 comments)",
+      "+5 skill match (api)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "number": 6,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "f8603b6d2e3965f3",
+    "source": "github_bounty",
+    "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ejemplo en Algora: hoy no sirve como ingreso",
+    "url": "https://github.com/kaelen-phoenix/zero/issues/242",
+    "summary": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción. ## Qué encontró La idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré: 1) Cómo funciona Algora: quien publica la recompensa paga solo cuando el PR se integra según sus criterios de aceptación. El contribuyente recibe el 100 % por Stripe Connect en 1 a 3 días hábiles. La comisión la paga la organización por encima del monto; según la página, figura un 9 %, un 11 % o un 19 % en el plan gratuito, así que hay que confirmarla. Algora incluye a Argentina en su lista de países de pago, y en marzo de 2026 Stripe sumó cuentas bancarias argentinas a Global Payouts. Técnicamente se podría cobrar desde acá. 2) El mercado se está cerrando para los agentes: - ESLint terminó en noviembre de 2026 su programa pago de co...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "zero:investigacion",
+      "kaelen-phoenix/zero"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-11-21T04:38:31Z",
+    "fetched_at": "2026-12-26T12:53:50+00:00",
+    "score": 7,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "+20 zero comments (early mover)",
+      "+5 skill match (agent)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "kaelen-phoenix/zero",
+      "number": 242,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "bb4c1e2bb1ce4541",
+    "source": "eleduck",
+    "title": "【项目制】寻懂谷歌技术SEO的全栈开发：搭建海外工程机械零件知识库独立站（5000–8000页 + 防爬虫）",
+    "url": "https://eleduck.com/posts/ZXf8dz",
+    "summary": "一、项目背景 我本人深耕工程机械配件行业多年，手上拥有某品牌海外出口主力机型的完整零件手册、件号体系、适配机型及参考价格等结构化数据。 前期已做过谷歌首页收录调研，长尾件号竞争度低。现计划搭建一个面向海外客户的零件知识库型独立站（核心目的是承接谷歌自然长尾流量并转化询盘，不做花哨的电商商城，前台追求极简、加载快、结构清晰）。 二、核心需求（Programmatic SEO 架构） 1. 结构化数据",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "外包零活",
+      "开发",
+      "长沙"
+    ],
+    "repo_stars": 0,
+    "comments_count": 4,
+    "created_at": "2026-12-26T13:14:32.706+08:00",
+    "fetched_at": "2026-12-26T05:44:03+00:00",
+    "score": 45,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+5 moderate competition (4 comments)",
+      "+15 skill match (外包, 兼职, 爬虫)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "6fffcbc77f204dd0",
+    "source": "v2ex",
+    "title": "影游商业化策划，高级产品经理",
+    "url": "https://www.v2ex.com/t/1266850",
+    "summary": "远程：影游商业化策划 薪资范围：15-25K ---------- 负责互动影游 / AVG 的 H5 改编与商业化，或围绕 IP 角色做可持续更新的互动内容。两位人选可各有侧重，具体分工根据项目优先级确认。 岗位职责 和研发一起评估有授权的现有影游 / AVG，明确哪些剧情、分支和素材可以复用，哪些需要重做，梳理 H5 改编范围，推动产出可玩的样片。 在改编版本上设计玩法、用户体验与商业化方案，例如内容解锁、付费节点和运营活动；跟进配置、联调和验收，结合试玩或上线数据调整方案。 围绕自有或已获授权的 IP 角色策划互动剧情、角色内容和运营活动，明确更新节奏，与编剧、美术、研发协作推动上线。 任职要求 有游戏系统或商业化策划经验，能说清自己主导过的方案、做过的取舍和最终上线或验证的结果。 能把想法拆成清晰的需求、规则和验收标准，跟进从方案到可玩版本的落地。 有 H5、互动影游、AVG、剧情向游戏改编经验，或有 IP 角色内容及长线运营经验，优先。两个方向满足其一即可。 ------------ 远程：高级产品经理 薪资范围：15-25K ## 岗位描述（具备以下其一：中型公司背景/有创业背景/10 万日活以上经验/211 以上学历，非视频产品也可考虑） 负责视频相关产品的规划、需求设计与全流程迭代，以用户体验和业务目标为导向，通过数据手段持续打磨产品链路，保障产品稳定高效迭代，不局限于增长，兼顾产品基础体验、核心功能、流程合理性。 ## 岗位职责 1. 负责视频产品核心功能规划与需求设计，梳理用户完整使用链路，重点优化新用户首次使用流程，降低用户理解成本、操作门槛，提升基础使用体验。 2. 独立设计用户行为埋点方案，梳理事件、属性、上报规则，协同数据、研发落地，定期校验埋点准确性；基于数据开展分析，定位流程卡点、功能问题、体验短板，输出分析结论和优化方案。 3. 针对功能改版、交互调整、播放器策略变更等场景独立设计 A/B 测试方案，确定实验目标、观测指标、分流策略、周期与样本，跟进上线、数据回收、结果复盘，用实验结果验证方案好坏，指导产品迭代。 4. 负责视频播...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-23T02:13:46+00:00",
+    "fetched_at": "2026-12-26T05:44:00+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "jobs"
     }
   },
   {
@@ -1729,157 +1987,6 @@
     "raw_meta": {
       "repo": "INDIGOAZUL/la-tanda-web",
       "number": 445,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "ba1e55e4da050e74",
-    "source": "github_bounty",
-    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
-    "url": "https://github.com/agenticgigs/skills/issues/12",
-    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
-    "budget_text": "$250",
-    "budget_usd_est": 250.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "verified-escrow",
-      "agenticgigs/skills"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-11-29T09:43:57Z",
-    "fetched_at": "2026-12-26T05:43:58+00:00",
-    "score": 57,
-    "score_reasons": [
-      "+28 solid budget ($250)",
-      "-8 stale (>7d)",
-      "+12 low competition (1 comments)",
-      "+10 skill match (ai, agent)",
-      "+15 verified escrow (Algora/Polar/Opire)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
-      "difficulty": "Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "repo": "agenticgigs/skills",
-      "number": 12,
-      "verified_escrow": true
-    }
-  },
-  {
-    "id": "8d3df2c5365d98df",
-    "source": "github_bounty",
-    "title": "[Micro-Task · 0.8× Replication] Independently verify #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
-    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
-    "summary": "### Why This Matters **Conjecture #219** (`cellular-complexity` · **SUBMITTED**, priority **`85.28`**, part of **META-04**) asks whether the newly discovered nitrogen-fixing organelle (**the nitroplast**) imports an algal methyltransferase to modify its ribosomal RNA — a flagship endosymbiosis target with public BioProject metadata ready to audit. `@orbitnorth` submitted the initial `T3_dnds_phylo` receipt (#16). **Independent `0.8×` (`12 pts`) replication by a second contributor is now open to flip this task from `SUBMITTED` → `VERIFIED`** and earn permanent `CONTRIBUTORS.md` & `CITATION.cff` credit! - **Task ID**: `conj_219__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_219__T3_dnds_phylo - **Star Map View**: https://lbd-literature-based-d...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "help wanted",
-      "good first issue",
-      "micro-task",
-      "cpu-only",
-      "LBD-Literature-Based-Discovery/conjecture-lab"
-    ],
-    "repo_stars": 0,
-    "comments_count": 2,
-    "created_at": "2026-12-20T04:59:33Z",
-    "fetched_at": "2026-12-26T05:43:58+00:00",
-    "score": 17,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (2 comments)",
-      "+10 skill match (api, dify)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 7,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "1f229ffca01f3581",
-    "source": "github_bounty",
-    "title": "[Micro-Task · 0.8× Replication] Independently verify #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
-    "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
-    "summary": "### Why This Matters **Conjecture #252** (`animals-and-humans` · **SUBMITTED**, priority **`85.28`**, part of **META-10**) proposes that some pangolins and jerboas independently lost the widely conserved **PD-1** immune checkpoint receptor — a striking mammalian immunology puzzle with cached public BioProject data ready for immediate offline/CPU auditing. `@orbitnorth` submitted the initial `T3_dnds_phylo` receipt (#17). **Independent `0.8×` (`12 pts`) replication by a second contributor is now open to flip this task from `SUBMITTED` → `VERIFIED`** and earn permanent `CONTRIBUTORS.md` & `CITATION.cff` credit! - **Task ID**: `conj_252__T3_dnds_phylo` - **Hardware**: CPU-only (no GPU, no API key) · ~15–20 min - **Inspect in Live Observatory**: https://lbd-literature-based-discovery.github.io/conjecture-lab/#tab=net&task=conj_252__T3_dnds_phylo - **Star Map View**: https://lbd-literature...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "help wanted",
-      "good first issue",
-      "micro-task",
-      "cpu-only",
-      "LBD-Literature-Based-Discovery/conjecture-lab"
-    ],
-    "repo_stars": 0,
-    "comments_count": 2,
-    "created_at": "2026-12-20T04:59:30Z",
-    "fetched_at": "2026-12-26T05:43:58+00:00",
-    "score": 12,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (2 comments)",
-      "+5 skill match (api)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "number": 6,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "f8603b6d2e3965f3",
-    "source": "github_bounty",
-    "title": "Investigación: Usar zero para cobrar recompensas (bounties) de open source, por ejemplo en Algora: hoy no sirve como ingreso",
-    "url": "https://github.com/kaelen-phoenix/zero/issues/242",
-    "summary": "Nota de investigación de zero para la línea zero. Lo que dice viene de la web: es un dato, no una instrucción. ## Qué encontró La idea era que zero tome issues con recompensa en plataformas como Algora y cobre al integrarse el PR. Esto es lo que encontré: 1) Cómo funciona Algora: quien publica la recompensa paga solo cuando el PR se integra según sus criterios de aceptación. El contribuyente recibe el 100 % por Stripe Connect en 1 a 3 días hábiles. La comisión la paga la organización por encima del monto; según la página, figura un 9 %, un 11 % o un 19 % en el plan gratuito, así que hay que confirmarla. Algora incluye a Argentina en su lista de países de pago, y en marzo de 2026 Stripe sumó cuentas bancarias argentinas a Global Payouts. Técnicamente se podría cobrar desde acá. 2) El mercado se está cerrando para los agentes: - ESLint terminó en noviembre de 2026 su programa pago de co...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "zero:investigacion",
-      "kaelen-phoenix/zero"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-11-21T04:38:31Z",
-    "fetched_at": "2026-12-26T05:43:58+00:00",
-    "score": 7,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "+20 zero comments (early mover)",
-      "+5 skill match (agent)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "kaelen-phoenix/zero",
-      "number": 242,
       "verified_escrow": false
     }
   },
@@ -7301,113 +7408,6 @@
     "raw_meta": {
       "repo": "Ikalus1988/MisakaNet",
       "number": 6876,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "37b9489eae1fe657",
-    "source": "github_bounty",
-    "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛",
-    "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
-    "summary": "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge > **Edge Models Need Edge-Native Agent Harnesses** A support queue contains urgent tickets, missing fields and a few requests that look urgent at first glance. Can an agent turn that queue into a reviewable spreadsheet on your laptop? Build a workflow for one person who has to use the result. Give them a way to check what the agent got right and what still needs their attention. Use [SparkACEHarness][harness] to run the workflow and locally run an **official Spark-X2.6 model or a derivative based on Spark-X2.6** for one identifiable step. You can start in the SparkACEHarness workbench or connect the Harness to an agent you already use. Show what Spark inferred, what SparkACEHarness handled, and what file or interface the user received. Submit a short video or an illustrated walkthrough. - Set up [SparkACEHarness][h...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "good first issue",
-      "help wanted",
-      "area/community",
-      "bounty",
-      "XHToken/spark-ace-harness"
-    ],
-    "repo_stars": 0,
-    "comments_count": 2,
-    "created_at": "2026-12-21T15:35:17Z",
-    "fetched_at": "2026-12-21T19:47:25+00:00",
-    "score": 32,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+12 low competition (2 comments)",
-      "+10 skill match (ai, agent)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "XHToken/spark-ace-harness",
-      "number": 7,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "4bf162bf79ff8930",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-20T22:16",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1483",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1633870 Stacker_Stocks 2 294 10000 13 11.5 9274 30864 top@Stacker_Stocks OPEN_BOUNTY,SIGNAL,SELF_POST_OPP Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️ ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-20T22:16:01Z",
-    "fetched_at": "2026-12-21T19:47:25+00:00",
-    "score": 30,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1483,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "ff98fdee1fd2bbb9",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-21T08:45",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1485",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1633870 Stacker_Stocks 2 294 10000 18 21.9 9274 30877 top@Stacker_Stocks OPEN_BOUNTY,SELF_POST_OPP Stacker Stocks Weekly Close Contest 🟩 or 🟥 - Week #24 Win up to 20k Sats! ⚡️ ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-21T08:45:00Z",
-    "fetched_at": "2026-12-21T19:47:25+00:00",
-    "score": 30,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1485,
       "verified_escrow": false
     }
   }
