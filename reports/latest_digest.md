@@ -1,7 +1,7 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-26 20:53 CST` (`2026-12-26T12:53:55+00:00`)
-- 精选条数: **30** | 高胜率机会(>=60分): **10** | 估值资金池: **$36,316.47**
+- 更新时间: `2026-12-27 02:49 CST` (`2026-12-26T18:49:48+00:00`)
+- 精选条数: **30** | 高胜率机会(>=60分): **12** | 估值资金池: **$41,836.47**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
 ---
@@ -22,7 +22,23 @@
 Hi! I've reviewed `🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 2. [77分 · $12,000] [远程] 海外 Web3 团队招技术负责人 / 高级后端工程师，5000-12000 USD/月，英文面试
+## 2. [85分 · ¥40,000] 海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签
+- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1267867
+- **AI 摘要**: 来自 v2ex，预算 ¥40,000，当前评论 0 条，初筛评分 85/100。
+- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
+- **风险提示**: 低风险
+- **执行步骤**:
+```text
+1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
+2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
+3. 先收 30%-50% 定金再交付完整源码与部署文档。
+```
+- **自荐/认领话术**:
+```text
+你好，看到你发布的「海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
+```
+
+## 3. [77分 · $12,000] [远程] 海外 Web3 团队招技术负责人 / 高级后端工程师，5000-12000 USD/月，英文面试
 - **来源**: `v2ex` | **评论竞争度**: 1 | **直达链接**: https://www.v2ex.com/t/1266714
 - **AI 摘要**: 来自 v2ex，预算 $12,000，当前评论 1 条，初筛评分 92/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -38,7 +54,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pr
 你好，看到你发布的「[远程] 海外 Web3 团队招技术负责人 / 高级后端工程师，5000-12000 USD/月，英文面试」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 3. [77分 · $8,000] [远程] 海外 Web3 团队招高级全栈 / 智能合约工程师，5000-8000 USD/月，英文面试
+## 4. [77分 · $8,000] [远程] 海外 Web3 团队招高级全栈 / 智能合约工程师，5000-8000 USD/月，英文面试
 - **来源**: `v2ex` | **评论竞争度**: 1 | **直达链接**: https://www.v2ex.com/t/1266626
 - **AI 摘要**: 来自 v2ex，预算 $8,000，当前评论 1 条，初筛评分 92/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -54,7 +70,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pr
 你好，看到你发布的「[远程] 海外 Web3 团队招高级全栈 / 智能合约工程师，5000-8000 USD/月，英文面试」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 4. [70分 · $2,500] 欧美 Web 全栈工程师 - 人需要在杭州
+## 5. [70分 · $2,500] 欧美 Web 全栈工程师 - 人需要在杭州
 - **来源**: `v2ex` | **评论竞争度**: 7 | **直达链接**: https://www.v2ex.com/t/1266642
 - **AI 摘要**: 来自 v2ex，预算 $2,500，当前评论 0 条，初筛评分 100/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -70,7 +86,23 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pr
 你好，看到你发布的「欧美 Web 全栈工程师 - 人需要在杭州」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 5. [70分 · Negotiable] [options] Accept unique prefixes of long option names
+## 6. [70分 · Negotiable] 招聘：作品美化 Agent 工程师
+- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1267857
+- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。
+- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
+- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
+- **执行步骤**:
+```text
+1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
+2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
+3. 先收 30%-50% 定金再交付完整源码与部署文档。
+```
+- **自荐/认领话术**:
+```text
+你好，看到你发布的「招聘：作品美化 Agent 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
+```
+
+## 7. [70分 · Negotiable] [options] Accept unique prefixes of long option names
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/dmarzzz/bounty-flagstem/issues/7
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 70/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -86,7 +118,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pr
 Hi! I've reviewed `[options] Accept unique prefixes of long option names` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 6. [70分 · Negotiable] [options] Convert option values with `type`
+## 8. [70分 · Negotiable] [options] Convert option values with `type`
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/dmarzzz/bounty-flagstem/issues/4
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 70/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -102,7 +134,7 @@ Hi! I've reviewed `[options] Accept unique prefixes of long option names` and re
 Hi! I've reviewed `[options] Convert option values with `type`` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 7. [65分 · Negotiable] [options] Suggest the closest option for a mistyped name
+## 9. [65分 · Negotiable] [options] Suggest the closest option for a mistyped name
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/dmarzzz/bounty-flagstem/issues/8
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -118,7 +150,7 @@ Hi! I've reviewed `[options] Convert option values with `type`` and reproduced t
 Hi! I've reviewed `[options] Suggest the closest option for a mistyped name` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 8. [65分 · Negotiable] [options] Read option defaults from environment variables
+## 10. [65分 · Negotiable] [options] Read option defaults from environment variables
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/dmarzzz/bounty-flagstem/issues/6
 - **AI 摘要**: 来自 github_bounty，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -134,7 +166,7 @@ Hi! I've reviewed `[options] Suggest the closest option for a mistyped name` and
 Hi! I've reviewed `[options] Read option defaults from environment variables` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 9. [62分 · $7.47] 🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [
+## 11. [62分 · $7.47] 🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [
 - **来源**: `github_bounty` | **评论竞争度**: 1 | **直达链接**: https://github.com/alfrexo95/bounty-bot/issues/144
 - **AI 摘要**: 来自 github_bounty，预算 $7.47，当前评论 1 条，初筛评分 62/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -150,7 +182,7 @@ Hi! I've reviewed `[options] Read option defaults from environment variables` an
 Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 10. [60分 · Negotiable] [远程] 选择性波峰焊设备控制系统优化，寻上位机 / EtherCAT 工程师（项目制，报酬面议）
+## 12. [60分 · Negotiable] [远程] 选择性波峰焊设备控制系统优化，寻上位机 / EtherCAT 工程师（项目制，报酬面议）
 - **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1267772
 - **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -166,8 +198,8 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 �
 你好，看到你发布的「[远程] 选择性波峰焊设备控制系统优化，寻上位机 / EtherCAT 工程师（项目制，报酬面议）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 11. [58分 · $200] Airbnb Remote Customer Support 远程线上客服兼职
-- **来源**: `eleduck` | **评论竞争度**: 7 | **直达链接**: https://eleduck.com/posts/z1fLxj
+## 13. [58分 · $200] Airbnb Remote Customer Support 远程线上客服兼职
+- **来源**: `eleduck` | **评论竞争度**: 8 | **直达链接**: https://eleduck.com/posts/z1fLxj
 - **AI 摘要**: 来自 eleduck，预算 $200，当前评论 7 条，初筛评分 58/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
 - **风险提示**: 评论数较多，注意先确认是否已被其他人认领/接单
@@ -182,7 +214,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 �
 你好，看到你发布的「Airbnb Remote Customer Support 远程线上客服兼职」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 12. [58分 · $200] 远程民宿客服
+## 14. [58分 · $200] 远程民宿客服
 - **来源**: `eleduck` | **评论竞争度**: 10 | **直达链接**: https://eleduck.com/posts/pqfyYk
 - **AI 摘要**: 来自 eleduck，预算 $200，当前评论 0 条，初筛评分 88/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -198,7 +230,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 �
 你好，看到你发布的「远程民宿客服」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 13. [57分 · $250] Two source-verification examples for the gig index; optional $25 audit pilot
+## 15. [57分 · $250] Two source-verification examples for the gig index; optional $25 audit pilot
 - **来源**: `github_bounty` | **评论竞争度**: 1 | **直达链接**: https://github.com/agenticgigs/skills/issues/12
 - **AI 摘要**: 来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。
 - **难度/工时**: Medium · 2-6h (`rule-fallback`)
@@ -212,36 +244,4 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 �
 - **自荐/认领话术**:
 ```text
 Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
-```
-
-## 14. [57分 · Negotiable] 【接受远程】工业自动化控制工程师（上位机 / EtherCAT 方向）
-- **来源**: `eleduck` | **评论竞争度**: 2 | **直达链接**: https://eleduck.com/posts/5Bfxlz
-- **AI 摘要**: 来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
-- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
-- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
-- **执行步骤**:
-```text
-1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
-2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
-3. 先收 30%-50% 定金再交付完整源码与部署文档。
-```
-- **自荐/认领话术**:
-```text
-你好，看到你发布的「【接受远程】工业自动化控制工程师（上位机 / EtherCAT 方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
-```
-
-## 15. [57分 · Negotiable] 高级前端开发工程师（PWA / Web 播放器方向）
-- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1267357
-- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
-- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
-- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
-- **执行步骤**:
-```text
-1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
-2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
-3. 先收 30%-50% 定金再交付完整源码与部署文档。
-```
-- **自荐/认领话术**:
-```text
-你好，看到你发布的「高级前端开发工程师（PWA / Web 播放器方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```

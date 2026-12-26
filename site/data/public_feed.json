@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-26T12:53:55+00:00"
+    "generated_at": "2026-12-26T18:49:48+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,19 +17,19 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 10,
-    "estimated_pool_usd": 36316.47,
+    "high_score_count": 12,
+    "estimated_pool_usd": 41836.47,
     "source_breakdown": {
       "github_bounty": 8,
-      "v2ex": 9,
+      "v2ex": 11,
       "eleduck": 10,
-      "remoteok": 3
+      "remoteok": 1
     },
-    "updated_utc": "2026-12-26T12:53:55+00:00",
-    "updated_cst": "2026-12-26 20:53 CST",
+    "updated_utc": "2026-12-26T18:49:48+00:00",
+    "updated_cst": "2026-12-27 02:49 CST",
     "last_run_fetched": 48,
     "last_run_new": 3,
-    "last_run_triaged": 0
+    "last_run_triaged": 2
   },
   "items": [
     {
@@ -72,6 +72,40 @@
       }
     },
     {
+      "id": "74a5e3a6ce397bf9",
+      "source": "v2ex",
+      "title": "海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签",
+      "url": "https://www.v2ex.com/t/1267867",
+      "summary": "职位：测试（新增） 薪资待遇：30K - 40K 工作时间：月休 6 招聘人数：5 个 职位要求： 1、熟悉软件测试基本理论，软件测试流程； 2、熟悉黑盒测试的基本方法，等价类、边界值等。 3、熟悉测试方案、测试用例、测试报告、缺陷单的设计编写。 4、熟悉 Linux 基本命令，并能在 Linux 系统下搭建测试环境。 5、熟悉 MySQL、Oracle 的日常应用及基本的 SQL 语句的使用。 6、熟悉常用的测试工具的使用,如禅道、SVN 等。 7、熟悉自动化测试工具 selenium、接口测试工具 soapUI、性能测试工具 LoadRunner； Telegram（HR 直联）：@hr_John_work 更多海外正规技术岗汇",
+      "budget_text": "¥40,000",
+      "budget_usd_est": 5520.0,
+      "currency": "CNY",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-26T14:40:37+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "score": 85,
+      "score_reasons": [
+        "+35 high explicit budget (¥40,000)",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 自动化)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 ¥40,000，当前评论 0 条，初筛评分 85/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "b4dd123112edae39",
       "source": "v2ex",
       "title": "[远程] 海外 Web3 团队招技术负责人 / 高级后端工程师，5000-12000 USD/月，英文面试",
@@ -86,7 +120,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T09:19:29+00:00",
-      "fetched_at": "2026-12-26T12:53:53+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
       "score": 77,
       "score_reasons": [
         "+35 high explicit budget ($12,000)",
@@ -120,7 +154,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T06:03:47+00:00",
-      "fetched_at": "2026-12-26T12:53:53+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
       "score": 77,
       "score_reasons": [
         "+35 high explicit budget ($8,000)",
@@ -170,6 +204,40 @@
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「欧美 Web 全栈工程师 - 人需要在杭州」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "3793846da7838aba",
+      "source": "v2ex",
+      "title": "招聘：作品美化 Agent 工程师",
+      "url": "https://www.v2ex.com/t/1267857",
+      "summary": "这是一个针对 AI 伴侣/互动叙事 平台的作品美化 Agent 工程师岗位 这个 agent 负责让不会代码的普通作者，也可以创造出精良的游玩界面（HTML,CSS,正则） 项目稳定，长期，纯远程团队，项目看板+日报+agent 的内部管理形态，配合透明友好 薪资标准：18-35K ，每月 5 号发薪，有季度奖金 面试同学请提交代表相关能力的 Agent 作品，并需要制作美化 agent 试题作品，相关算力成本可报销 岗位职责： • 让 Agent 读懂作品。 分析作品的题材、基调和设定，判断适合展示哪些状态栏、用什么形式展示。 • 让 Agent 生成高精度界面。 针对每部作品生成全新主题的游玩界面，元素丰富度和素材精细度达到平台",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-26T14:08:27+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "score": 70,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (typescript, react, ai, agent)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘：作品美化 Agent 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -379,7 +447,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T04:51:41+00:00",
-      "fetched_at": "2026-12-26T12:53:53+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
       "score": 60,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -414,14 +482,14 @@
         "外包零活",
         "运营"
       ],
-      "comments_count": 7,
+      "comments_count": 8,
       "created_at": "2026-12-26T09:45:13.788+08:00",
-      "fetched_at": "2026-12-26T12:53:55+00:00",
+      "fetched_at": "2026-12-26T18:49:48+00:00",
       "score": 58,
       "score_reasons": [
         "+28 solid budget ($200)",
         "+20 posted <24h ago",
-        "-10 crowded (7 comments)",
+        "-10 crowded (8 comments)",
         "+20 skill match (ai, 外包, 远程, 兼职)"
       ],
       "ai_triage": {
@@ -490,7 +558,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-26T12:53:50+00:00",
+      "fetched_at": "2026-12-26T18:49:44+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -529,7 +597,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-26T11:36:43.731+08:00",
-      "fetched_at": "2026-12-26T12:53:55+00:00",
+      "fetched_at": "2026-12-26T18:49:48+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -563,7 +631,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T10:08:31+00:00",
-      "fetched_at": "2026-12-26T12:53:53+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -778,7 +846,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-24T09:16:09+00:00",
-      "fetched_at": "2026-12-26T12:53:53+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
       "score": 54,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -889,7 +957,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T08:20:20+00:00",
-      "fetched_at": "2026-12-26T12:53:53+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -914,7 +982,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T11:18:55+00:00",
-      "fetched_at": "2026-12-26T12:53:53+00:00",
+      "fetched_at": "2026-12-26T18:49:46+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1008,76 +1076,6 @@
         "+5 skill match (兼职)"
       ],
       "ai_triage": null
-    },
-    {
-      "id": "703a838182e3cded",
-      "source": "remoteok",
-      "title": "SDE II Frontend (Contract) @ Netomi",
-      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-      "summary": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, low",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-17T06:40:06+00:00",
-      "fetched_at": "2026-12-22T02:05:51+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+20 skill match (javascript, ai, agent, automation)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 remoteok，预算 Negotiable，当前评论 0 条，初筛评分 57/100。",
-        "difficulty": "Medium",
-        "estimated_hours": "3-8h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
-        "pitch_draft": "Hi! Regarding 'SDE II Frontend (Contract) @ Netomi' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "27384bbab3b37420",
-      "source": "remoteok",
-      "title": "Frontend Engineer @ Airalo",
-      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
-      "summary": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, bu",
-      "budget_text": "$72,400-$108,600/yr",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-21T17:40:07+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
-      "score": 48,
-      "score_reasons": [
-        "+18 explicit remote salary ($72,400-$108,600/yr)",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 remoteok，预算 $72,400-$108,600/yr，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Medium",
-        "estimated_hours": "3-8h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
-        "pitch_draft": "Hi! Regarding 'Frontend Engineer @ Airalo' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
     }
   ]
 }
