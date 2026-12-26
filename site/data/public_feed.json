@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-26T18:49:48+00:00"
+    "generated_at": "2026-12-26T23:37:55+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,19 +17,19 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 12,
-    "estimated_pool_usd": 41836.47,
+    "high_score_count": 13,
+    "estimated_pool_usd": 61836.47,
     "source_breakdown": {
-      "github_bounty": 8,
+      "github_bounty": 9,
       "v2ex": 11,
-      "eleduck": 10,
+      "eleduck": 9,
       "remoteok": 1
     },
-    "updated_utc": "2026-12-26T18:49:48+00:00",
-    "updated_cst": "2026-12-27 02:49 CST",
-    "last_run_fetched": 48,
+    "updated_utc": "2026-12-26T23:37:55+00:00",
+    "updated_cst": "2026-12-27 07:37 CST",
+    "last_run_fetched": 50,
     "last_run_new": 3,
-    "last_run_triaged": 2
+    "last_run_triaged": 1
   },
   "items": [
     {
@@ -72,6 +72,45 @@
       }
     },
     {
+      "id": "da1795e049ae7531",
+      "source": "github_bounty",
+      "title": "🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/146",
+      "summary": "🤖 **Bounty Encontrado en Web3** - **Título:** [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) - **Monto:** $20000 - **Plataforma:** Web3 - **Enlace:** [https://github.com/Bx1-dev/bounty-board/issues/144](https://github.com/Bx1-dev/bounty-board/issu",
+      "budget_text": "$20,000",
+      "budget_usd_est": 20000.0,
+      "currency": "USD",
+      "tags": [
+        "github",
+        "bounty",
+        "verified-escrow",
+        "bounty",
+        "web3",
+        "alfrexo95/bounty-bot"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-26T21:13:59Z",
+      "fetched_at": "2026-12-26T23:37:51+00:00",
+      "score": 92,
+      "score_reasons": [
+        "+35 high explicit budget ($20,000)",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+10 skill match (ai, bot)",
+        "+15 verified escrow (Algora/Polar/Opire)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 github_bounty，预算 $20,000，当前评论 1 条，初筛评分 92/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+        "pitch_draft": "Hi! I've reviewed `🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "74a5e3a6ce397bf9",
       "source": "v2ex",
       "title": "海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签",
@@ -86,7 +125,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:40:37+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 85,
       "score_reasons": [
         "+35 high explicit budget (¥40,000)",
@@ -120,7 +159,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T09:19:29+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 77,
       "score_reasons": [
         "+35 high explicit budget ($12,000)",
@@ -154,7 +193,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-22T06:03:47+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 77,
       "score_reasons": [
         "+35 high explicit budget ($8,000)",
@@ -222,7 +261,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -447,7 +486,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T04:51:41+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 60,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -484,7 +523,7 @@
       ],
       "comments_count": 8,
       "created_at": "2026-12-26T09:45:13.788+08:00",
-      "fetched_at": "2026-12-26T18:49:48+00:00",
+      "fetched_at": "2026-12-26T23:37:55+00:00",
       "score": 58,
       "score_reasons": [
         "+28 solid budget ($200)",
@@ -558,7 +597,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-26T18:49:44+00:00",
+      "fetched_at": "2026-12-26T23:37:50+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -597,7 +636,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-26T11:36:43.731+08:00",
-      "fetched_at": "2026-12-26T18:49:48+00:00",
+      "fetched_at": "2026-12-26T23:37:55+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -631,7 +670,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T10:08:31+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -846,7 +885,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-24T09:16:09+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 54,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -957,7 +996,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T08:20:20+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -982,7 +1021,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T11:18:55+00:00",
-      "fetched_at": "2026-12-26T18:49:46+00:00",
+      "fetched_at": "2026-12-26T23:37:53+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1046,34 +1085,6 @@
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
         "+5 skill match (远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "e8fcf4dfa15eed8b",
-      "source": "eleduck",
-      "title": "【志愿者发布】全球内容主创招募",
-      "url": "https://eleduck.com/posts/Vvfknj",
-      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "线上兼职",
-        "企业直招",
-        "运营"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-24T11:54:41.816+08:00",
-      "fetched_at": "2026-12-24T06:03:28+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (兼职)"
       ],
       "ai_triage": null
     }
