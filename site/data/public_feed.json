@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-27T23:46:13+00:00"
+    "generated_at": "2026-12-28T06:10:32+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,19 +17,19 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 8,
-    "estimated_pool_usd": 62267.55,
+    "high_score_count": 9,
+    "estimated_pool_usd": 62543.55,
     "source_breakdown": {
       "github_bounty": 4,
       "v2ex": 13,
       "eleduck": 12,
       "remoteok": 1
     },
-    "updated_utc": "2026-12-27T23:46:13+00:00",
-    "updated_cst": "2026-12-28 07:46 CST",
-    "last_run_fetched": 49,
-    "last_run_new": 1,
-    "last_run_triaged": 0
+    "updated_utc": "2026-12-28T06:10:32+00:00",
+    "updated_cst": "2026-12-28 14:10 CST",
+    "last_run_fetched": 50,
+    "last_run_new": 8,
+    "last_run_triaged": 2
   },
   "items": [
     {
@@ -213,6 +213,44 @@
       }
     },
     {
+      "id": "73353afd997767b0",
+      "source": "eleduck",
+      "title": "【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）",
+      "url": "https://eleduck.com/posts/DjfYbp",
+      "summary": "本人管理一家上海的财务咨询公司，最近在给手上的项目做一些财务流程的自动化改造，前段时间自己借助 AI 编程工具折腾了挺久，技术架构已经搭好了，代码也写了不少，越往后发现调试还是挺耗精力的，决定把专业的事情交给专业的人来做，自己回去好好钻研主业哈哈。 所以想在社区里找一位有 RPA 开发经验的小伙伴，接手后续的开发、调试和长期维护工作。 【目前的项目进度】 整个项目主要是通过 RPA 操作金蝶财务软",
+      "budget_text": "¥2,000",
+      "budget_usd_est": 276.0,
+      "currency": "CNY",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "外包零活",
+        "开发",
+        "广州"
+      ],
+      "comments_count": 14,
+      "created_at": "2026-12-28T11:20:07.992+08:00",
+      "fetched_at": "2026-12-28T06:10:32+00:00",
+      "score": 63,
+      "score_reasons": [
+        "+28 solid budget (¥2,000)",
+        "+20 posted <24h ago",
+        "-10 crowded (14 comments)",
+        "+25 skill match (ai, 外包, 远程, 兼职)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 ¥2,000，当前评论 14 条，初筛评分 63/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "74a5e3a6ce397bf9",
       "source": "v2ex",
       "title": "海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签",
@@ -225,14 +263,14 @@
         "v2ex",
         "remote/outsource"
       ],
-      "comments_count": 4,
+      "comments_count": 5,
       "created_at": "2026-12-26T14:40:37+00:00",
-      "fetched_at": "2026-12-27T23:46:11+00:00",
+      "fetched_at": "2026-12-28T06:10:30+00:00",
       "score": 62,
       "score_reasons": [
         "+35 high explicit budget (¥40,000)",
         "+12 posted <72h ago",
-        "+5 moderate competition (4 comments)",
+        "+5 moderate competition (5 comments)",
         "+10 skill match (ai, 自动化)"
       ],
       "ai_triage": {
@@ -300,7 +338,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2026-12-27T23:46:11+00:00",
+      "fetched_at": "2026-12-28T06:10:30+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -411,7 +449,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-27T23:46:07+00:00",
+      "fetched_at": "2026-12-28T06:10:26+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -484,7 +522,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-27T11:49:34+00:00",
-      "fetched_at": "2026-12-27T23:46:11+00:00",
+      "fetched_at": "2026-12-28T06:10:30+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -499,6 +537,40 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「招聘： \r\nAI BD 总监，\r\n硬件拓展总监（深圳），\r\n高级服务端（Go），做市系统后端（Go），\r\n高级安全， \r\n链上数据开发， \r\nEVM 交易路由， \r\nC++低延迟交易系统， \r\nC++交易系统专家/架构师。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "8f6e0be1a4393067",
+      "source": "v2ex",
+      "title": "招聘<远程>Devops 工程师",
+      "url": "https://www.v2ex.com/t/1268165",
+      "summary": "岗位：远程 Devops 工程师 薪资：20-40k 硬性要求：需要 base 海外远程办公 岗位职责 （一）K8s 服务器运维 - 熟练操作 K8s 集群，负责部署、配置、监控及故障排查，管理 Pod、Service 等核心资源，保障集群稳定运行。 - 优化 K8s 组件运维，推进 IaC 实践，使用 Terraform、Helm 等工具实现集群自动化部署；搭建监控告警体系，快速处置异常并输出优化方案。 - 配合研发完成容器化改造，优化 Docker 镜像流程，衔接 CI/CD 流水线，实现研发交付自动化。 （二）海外服务器统筹管理 - 协助负责人管理海外多区域 200 台服务器，完成初始化、安全加固及资产台账管理，确保资产可追溯",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-28T05:28:39+00:00",
+      "fetched_at": "2026-12-28T06:10:30+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (远程, 自动化)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘<远程>Devops 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -685,6 +757,35 @@
       }
     },
     {
+      "id": "2d136fcb71772f50",
+      "source": "eleduck",
+      "title": "【个人接零活/可小单试做】表格整理/文档排版/数据录入/基础文案客服（每天稳定2小时）",
+      "url": "https://eleduck.com/posts/QZfj3Q",
+      "summary": "你好，个人承接线上远程零活，不接视频剪辑，其他基础办公、文案、客服类工作都可以边做边学，踏实靠谱。",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "外包零活",
+        "其它",
+        "其他"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-28T13:15:45.143+08:00",
+      "fetched_at": "2026-12-28T06:10:32+00:00",
+      "score": 52,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+15 skill match (外包, 远程, 兼职)"
+      ],
+      "ai_triage": null
+    },
+    {
       "id": "5815e207ffee425e",
       "source": "v2ex",
       "title": "[远程] 选择性波峰焊设备控制系统优化，寻上位机 / EtherCAT 工程师（项目制，报酬面议）",
@@ -699,7 +800,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T04:51:41+00:00",
-      "fetched_at": "2026-12-27T23:46:11+00:00",
+      "fetched_at": "2026-12-28T06:10:30+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -733,7 +834,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-24T10:08:31+00:00",
-      "fetched_at": "2026-12-27T23:46:11+00:00",
+      "fetched_at": "2026-12-28T06:10:30+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -753,11 +854,11 @@
       }
     },
     {
-      "id": "6acb6e6f3b0a4bcd",
+      "id": "e826dd22a2390d91",
       "source": "v2ex",
-      "title": "深圳外企好职位：GenAI engineer，原来团队从印度迁到了深圳",
-      "url": "https://www.v2ex.com/t/1267913",
-      "summary": "深圳外企好职位：GenAI engineer，原来团队从印度迁到了深圳 有金融背景佳， 英语口语流利（要外企背景，全英文面试） 薪资：100-120W 需要：金融背景、AI 项目经验（担任的角色）AI 应用经验+风险模型经验， 风控/合规/数据治理/模型监管，保险和金融与其他行业的区别，特别要强调以上 4 点。 联系方式： Wechat：fancyfrees 备注：该公司 AI 产品经理也在招聘，要求都是一样的，金融+外企背景+英语流利",
+      "title": "[内推]20261228 渣打银行 广州 & 天津 | 78 个在招岗位",
+      "url": "https://www.v2ex.com/t/1268181",
+      "summary": "广州 31 个 | 天津 47 个 社招，5 年以上经验，硕士以上学历可放宽。Work life balance，年假 15-20 天，每周两到三天居家办公, 五险一金 + 补充商业险。 英文水平要求高，全英面试，硬性要求，部分面试官不一定全英面试，不保证。 简历发我内推, 自行投递不走内推渠道，之前自行投递过的不用再联系我了，节约大家时间（ wechat base64 ）：Um9ybzc0NTY5ODE0MA== 职级：band 数字越小职级越高（4 最高，8 最低），band5 高于 band6 高于 band7，建议根据自身工作履历选择 标 ×N 的是同一职位有多个 HC；截止写区间的，以最晚的那个为准。点击岗位名称可调转对应",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
@@ -766,8 +867,8 @@
         "remote/outsource"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-27T03:31:57+00:00",
-      "fetched_at": "2026-12-27T23:46:11+00:00",
+      "created_at": "2026-12-28T06:08:16+00:00",
+      "fetched_at": "2026-12-28T06:10:30+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -950,7 +1051,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-25T08:43:34+00:00",
-      "fetched_at": "2026-12-27T23:46:11+00:00",
+      "fetched_at": "2026-12-28T06:10:30+00:00",
       "score": 47,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -968,96 +1069,6 @@
         "red_flags": "低风险",
         "provider": "rule-fallback"
       }
-    },
-    {
-      "id": "586ec4bb7d655a49",
-      "source": "eleduck",
-      "title": "增长负责人",
-      "url": "https://eleduck.com/posts/BafvWm",
-      "summary": "公司与产品介绍 我们是一家 AI native 公司，目前正在打造视频工作流产品、科研 Agent 等软件产品，下一步也将向硬件产品方向拓展。 现招募一位增长负责人，负责软件产品的用户增长。你需要从策略到落地都自己扛，对拉新、激活、留存和转化的结果负责。 你要做的事 - 定增长目标，拆成可执行的获客、激活和留存动作 - 找到适合这个产品的获客渠道，并持续验证哪条路有效 - 设计增长实验，看数据，留",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "混合办公",
-        "企业直招",
-        "运营"
-      ],
-      "comments_count": 1,
-      "created_at": "2026-12-27T16:02:45.762+08:00",
-      "fetched_at": "2026-12-27T23:46:13+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+12 low competition (1 comments)",
-        "+10 skill match (ai, agent)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "46d4e82bbb311dca",
-      "source": "v2ex",
-      "title": "AI 短剧工作感兴趣的看这里（全远程办公）\r\nAI 短剧制作/AI 短剧编剧/AI 短剧工程师/AI 短剧导演/AI 短剧剧本审核专员（剧审）",
-      "url": "https://www.v2ex.com/t/1267519",
-      "summary": "AI 短剧制作 10-22k 招聘能独立完成整集短剧的制作师，投递须附本人视频作品，题材不限。 岗位职责 1. 根据剧本拆解剧情，设计分镜、角色和场景，明确每场戏的表演重点、镜头安排和情绪转折。 2. 独立完成从素材生成到单集交付的制作流程，包括角色与场景参考、视频生成、配音配乐、剪辑及成片包装。 3. 把控人物表演和镜头衔接。多人对话时，角色的视线、动作和情绪要接得上。连续剧集中，人物外形、声音和场景风格要保持一致。 4. 根据编剧、导演及运营反馈调整成片，能判断哪些问题需要重新生成，哪些可以通过剪辑或局部修改解决，按排期稳定交付。 5. 整理可复用的角色、场景、声音素材和制作模板，提高后续剧集的制作效率。 任职要求 1. 有 A",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-25T03:45:20+00:00",
-      "fetched_at": "2026-12-27T23:46:11+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「AI 短剧工作感兴趣的看这里（全远程办公）\r\nAI 短剧制作/AI 短剧编剧/AI 短剧工程师/AI 短剧导演/AI 短剧剧本审核专员（剧审）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "b9532c167c6a3227",
-      "source": "eleduck",
-      "title": "【志愿者发布】海外社媒创意编导/全球远程/可兼职",
-      "url": "https://eleduck.com/posts/OGfq9k",
-      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "企业直招",
-        "运营"
-      ],
-      "comments_count": 1,
-      "created_at": "2026-12-26T10:46:38.092+08:00",
-      "fetched_at": "2026-12-26T18:49:48+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+12 low competition (1 comments)",
-        "+10 skill match (远程, 兼职)"
-      ],
-      "ai_triage": null
     }
   ]
 }
