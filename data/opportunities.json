@@ -17,14 +17,14 @@
       "广州"
     ],
     "repo_stars": 0,
-    "comments_count": 75,
+    "comments_count": 77,
     "created_at": "2026-12-28T11:20:07.992+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 55,
     "score_reasons": [
       "+28 solid budget (¥2,000)",
       "+12 posted <72h ago",
-      "-10 crowded (75 comments)",
+      "-10 crowded (77 comments)",
       "+25 skill match (ai, 外包, 远程, 兼职)"
     ],
     "ai_triage": {
@@ -34,6 +34,56 @@
       "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
       "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
       "pitch_draft": "你好，看到你发布的「【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "0feeacfd52f74986",
+    "source": "eleduck",
+    "title": "远程全职-AI开发招聘",
+    "url": "https://eleduck.com/posts/rdf8Yy",
+    "summary": "AI开发工程师： 岗位职责： 1. 负责AI应用产品的后端服务设计与开发，基于Go语言构建高可用、高性能的分布式系统； 2. 参与大模型（LLM）相关能力的产品化落地，包括但不限于RAG检索增强、Agent框架、Prompt工程、模型调用与编排等； 3. 负责AI能力与业务系统的集成对接，设计并实现稳定的API接口、数据处理管道及异步任务调度； 4. 参与系统架构设计、性能优化、故障",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "全职远程",
+      "企业直招",
+      "AI工程师",
+      "AI/人工智能"
+    ],
+    "repo_stars": 0,
+    "comments_count": 5,
+    "created_at": "2026-12-29T14:22:09.019+08:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
+    "score": 55,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+5 moderate competition (5 comments)",
+      "+25 skill match (ai, agent, llm, api)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 5 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「远程全职-AI开发招聘」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
       "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
       "provider": "rule-fallback"
     },
@@ -69,7 +119,7 @@
     "repo_stars": 0,
     "comments_count": 3,
     "created_at": "2026-12-29T14:54:22.816+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -110,7 +160,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-28T21:40:41.484+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 44,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -160,7 +210,7 @@
     "repo_stars": 0,
     "comments_count": 5,
     "created_at": "2026-12-28T07:55:18.915+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 37,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -198,14 +248,14 @@
       "线上兼职"
     ],
     "repo_stars": 0,
-    "comments_count": 56,
+    "comments_count": 59,
     "created_at": "2026-12-28T23:44:12.896+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (56 comments)",
+      "-10 crowded (59 comments)",
       "+25 skill match (ai, agent, n8n, dify)"
     ],
     "ai_triage": {
@@ -248,14 +298,14 @@
       "工具/应用"
     ],
     "repo_stars": 0,
-    "comments_count": 69,
+    "comments_count": 70,
     "created_at": "2026-12-27T10:45:43.798+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (69 comments)",
+      "-10 crowded (70 comments)",
       "+25 skill match (ai, 外包, 兼职, 自动化)"
     ],
     "ai_triage": null,
@@ -291,7 +341,7 @@
     "repo_stars": 0,
     "comments_count": 12,
     "created_at": "2026-12-26T11:36:43.731+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 20,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -341,7 +391,7 @@
     "repo_stars": 0,
     "comments_count": 57,
     "created_at": "2026-12-22T21:53:54.799+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 15,
     "score_reasons": [
       "+18 verified micro-budget (¥400)",
@@ -389,14 +439,14 @@
       "AI/人工智能"
     ],
     "repo_stars": 0,
-    "comments_count": 53,
+    "comments_count": 54,
     "created_at": "2026-12-25T14:18:01.456+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
-      "-10 crowded (53 comments)",
+      "-10 crowded (54 comments)",
       "+15 skill match (ai, 远程, 兼职)"
     ],
     "ai_triage": null,
@@ -431,7 +481,7 @@
     "repo_stars": 0,
     "comments_count": 8,
     "created_at": "2026-12-29T17:10:11.190+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -471,7 +521,7 @@
     "repo_stars": 0,
     "comments_count": 25,
     "created_at": "2026-12-28T10:34:19.907+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -512,7 +562,7 @@
     "repo_stars": 0,
     "comments_count": 16,
     "created_at": "2026-12-27T10:47:34.438+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -553,7 +603,7 @@
     "repo_stars": 0,
     "comments_count": 10,
     "created_at": "2026-12-26T17:09:50.017+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 10,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -594,54 +644,13 @@
     "repo_stars": 0,
     "comments_count": 51,
     "created_at": "2026-12-23T17:35:58.355+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 10,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
       "-10 crowded (51 comments)",
       "+10 skill match (外包, 兼职)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
-    "id": "55d098f14422ba3d",
-    "source": "eleduck",
-    "title": "【远程招聘｜视频剪辑师｜长期合作】",
-    "url": "https://eleduck.com/posts/OGfqLV",
-    "summary": "【远程招聘｜视频剪辑师｜长期合作】 我们是一家海外金融服务公司，目前因业务发展需要，招聘一名远程视频剪辑师，期待有创意、有审美的小伙伴加入！ 📌 工作内容 负责财经资讯、知识科普、品牌宣传及口播类短视频剪辑； 独立完成视频剪辑、字幕、配乐、调色及基础特效制作； 根据不同社交媒体平台的内容风格进行视频制作与优化。 📌 任职要求 熟练使用剪映专业版、Premiere Pro 等视频剪辑",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线上兼职",
-      "企业直招",
-      "运营",
-      "区块链&Web3"
-    ],
-    "repo_stars": 0,
-    "comments_count": 15,
-    "created_at": "2026-12-23T10:20:23.840+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
-    "score": 10,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "-10 crowded (15 comments)",
-      "+10 skill match (远程, 兼职)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -676,7 +685,7 @@
     "repo_stars": 0,
     "comments_count": 32,
     "created_at": "2026-12-21T13:41:17.678+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -726,7 +735,7 @@
     "repo_stars": 0,
     "comments_count": 95,
     "created_at": "2026-12-18T19:39:01.127+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -767,7 +776,7 @@
     "repo_stars": 0,
     "comments_count": 38,
     "created_at": "2026-12-22T11:49:38.434+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -808,7 +817,7 @@
     "repo_stars": 0,
     "comments_count": 64,
     "created_at": "2026-12-19T21:03:09.979+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -849,7 +858,7 @@
     "repo_stars": 0,
     "comments_count": 27,
     "created_at": "2026-12-23T13:02:08.585+08:00",
-    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "fetched_at": "2026-12-29T23:30:13+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -885,7 +894,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T02:18:20+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 70,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -923,7 +932,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T15:38:04+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 70,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -961,7 +970,7 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-28T08:08:46+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 67,
     "score_reasons": [
       "+35 high explicit budget ($8,000)",
@@ -999,7 +1008,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-28T16:38:45+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 57,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1037,7 +1046,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-26T14:08:27+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1075,7 +1084,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T07:10:11+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1113,7 +1122,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T06:05:37+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 50,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1142,7 +1151,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-29T09:53:15+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 47,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1171,7 +1180,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-26T04:51:41+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1209,7 +1218,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T09:27:32+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1222,32 +1231,33 @@
     }
   },
   {
-    "id": "e826dd22a2390d91",
-    "source": "v2ex",
-    "title": "[内推]20261228 渣打银行 广州 & 天津 | 78 个在招岗位",
-    "url": "https://www.v2ex.com/t/1268181",
-    "summary": "广州 31 个 | 天津 47 个 社招，5 年以上经验，硕士以上学历可放宽。Work life balance，年假 15-20 天，每周两到三天居家办公, 五险一金 + 补充商业险。 英文水平要求高，全英面试，硬性要求，部分面试官不一定全英面试，不保证。 简历发我内推, 自行投递不走内推渠道，之前自行投递过的不用再联系我了，节约大家时间（ wechat base64 ）：Um9ybzc0NTY5ODE0MA== 职级：band 数字越小职级越高（4 最高，8 最低），band5 高于 band6 高于 band7，建议根据自身工作履历选择 标 ×N 的是同一职位有多个 HC；截止写区间的，以最晚的那个为准。点击岗位名称可调转对应具体 JD，自行投递不走内推渠道且之后不能再进行内推 📍 广州（ 31 个岗位） Band 4 岗位 | 部门 | 截止 | 概括 ---|---|---|--- [FSS Investor Services Tech Head](https://jobs.standardchartered.com/job/FSS-Investor-Services-Tech-Head/63618-en_GB) | FSS | 2027/1/1 | 基金行政与过户代理平台技术负责人，主导代币化架构，需 15 年以上经验 Band 5 岗位 | 部门 | 截止 | 概括 ---|---|---|--- [AVP, Business Analyst, WRB Tech](https://jobs.standardchartered.com/job/AVP%2C-Business-Analyst%2C-WRB-Tech/64891-en_GB) | WRB | 2027/1/1 | 资深业务分析师，负责财富管理与金融市场后台交易生命周期系统需求，无年限硬门槛 [Applied AI Analyst, CIB AI CoE](https://jobs.standardchartered.com/job/Applied-AI-Analyst%2C-CIB-AI-...",
+    "id": "dcae0cc3c420d7c3",
+    "source": "remoteok",
+    "title": "AI/ML Engineer @ Solvative",
+    "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+    "summary": "AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamentals in Machine Learning, predictive analytics, and classification algorithms, along with practical experience building reliable, scalable AI systems. We are specifically looking for candidates who have implemented real-world AI solutions in production environments, beyond basic LLM API integrations or API wrapper development. Key Responsibilities Design, develop, train, and deploy machine learning models for real-world business problems. Implement predictive analytics and classification algorithms. Build production-ready AI applications using modern AI architectures. Deve...",
     "budget_text": "Negotiable",
     "budget_usd_est": 0.0,
     "currency": "USD",
     "tags": [
-      "v2ex",
-      "remote/outsource"
+      "remoteok",
+      "remote",
+      "programming"
     ],
     "repo_stars": 0,
     "comments_count": 0,
-    "created_at": "2026-12-28T06:08:16+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
-    "score": 42,
+    "created_at": "2026-12-24T08:20:20+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
+    "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
+      "+5 posted <7d ago",
       "+20 zero comments (early mover)",
-      "+5 skill match (ai)"
+      "+15 skill match (ai, llm, api)"
     ],
     "ai_triage": null,
     "raw_meta": {
-      "node": "jobs"
+      "company": "Solvative"
     }
   },
   {
@@ -1266,7 +1276,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-25T08:43:34+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1304,7 +1314,7 @@
     "repo_stars": 0,
     "comments_count": 3,
     "created_at": "2026-12-24T09:16:09+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1342,7 +1352,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T13:48:02+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1380,7 +1390,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-28T05:28:39+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 39,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1418,7 +1428,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-25T03:45:20+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1456,7 +1466,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-12-25T12:03:16+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1467,65 +1477,6 @@
     "ai_triage": null,
     "raw_meta": {
       "node": "remote"
-    }
-  },
-  {
-    "id": "6ed9cec9fc17be27",
-    "source": "v2ex",
-    "title": "[远程] 台湾游戏团队招聘产品经理 35k-60k",
-    "url": "https://www.v2ex.com/t/1267409",
-    "summary": "工作地点： 全球远程办公，不限国家及地区 岗位职责： 负责公司核心产品的整体规划与设计，根据业务发展目标制定产品战略、产品路线图及阶段性迭代计划。 深入分析市场趋势、用户需求及竞品动态，挖掘业务机会，推动产品创新与优化。 负责产品需求调研、需求分析、PRD 文档编写、原型设计及产品流程梳理。 协调研发、设计、测试、运营等跨职能团队，推动产品从需求立项到开发上线的全流程落地。 持续跟踪产品核心数据指标，通过数据分析发现问题，优化用户体验及产品转化效率。 建立产品管理机制，完善产品需求评审、版本管理及迭代流程。 任职要求： 本科及以上学历，3 年以上互联网产品经理相关工作经验，有独立负责完整产品项目的经验。 具备较强的产品规划、需求分析及产品设计能力，能够独立完成产品方案设计。 熟悉产品研发流程，具备良好的项目管理能力，能够推动跨部门协作及项目交付。 具备较强的数据分析能力，能够基于业务数据制定产品优化策略。 具备优秀的沟通协调能力、逻辑思维能力及解决复杂问题的能力。 有国际化产品、互联网游戏、休闲游戏或大型互联网平台相关经验者优先。 英语可作为工作语言者优先，具备远程跨时区协作经验者优先。 Telegram（HR 直联）：@hr_John_work 更多海外正规技术岗汇总 TG 频道：aHR0cHM6Ly90Lm1lL092ZXJzZWFzX0lUX0pvYnM= （base64）",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 7,
-    "created_at": "2026-12-24T16:25:18+00:00",
-    "fetched_at": "2026-12-29T17:56:10+00:00",
-    "score": 5,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "-10 crowded (7 comments)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "dcae0cc3c420d7c3",
-    "source": "remoteok",
-    "title": "AI/ML Engineer @ Solvative",
-    "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
-    "summary": "AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamentals in Machine Learning, predictive analytics, and classification algorithms, along with practical experience building reliable, scalable AI systems. We are specifically looking for candidates who have implemented real-world AI solutions in production environments, beyond basic LLM API integrations or API wrapper development. Key Responsibilities Design, develop, train, and deploy machine learning models for real-world business problems. Implement predictive analytics and classification algorithms. Build production-ready AI applications using modern AI architectures. Deve...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "programming"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-24T08:20:20+00:00",
-    "fetched_at": "2026-12-29T17:56:09+00:00",
-    "score": 45,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+20 zero comments (early mover)",
-      "+15 skill match (ai, llm, api)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "company": "Solvative"
     }
   },
   {
@@ -1545,11 +1496,11 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T23:20:21+00:00",
-    "fetched_at": "2026-12-29T17:56:09+00:00",
-    "score": 35,
+    "fetched_at": "2026-12-29T23:30:11+00:00",
+    "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
+      "-8 stale (>7d)",
       "+20 zero comments (early mover)",
       "+5 skill match (ai)"
     ],
@@ -1575,7 +1526,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T01:20:07+00:00",
-    "fetched_at": "2026-12-29T17:56:09+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1605,7 +1556,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-22T15:40:21+00:00",
-    "fetched_at": "2026-12-29T17:56:09+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1615,6 +1566,35 @@
     "ai_triage": null,
     "raw_meta": {
       "company": "ClickHouse"
+    }
+  },
+  {
+    "id": "6ed9cec9fc17be27",
+    "source": "v2ex",
+    "title": "[远程] 台湾游戏团队招聘产品经理 35k-60k",
+    "url": "https://www.v2ex.com/t/1267409",
+    "summary": "工作地点： 全球远程办公，不限国家及地区 岗位职责： 负责公司核心产品的整体规划与设计，根据业务发展目标制定产品战略、产品路线图及阶段性迭代计划。 深入分析市场趋势、用户需求及竞品动态，挖掘业务机会，推动产品创新与优化。 负责产品需求调研、需求分析、PRD 文档编写、原型设计及产品流程梳理。 协调研发、设计、测试、运营等跨职能团队，推动产品从需求立项到开发上线的全流程落地。 持续跟踪产品核心数据指标，通过数据分析发现问题，优化用户体验及产品转化效率。 建立产品管理机制，完善产品需求评审、版本管理及迭代流程。 任职要求： 本科及以上学历，3 年以上互联网产品经理相关工作经验，有独立负责完整产品项目的经验。 具备较强的产品规划、需求分析及产品设计能力，能够独立完成产品方案设计。 熟悉产品研发流程，具备良好的项目管理能力，能够推动跨部门协作及项目交付。 具备较强的数据分析能力，能够基于业务数据制定产品优化策略。 具备优秀的沟通协调能力、逻辑思维能力及解决复杂问题的能力。 有国际化产品、互联网游戏、休闲游戏或大型互联网平台相关经验者优先。 英语可作为工作语言者优先，具备远程跨时区协作经验者优先。 Telegram（HR 直联）：@hr_John_work 更多海外正规技术岗汇总 TG 频道：aHR0cHM6Ly90Lm1lL092ZXJzZWFzX0lUX0pvYnM= （base64）",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 7,
+    "created_at": "2026-12-24T16:25:18+00:00",
+    "fetched_at": "2026-12-29T23:30:11+00:00",
+    "score": 5,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "-10 crowded (7 comments)",
+      "+5 skill match (远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
     }
   },
   {
@@ -1637,7 +1617,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T02:19:35Z",
-    "fetched_at": "2026-12-29T17:56:08+00:00",
+    "fetched_at": "2026-12-29T23:30:03+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1672,7 +1652,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T10:45:17Z",
-    "fetched_at": "2026-12-29T17:56:08+00:00",
+    "fetched_at": "2026-12-29T23:30:03+00:00",
     "score": 30,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1705,7 +1685,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2026-11-29T09:43:57Z",
-    "fetched_at": "2026-12-29T17:56:07+00:00",
+    "fetched_at": "2026-12-29T23:30:02+00:00",
     "score": 57,
     "score_reasons": [
       "+28 solid budget ($250)",
@@ -1747,11 +1727,11 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-28T18:13:06Z",
-    "fetched_at": "2026-12-29T17:56:07+00:00",
-    "score": 40,
+    "fetched_at": "2026-12-29T23:30:02+00:00",
+    "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
+      "+12 posted <72h ago",
       "+20 zero comments (early mover)",
       "+10 skill match (ai, agent)",
       "-15 unverified bounty repo"
@@ -1781,7 +1761,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-11-21T04:38:31Z",
-    "fetched_at": "2026-12-29T17:56:07+00:00",
+    "fetched_at": "2026-12-29T23:30:02+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1818,7 +1798,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-20T04:59:33Z",
-    "fetched_at": "2026-12-29T17:56:07+00:00",
+    "fetched_at": "2026-12-29T23:30:02+00:00",
     "score": 4,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1855,7 +1835,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-20T04:59:30Z",
-    "fetched_at": "2026-12-29T17:56:07+00:00",
+    "fetched_at": "2026-12-29T23:30:02+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1869,6 +1849,76 @@
       "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
       "number": 6,
       "verified_escrow": false
+    }
+  },
+  {
+    "id": "55d098f14422ba3d",
+    "source": "eleduck",
+    "title": "【远程招聘｜视频剪辑师｜长期合作】",
+    "url": "https://eleduck.com/posts/OGfqLV",
+    "summary": "【远程招聘｜视频剪辑师｜长期合作】 我们是一家海外金融服务公司，目前因业务发展需要，招聘一名远程视频剪辑师，期待有创意、有审美的小伙伴加入！ 📌 工作内容 负责财经资讯、知识科普、品牌宣传及口播类短视频剪辑； 独立完成视频剪辑、字幕、配乐、调色及基础特效制作； 根据不同社交媒体平台的内容风格进行视频制作与优化。 📌 任职要求 熟练使用剪映专业版、Premiere Pro 等视频剪辑",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线上兼职",
+      "企业直招",
+      "运营",
+      "区块链&Web3"
+    ],
+    "repo_stars": 0,
+    "comments_count": 15,
+    "created_at": "2026-12-23T10:20:23.840+08:00",
+    "fetched_at": "2026-12-29T17:56:12+00:00",
+    "score": 10,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "-10 crowded (15 comments)",
+      "+10 skill match (远程, 兼职)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "e826dd22a2390d91",
+    "source": "v2ex",
+    "title": "[内推]20261228 渣打银行 广州 & 天津 | 78 个在招岗位",
+    "url": "https://www.v2ex.com/t/1268181",
+    "summary": "广州 31 个 | 天津 47 个 社招，5 年以上经验，硕士以上学历可放宽。Work life balance，年假 15-20 天，每周两到三天居家办公, 五险一金 + 补充商业险。 英文水平要求高，全英面试，硬性要求，部分面试官不一定全英面试，不保证。 简历发我内推, 自行投递不走内推渠道，之前自行投递过的不用再联系我了，节约大家时间（ wechat base64 ）：Um9ybzc0NTY5ODE0MA== 职级：band 数字越小职级越高（4 最高，8 最低），band5 高于 band6 高于 band7，建议根据自身工作履历选择 标 ×N 的是同一职位有多个 HC；截止写区间的，以最晚的那个为准。点击岗位名称可调转对应具体 JD，自行投递不走内推渠道且之后不能再进行内推 📍 广州（ 31 个岗位） Band 4 岗位 | 部门 | 截止 | 概括 ---|---|---|--- [FSS Investor Services Tech Head](https://jobs.standardchartered.com/job/FSS-Investor-Services-Tech-Head/63618-en_GB) | FSS | 2027/1/1 | 基金行政与过户代理平台技术负责人，主导代币化架构，需 15 年以上经验 Band 5 岗位 | 部门 | 截止 | 概括 ---|---|---|--- [AVP, Business Analyst, WRB Tech](https://jobs.standardchartered.com/job/AVP%2C-Business-Analyst%2C-WRB-Tech/64891-en_GB) | WRB | 2027/1/1 | 资深业务分析师，负责财富管理与金融市场后台交易生命周期系统需求，无年限硬门槛 [Applied AI Analyst, CIB AI CoE](https://jobs.standardchartered.com/job/Applied-AI-Analyst%2C-CIB-AI-...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-28T06:08:16+00:00",
+    "fetched_at": "2026-12-29T17:56:10+00:00",
+    "score": 42,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "jobs"
     }
   },
   {
@@ -7382,42 +7432,6 @@
     "raw_meta": {
       "repo": "relayhop/sn-monetization-runtime",
       "number": 1492,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "e12047454c790afd",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-22T07:04",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1491",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1634527 AI 1 135 250000 7 14.4 9274 30907 recent@AI|top@AI OPEN_BOUNTY MCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-22T07:04:23Z",
-    "fetched_at": "2026-12-23T05:52:22+00:00",
-    "score": 40,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, mcp)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1491,
       "verified_escrow": false
     }
   }

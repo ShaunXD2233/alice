@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-29T17:56:12+00:00"
+    "generated_at": "2026-12-29T23:30:13+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -18,17 +18,17 @@
   "stats": {
     "total_items": 30,
     "high_score_count": 8,
-    "estimated_pool_usd": 68021.47,
+    "estimated_pool_usd": 67607.47,
     "source_breakdown": {
       "github_bounty": 4,
       "v2ex": 12,
       "eleduck": 13,
       "remoteok": 1
     },
-    "updated_utc": "2026-12-29T17:56:12+00:00",
-    "updated_cst": "2026-12-30 01:56 CST",
-    "last_run_fetched": 49,
-    "last_run_new": 4,
+    "updated_utc": "2026-12-29T23:30:13+00:00",
+    "updated_cst": "2026-12-30 07:30 CST",
+    "last_run_fetched": 48,
+    "last_run_new": 1,
     "last_run_triaged": 1
   },
   "items": [
@@ -193,7 +193,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-29T02:18:20+00:00",
-      "fetched_at": "2026-12-29T17:56:10+00:00",
+      "fetched_at": "2026-12-29T23:30:11+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -227,7 +227,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-29T15:38:04+00:00",
-      "fetched_at": "2026-12-29T17:56:10+00:00",
+      "fetched_at": "2026-12-29T23:30:11+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -261,7 +261,7 @@
       ],
       "comments_count": 4,
       "created_at": "2026-12-28T08:08:46+00:00",
-      "fetched_at": "2026-12-29T17:56:10+00:00",
+      "fetched_at": "2026-12-29T23:30:11+00:00",
       "score": 67,
       "score_reasons": [
         "+35 high explicit budget ($8,000)",
@@ -411,7 +411,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-29T17:56:07+00:00",
+      "fetched_at": "2026-12-29T23:30:02+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -446,7 +446,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-28T16:38:45+00:00",
-      "fetched_at": "2026-12-29T17:56:10+00:00",
+      "fetched_at": "2026-12-29T23:30:11+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -520,14 +520,14 @@
         "开发",
         "广州"
       ],
-      "comments_count": 75,
+      "comments_count": 77,
       "created_at": "2026-12-28T11:20:07.992+08:00",
-      "fetched_at": "2026-12-29T17:56:12+00:00",
+      "fetched_at": "2026-12-29T23:30:13+00:00",
       "score": 55,
       "score_reasons": [
         "+28 solid budget (¥2,000)",
         "+12 posted <72h ago",
-        "-10 crowded (75 comments)",
+        "-10 crowded (77 comments)",
         "+25 skill match (ai, 外包, 远程, 兼职)"
       ],
       "ai_triage": {
@@ -537,6 +537,44 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "0feeacfd52f74986",
+      "source": "eleduck",
+      "title": "远程全职-AI开发招聘",
+      "url": "https://eleduck.com/posts/rdf8Yy",
+      "summary": "AI开发工程师： 岗位职责： 1. 负责AI应用产品的后端服务设计与开发，基于Go语言构建高可用、高性能的分布式系统； 2. 参与大模型（LLM）相关能力的产品化落地，包括但不限于RAG检索增强、Agent框架、Prompt工程、模型调用与编排等； 3. 负责AI能力与业务系统的集成对接，设计并实现稳定的API接口、数据处理管道及异步任务调度； 4. 参与系统架构设计、性能优化、故障",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "全职远程",
+        "企业直招",
+        "AI工程师",
+        "AI/人工智能"
+      ],
+      "comments_count": 5,
+      "created_at": "2026-12-29T14:22:09.019+08:00",
+      "fetched_at": "2026-12-29T23:30:13+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+5 moderate competition (5 comments)",
+        "+25 skill match (ai, agent, llm, api)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 5 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「远程全职-AI开发招聘」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
         "provider": "rule-fallback"
       }
@@ -556,7 +594,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2026-12-29T17:56:10+00:00",
+      "fetched_at": "2026-12-29T23:30:11+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -590,7 +628,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-29T07:10:11+00:00",
-      "fetched_at": "2026-12-29T17:56:10+00:00",
+      "fetched_at": "2026-12-29T23:30:11+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -838,7 +876,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-29T06:05:37+00:00",
-      "fetched_at": "2026-12-29T17:56:10+00:00",
+      "fetched_at": "2026-12-29T23:30:11+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1032,44 +1070,6 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "c98062d1e6cc50dc",
-      "source": "eleduck",
-      "title": "【全职远程｜旅游行业】新媒体运营（0到1）｜3000元底薪+客资提成",
-      "url": "https://eleduck.com/posts/EQfZJp",
-      "summary": "关于我们 我们是一家非洲地接社，业务涵盖坦桑尼亚、肯尼亚及其他非洲目的地。现招募一位具备账号从0到1运营经验的伙伴，负责小红书、视频号等平台的内容运营及推广，实现精准客资获取。 岗位职责 账号运营：独立负责账号定位、内容规划、选题策划、发布及日常维护。 内容创作：独立完成短视频脚本、素材搜集、剪辑、字幕、封面及图文笔记制作。公司提供部分非洲实拍素材及产品资料，需根据选题自主搜集、筛选并补充真实且具",
-      "budget_text": "¥3,000",
-      "budget_usd_est": 414.0,
-      "currency": "CNY",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "企业直招",
-        "运营",
-        "海外"
-      ],
-      "comments_count": 12,
-      "created_at": "2026-12-25T16:13:36.879+08:00",
-      "fetched_at": "2026-12-27T13:03:48+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+35 high explicit budget (¥3,000)",
-        "+12 posted <72h ago",
-        "-10 crowded (12 comments)",
-        "+10 skill match (远程, 脚本)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 ¥3,000，当前评论 3 条，初筛评分 70/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「【全职远程｜旅游行业】新媒体运营（0到1）｜3000元底薪+客资提成」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "低风险",
         "provider": "rule-fallback"
       }
