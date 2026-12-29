@@ -1,7 +1,7 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-29 00:26 CST` (`2026-12-28T16:26:32+00:00`)
-- 精选条数: **30** | 高胜率机会(>=60分): **10** | 估值资金池: **$70,521.47**
+- 更新时间: `2026-12-29 09:48 CST` (`2026-12-29T01:48:11+00:00`)
+- 精选条数: **30** | 高胜率机会(>=60分): **9** | 估值资金池: **$68,021.47**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
 ---
@@ -86,11 +86,11 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imper
 你好，看到你发布的「[深圳/香港] 招后端/全栈工程师，4-8k USD/月，AI + 金融社区」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 6. [70分 · $2,500] 欧美 Web 全栈工程师 - 人需要在杭州
-- **来源**: `v2ex` | **评论竞争度**: 7 | **直达链接**: https://www.v2ex.com/t/1266642
-- **AI 摘要**: 来自 v2ex，预算 $2,500，当前评论 0 条，初筛评分 100/100。
+## 6. [65分 · Negotiable] 招聘：逆向风控自动化工程师
+- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1268324
+- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
-- **风险提示**: 低风险
+- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
 - **执行步骤**:
 ```text
 1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
@@ -99,11 +99,11 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imper
 ```
 - **自荐/认领话术**:
 ```text
-你好，看到你发布的「欧美 Web 全栈工程师 - 人需要在杭州」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
+你好，看到你发布的「招聘：逆向风控自动化工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
 ## 7. [63分 · ¥2,000] 【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）
-- **来源**: `eleduck` | **评论竞争度**: 36 | **直达链接**: https://eleduck.com/posts/DjfYbp
+- **来源**: `eleduck` | **评论竞争度**: 39 | **直达链接**: https://eleduck.com/posts/DjfYbp
 - **AI 摘要**: 来自 eleduck，预算 ¥2,000，当前评论 14 条，初筛评分 63/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
 - **风险提示**: 评论数较多，注意先确认是否已被其他人认领/接单
@@ -150,23 +150,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 �
 你好，看到你发布的「招聘：作品美化 Agent 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 10. [60分 · Negotiable] 深圳及周边｜招兼职 LED 道具 PCB／嵌入式固件工程师
-- **来源**: `eleduck` | **评论竞争度**: 0 | **直达链接**: https://eleduck.com/posts/GzfqNA
-- **AI 摘要**: 来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 60/100。
-- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
-- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
-- **执行步骤**:
-```text
-1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
-2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
-3. 先收 30%-50% 定金再交付完整源码与部署文档。
-```
-- **自荐/认领话术**:
-```text
-你好，看到你发布的「深圳及周边｜招兼职 LED 道具 PCB／嵌入式固件工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
-```
-
-## 11. [58分 · $200] Airbnb Remote Customer Support 远程线上客服兼职
+## 10. [58分 · $200] Airbnb Remote Customer Support 远程线上客服兼职
 - **来源**: `eleduck` | **评论竞争度**: 8 | **直达链接**: https://eleduck.com/posts/z1fLxj
 - **AI 摘要**: 来自 eleduck，预算 $200，当前评论 7 条，初筛评分 58/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -182,7 +166,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 �
 你好，看到你发布的「Airbnb Remote Customer Support 远程线上客服兼职」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 12. [58分 · $200] 远程民宿客服
+## 11. [58分 · $200] 远程民宿客服
 - **来源**: `eleduck` | **评论竞争度**: 10 | **直达链接**: https://eleduck.com/posts/pqfyYk
 - **AI 摘要**: 来自 eleduck，预算 $200，当前评论 0 条，初筛评分 88/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -198,7 +182,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 �
 你好，看到你发布的「远程民宿客服」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 13. [57分 · $250] Two source-verification examples for the gig index; optional $25 audit pilot
+## 12. [57分 · $250] Two source-verification examples for the gig index; optional $25 audit pilot
 - **来源**: `github_bounty` | **评论竞争度**: 1 | **直达链接**: https://github.com/agenticgigs/skills/issues/12
 - **AI 摘要**: 来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。
 - **难度/工时**: Medium · 2-6h (`rule-fallback`)
@@ -214,7 +198,7 @@ Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 �
 Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
 ```
 
-## 14. [57分 · Negotiable] 高薪聘！！！【远程兼职｜长期】短视频剪辑/AI视频制作｜存梦AI矩阵素材生产，剪映+AI文案改写视频制作
+## 13. [57分 · Negotiable] 高薪聘！！！【远程兼职｜长期】短视频剪辑/AI视频制作｜存梦AI矩阵素材生产，剪映+AI文案改写视频制作
 - **来源**: `eleduck` | **评论竞争度**: 1 | **直达链接**: https://eleduck.com/posts/kRfrp4
 - **AI 摘要**: 来自 eleduck，预算 Negotiable，当前评论 1 条，初筛评分 57/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
@@ -230,9 +214,9 @@ Hi! I've reviewed `Two source-verification examples for the gig index; optional 
 你好，看到你发布的「高薪聘！！！【远程兼职｜长期】短视频剪辑/AI视频制作｜存梦AI矩阵素材生产，剪映+AI文案改写视频制作」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 15. [55分 · Negotiable] 远程找大模型微调/LoRA，也找 Dify/n8n/AI Agent 开发
-- **来源**: `eleduck` | **评论竞争度**: 3 | **直达链接**: https://eleduck.com/posts/ZXf858
-- **AI 摘要**: 来自 eleduck，预算 Negotiable，当前评论 3 条，初筛评分 55/100。
+## 14. [55分 · Negotiable] 有做 ai 算力方向的朋友看机会不。CTO 机会，有兴趣详聊啊。
+- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1267069
+- **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
 - **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
 - **执行步骤**:
@@ -243,5 +227,21 @@ Hi! I've reviewed `Two source-verification examples for the gig index; optional 
 ```
 - **自荐/认领话术**:
 ```text
-你好，看到你发布的「远程找大模型微调/LoRA，也找 Dify/n8n/AI Agent 开发」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
+你好，看到你发布的「有做 ai 算力方向的朋友看机会不。CTO 机会，有兴趣详聊啊。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
+```
+
+## 15. [55分 · Negotiable] 【志愿者发布】AI产品海外运营(支持远程)
+- **来源**: `eleduck` | **评论竞争度**: 0 | **直达链接**: https://eleduck.com/posts/b2f4wR
+- **AI 摘要**: 来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。
+- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
+- **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
+- **执行步骤**:
+```text
+1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
+2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
+3. 先收 30%-50% 定金再交付完整源码与部署文档。
+```
+- **自荐/认领话术**:
+```text
+你好，看到你发布的「【志愿者发布】AI产品海外运营(支持远程)」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
