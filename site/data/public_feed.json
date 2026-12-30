@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-29T23:30:13+00:00"
+    "generated_at": "2026-12-30T06:08:26+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,19 +17,19 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 8,
+    "high_score_count": 7,
     "estimated_pool_usd": 67607.47,
     "source_breakdown": {
       "github_bounty": 4,
-      "v2ex": 12,
-      "eleduck": 13,
+      "v2ex": 11,
+      "eleduck": 14,
       "remoteok": 1
     },
-    "updated_utc": "2026-12-29T23:30:13+00:00",
-    "updated_cst": "2026-12-30 07:30 CST",
-    "last_run_fetched": 48,
-    "last_run_new": 1,
-    "last_run_triaged": 1
+    "updated_utc": "2026-12-30T06:08:26+00:00",
+    "updated_cst": "2026-12-30 14:08 CST",
+    "last_run_fetched": 47,
+    "last_run_new": 3,
+    "last_run_triaged": 0
   },
   "items": [
     {
@@ -179,74 +179,6 @@
       }
     },
     {
-      "id": "773e4a3a72c48b97",
-      "source": "v2ex",
-      "title": "招聘：\r\n资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全），\r\n高级安全工程师（数字资产平台安全运营 + 云基础设施防护），\r\n全球合规负责人（地点不限，远程），\r\n合规官（香港办公）",
-      "url": "https://www.v2ex.com/t/1268392",
-      "summary": "Position 一：资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全） Job Type: Full-Time ，Remote PS： 全日制本科及以上学历，具备企业整体安全体系建设能力，覆盖员工账号、研发流程、云基础设施、生产服务及用户数据安全，熟悉 AWS/GCP、Linux、Kubernetes、CI/CD、IAM 及密钥管理。 具备 AI Agent 与 Web3 安全实践能力，了解 LLM、MCP、Tool Calling 及代码执行沙箱安全机制，能够防范提示词注入、工具越权、数据泄露，并保障钱包私钥、交易签名及链上资金安全。 具备安全工程与开发能力，掌握 Go、Java、Python、Type",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-29T02:18:20+00:00",
-      "fetched_at": "2026-12-29T23:30:11+00:00",
-      "score": 70,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+25 skill match (python, typescript, ai, agent)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「招聘：\r\n资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全），\r\n高级安全工程师（数字资产平台安全运营 + 云基础设施防护），\r\n全球合规负责人（地点不限，远程），\r\n合规官（香港办公）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "d2bbec6364a89ba5",
-      "source": "v2ex",
-      "title": "[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧",
-      "url": "https://www.v2ex.com/t/1268620",
-      "summary": "最近看了不少简历，企业知识库 RAG、医疗问答 Agent 之类的项目看得有点麻了，想着来 V 站碰碰运气。 如果你平时自己就舍得花钱订阅各种 AI 产品，新模型出来喜欢第一时间跑跑实验，看到有意思的开源项目会去翻源码，有什么想法顺手就能自己做个产品出来，那应该挺聊得来的。 ## 我们在做什么 杭州，做 AI 短剧的。 从网文、海内外短剧数据分析，到非标剧本、漫画、短剧的理解解析，再到剧本创作、分镜、图像视频生成、自动剪辑等，都有自己的研发团队，已经有多条成熟的管线在规模化生产。 现在主要是继续往深了做，提升各个环节的效果，同时也在做很多新的尝试。希望每次行业里有真正好用的新模型、新技术出来，我们都能稳稳接住，尽快用到实际生产里。 ",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-29T15:38:04+00:00",
-      "fetched_at": "2026-12-29T23:30:11+00:00",
-      "score": 70,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+25 skill match (react, ai, agent, mcp)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "3f695a2b59f96d6c",
       "source": "v2ex",
       "title": "[深圳/香港] 招后端/全栈工程师，4-8k USD/月，AI + 金融社区",
@@ -259,14 +191,14 @@
         "v2ex",
         "remote/outsource"
       ],
-      "comments_count": 4,
+      "comments_count": 5,
       "created_at": "2026-12-28T08:08:46+00:00",
-      "fetched_at": "2026-12-29T23:30:11+00:00",
+      "fetched_at": "2026-12-30T06:08:24+00:00",
       "score": 67,
       "score_reasons": [
         "+35 high explicit budget ($8,000)",
         "+12 posted <72h ago",
-        "+5 moderate competition (4 comments)",
+        "+5 moderate competition (5 comments)",
         "+15 skill match (python, ai, agent)"
       ],
       "ai_triage": {
@@ -316,6 +248,40 @@
         "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
         "pitch_draft": "Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
         "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "773e4a3a72c48b97",
+      "source": "v2ex",
+      "title": "招聘：\r\n资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全），\r\n高级安全工程师（数字资产平台安全运营 + 云基础设施防护），\r\n全球合规负责人（地点不限，远程），\r\n合规官（香港办公）",
+      "url": "https://www.v2ex.com/t/1268392",
+      "summary": "Position 一：资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全） Job Type: Full-Time ，Remote PS： 全日制本科及以上学历，具备企业整体安全体系建设能力，覆盖员工账号、研发流程、云基础设施、生产服务及用户数据安全，熟悉 AWS/GCP、Linux、Kubernetes、CI/CD、IAM 及密钥管理。 具备 AI Agent 与 Web3 安全实践能力，了解 LLM、MCP、Tool Calling 及代码执行沙箱安全机制，能够防范提示词注入、工具越权、数据泄露，并保障钱包私钥、交易签名及链上资金安全。 具备安全工程与开发能力，掌握 Go、Java、Python、Type",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-29T02:18:20+00:00",
+      "fetched_at": "2026-12-30T06:08:24+00:00",
+      "score": 62,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, typescript, ai, agent)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘：\r\n资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全），\r\n高级安全工程师（数字资产平台安全运营 + 云基础设施防护），\r\n全球合规负责人（地点不限，远程），\r\n合规官（香港办公）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -411,7 +377,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-29T23:30:02+00:00",
+      "fetched_at": "2026-12-30T06:08:22+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -446,7 +412,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-28T16:38:45+00:00",
-      "fetched_at": "2026-12-29T23:30:11+00:00",
+      "fetched_at": "2026-12-30T06:08:24+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -520,14 +486,14 @@
         "开发",
         "广州"
       ],
-      "comments_count": 77,
+      "comments_count": 92,
       "created_at": "2026-12-28T11:20:07.992+08:00",
-      "fetched_at": "2026-12-29T23:30:13+00:00",
+      "fetched_at": "2026-12-30T06:08:26+00:00",
       "score": 55,
       "score_reasons": [
         "+28 solid budget (¥2,000)",
         "+12 posted <72h ago",
-        "-10 crowded (77 comments)",
+        "-10 crowded (92 comments)",
         "+25 skill match (ai, 外包, 远程, 兼职)"
       ],
       "ai_triage": {
@@ -538,6 +504,108 @@
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "d2bbec6364a89ba5",
+      "source": "v2ex",
+      "title": "[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧",
+      "url": "https://www.v2ex.com/t/1268620",
+      "summary": "最近看了不少简历，企业知识库 RAG、医疗问答 Agent 之类的项目看得有点麻了，想着来 V 站碰碰运气。 如果你平时自己就舍得花钱订阅各种 AI 产品，新模型出来喜欢第一时间跑跑实验，看到有意思的开源项目会去翻源码，有什么想法顺手就能自己做个产品出来，那应该挺聊得来的。 ## 我们在做什么 杭州，做 AI 短剧的。 从网文、海内外短剧数据分析，到非标剧本、漫画、短剧的理解解析，再到剧本创作、分镜、图像视频生成、自动剪辑等，都有自己的研发团队，已经有多条成熟的管线在规模化生产。 现在主要是继续往深了做，提升各个环节的效果，同时也在做很多新的尝试。希望每次行业里有真正好用的新模型、新技术出来，我们都能稳稳接住，尽快用到实际生产里。 ",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 3,
+      "created_at": "2026-12-29T15:38:04+00:00",
+      "fetched_at": "2026-12-30T06:08:24+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+25 skill match (react, ai, agent, mcp)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "3793846da7838aba",
+      "source": "v2ex",
+      "title": "招聘：作品美化 Agent 工程师",
+      "url": "https://www.v2ex.com/t/1267857",
+      "summary": "这是一个针对 AI 伴侣/互动叙事 平台的作品美化 Agent 工程师岗位 这个 agent 负责让不会代码的普通作者，也可以创造出精良的游玩界面（HTML,CSS,正则） 项目稳定，长期，纯远程团队，项目看板+日报+agent 的内部管理形态，配合透明友好 薪资标准：18-35K ，每月 5 号发薪，有季度奖金 面试同学请提交代表相关能力的 Agent 作品，并需要制作美化 agent 试题作品，相关算力成本可报销 岗位职责： • 让 Agent 读懂作品。 分析作品的题材、基调和设定，判断适合展示哪些状态栏、用什么形式展示。 • 让 Agent 生成高精度界面。 针对每部作品生成全新主题的游玩界面，元素丰富度和素材精细度达到平台",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-26T14:08:27+00:00",
+      "fetched_at": "2026-12-30T06:08:24+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (typescript, react, ai, agent)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘：作品美化 Agent 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "bd1adc4159af62db",
+      "source": "v2ex",
+      "title": "招聘：\r\nQuant 持牌机构：DevOps 工程师（AWS / Kubernetes）",
+      "url": "https://www.v2ex.com/t/1268506",
+      "summary": "DevOps 工程师（AWS / Kubernetes） Job Type： Full-Time 工作地点： 香港（Base Hong Kong） 一、岗位职责 生产环境稳定性保障： 负责生产环境的日常运维与稳定性建设，及时响应监控告警、处理线上故障，开展故障复盘及根因分析，持续提升系统可靠性。 AWS 云基础设施管理： 设计、部署和管理多区域 AWS 云基础设施，保障云资源的安全性、可用性和弹性扩展能力。 Kubernetes 集群管理： 负责 AWS EKS 集群的日常运维、升级及优化，熟悉 Pod、Node、Ingress 等核心组件，保障容器化服务稳定运行。 CI/CD 与 GitOps 建设： 基于 Tekton、Argo",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-29T07:10:11+00:00",
+      "fetched_at": "2026-12-30T06:08:24+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (cloudflare, 自动化)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘：\r\nQuant 持牌机构：DevOps 工程师（AWS / Kubernetes）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -576,74 +644,6 @@
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「远程全职-AI开发招聘」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "3793846da7838aba",
-      "source": "v2ex",
-      "title": "招聘：作品美化 Agent 工程师",
-      "url": "https://www.v2ex.com/t/1267857",
-      "summary": "这是一个针对 AI 伴侣/互动叙事 平台的作品美化 Agent 工程师岗位 这个 agent 负责让不会代码的普通作者，也可以创造出精良的游玩界面（HTML,CSS,正则） 项目稳定，长期，纯远程团队，项目看板+日报+agent 的内部管理形态，配合透明友好 薪资标准：18-35K ，每月 5 号发薪，有季度奖金 面试同学请提交代表相关能力的 Agent 作品，并需要制作美化 agent 试题作品，相关算力成本可报销 岗位职责： • 让 Agent 读懂作品。 分析作品的题材、基调和设定，判断适合展示哪些状态栏、用什么形式展示。 • 让 Agent 生成高精度界面。 针对每部作品生成全新主题的游玩界面，元素丰富度和素材精细度达到平台",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2026-12-29T23:30:11+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+25 skill match (typescript, react, ai, agent)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「招聘：作品美化 Agent 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "bd1adc4159af62db",
-      "source": "v2ex",
-      "title": "招聘：\r\nQuant 持牌机构：DevOps 工程师（AWS / Kubernetes）",
-      "url": "https://www.v2ex.com/t/1268506",
-      "summary": "DevOps 工程师（AWS / Kubernetes） Job Type： Full-Time 工作地点： 香港（Base Hong Kong） 一、岗位职责 生产环境稳定性保障： 负责生产环境的日常运维与稳定性建设，及时响应监控告警、处理线上故障，开展故障复盘及根因分析，持续提升系统可靠性。 AWS 云基础设施管理： 设计、部署和管理多区域 AWS 云基础设施，保障云资源的安全性、可用性和弹性扩展能力。 Kubernetes 集群管理： 负责 AWS EKS 集群的日常运维、升级及优化，熟悉 Pod、Node、Ingress 等核心组件，保障容器化服务稳定运行。 CI/CD 与 GitOps 建设： 基于 Tekton、Argo",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-29T07:10:11+00:00",
-      "fetched_at": "2026-12-29T23:30:11+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (cloudflare, 自动化)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「招聘：\r\nQuant 持牌机构：DevOps 工程师（AWS / Kubernetes）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -862,27 +862,31 @@
       "ai_triage": null
     },
     {
-      "id": "b82269f5b5b16118",
-      "source": "v2ex",
-      "title": "[大连] 可居家办公|日语招聘专员（赴日 IT 技术人才方向）",
-      "url": "https://www.v2ex.com/t/1268472",
-      "summary": "职位：日语招聘专员（若不会日语，需相关 ITO 招聘经验 3 年及以上哈） 地点：大连 工作方式：半在宅 → 全在宅（详见下方） 薪资：4-9k 不等，具体根据经验面试结果而定薪 我们在做什么： 负责赴日 IT 技术人员的招聘与跟进。对接的候选人主要是去日本项目现场做开发的工程师，所以这个岗位需要能看懂技术岗位要求、能用日语聊清楚职位内容，并把面试、签证、入社后的节点跟到底。 职责： - 负责赴日 IT 技术人员的招聘，满足业务发展对人才的需求 - 主动挖掘行业关键人才，传递公司愿景使命和职业机会，积累潜在人脉资源 - 聘前测试和简历甄别，协调内部各部门、安排面试 - 维护招聘渠道、发布招聘广告、收集市场情报，持续更新和维护行业人才",
+      "id": "6e740c85019c20ed",
+      "source": "eleduck",
+      "title": "【远程合作】金融行业渠道商务（IB）｜底薪扶持＋佣金激励",
+      "url": "https://eleduck.com/posts/dDfa9G",
+      "summary": "【远程合作】金融行业渠道商务（IB）｜底薪扶持＋佣金激励 海外金融服务团队，现招募长期渠道合作伙伴，支持远程合作及灵活的时间安排。 合作内容 负责获准市场的商务渠道拓展及合作关系维护； 对接潜在合作伙伴，了解业务需求； 协助提供合规的产品信息及客户服务； 定期反馈渠道合作进展。 合作要求 有金融行业、商务拓展或客户关系维护经验者优先； 具备良好的沟通能力及独立工作能力；",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
-        "v2ex",
-        "remote/outsource"
+        "eleduck",
+        "remote",
+        "企业直招",
+        "产品",
+        "区块链&Web3",
+        "金融/投资"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-29T06:05:37+00:00",
-      "fetched_at": "2026-12-29T23:30:11+00:00",
+      "created_at": "2026-12-30T10:34:18.623+08:00",
+      "fetched_at": "2026-12-30T06:08:26+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
+        "+5 skill match (远程)"
       ],
       "ai_triage": null
     },
