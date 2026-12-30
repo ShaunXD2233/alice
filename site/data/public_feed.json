@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-30T06:08:26+00:00"
+    "generated_at": "2026-12-30T14:09:39+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,19 +17,19 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 7,
-    "estimated_pool_usd": 67607.47,
+    "high_score_count": 8,
+    "estimated_pool_usd": 62087.47,
     "source_breakdown": {
       "github_bounty": 4,
       "v2ex": 11,
       "eleduck": 14,
       "remoteok": 1
     },
-    "updated_utc": "2026-12-30T06:08:26+00:00",
-    "updated_cst": "2026-12-30 14:08 CST",
+    "updated_utc": "2026-12-30T14:09:39+00:00",
+    "updated_cst": "2026-12-30 22:09 CST",
     "last_run_fetched": 47,
-    "last_run_new": 3,
-    "last_run_triaged": 0
+    "last_run_new": 5,
+    "last_run_triaged": 2
   },
   "items": [
     {
@@ -175,6 +175,40 @@
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「[远程] 海外 Web3 团队招高级全栈 / 智能合约工程师，5000-8000 USD/月，英文面试」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "09373d661cf151c7",
+      "source": "v2ex",
+      "title": "高级算法工程师，产品数据分析师",
+      "url": "https://www.v2ex.com/t/1268805",
+      "summary": "远程高级算法工程师 薪资范围：30-60K ------- 岗位职责 1.负责搜索、推荐或广告场景中召回、粗排、精排、重排、出价、策略等至少一个环节的算法设计与迭代； 2.独立完成“模型设计 → 离线训练 → 在线部署 → A/B 实验 → 指标提升”的完整闭环，推动算法在业务中落地； 3.基于大规模数据进行特征工程、模型训练与效果分析，持续优化核心业务指标； 4.独立设计并分析 A/B 实验，通过数据分析定位问题、提出优化方案并驱动迭代； 5.与工程、产品、数据等团队协作，保障算法服务稳定上线与持续优化。 任职要求 1.本科及以上学历，5 年以上搜索/推荐/广告算法相关经验； 2.熟练掌握 Python，并至少掌握 C++/Go ",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-30T07:41:49+00:00",
+      "fetched_at": "2026-12-30T14:09:37+00:00",
+      "score": 70,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, ai, agent, llm)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「高级算法工程师，产品数据分析师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -377,7 +411,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-30T06:08:22+00:00",
+      "fetched_at": "2026-12-30T14:09:35+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -412,7 +446,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-28T16:38:45+00:00",
-      "fetched_at": "2026-12-30T06:08:24+00:00",
+      "fetched_at": "2026-12-30T14:09:37+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -486,14 +520,14 @@
         "开发",
         "广州"
       ],
-      "comments_count": 92,
+      "comments_count": 51,
       "created_at": "2026-12-28T11:20:07.992+08:00",
-      "fetched_at": "2026-12-30T06:08:26+00:00",
+      "fetched_at": "2026-12-30T14:09:39+00:00",
       "score": 55,
       "score_reasons": [
         "+28 solid budget (¥2,000)",
         "+12 posted <72h ago",
-        "-10 crowded (92 comments)",
+        "-10 crowded (51 comments)",
         "+25 skill match (ai, 外包, 远程, 兼职)"
       ],
       "ai_triage": {
@@ -520,14 +554,14 @@
         "v2ex",
         "remote/outsource"
       ],
-      "comments_count": 3,
+      "comments_count": 4,
       "created_at": "2026-12-29T15:38:04+00:00",
-      "fetched_at": "2026-12-30T06:08:24+00:00",
+      "fetched_at": "2026-12-30T14:09:37+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
+        "+5 moderate competition (4 comments)",
         "+25 skill match (react, ai, agent, mcp)"
       ],
       "ai_triage": {
@@ -556,7 +590,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2026-12-30T06:08:24+00:00",
+      "fetched_at": "2026-12-30T14:09:37+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -576,11 +610,11 @@
       }
     },
     {
-      "id": "bd1adc4159af62db",
+      "id": "57045e9d88df00c8",
       "source": "v2ex",
-      "title": "招聘：\r\nQuant 持牌机构：DevOps 工程师（AWS / Kubernetes）",
-      "url": "https://www.v2ex.com/t/1268506",
-      "summary": "DevOps 工程师（AWS / Kubernetes） Job Type： Full-Time 工作地点： 香港（Base Hong Kong） 一、岗位职责 生产环境稳定性保障： 负责生产环境的日常运维与稳定性建设，及时响应监控告警、处理线上故障，开展故障复盘及根因分析，持续提升系统可靠性。 AWS 云基础设施管理： 设计、部署和管理多区域 AWS 云基础设施，保障云资源的安全性、可用性和弹性扩展能力。 Kubernetes 集群管理： 负责 AWS EKS 集群的日常运维、升级及优化，熟悉 Pod、Node、Ingress 等核心组件，保障容器化服务稳定运行。 CI/CD 与 GitOps 建设： 基于 Tekton、Argo",
+      "title": "招聘：\r\nAI BD Director、硬件行业商务拓展总监、DevOps 工程师（AWS / Kubernetes）。",
+      "url": "https://www.v2ex.com/t/1268823",
+      "summary": "@AI 硅谷 AI 背景团队，业务模式已跑通，现因业务扩张急招人才。 Position 一：BD Director, Partnerships｜AI 客户合作总监 Job Type: Full-Time ，Remote （中国或美国） Salary：RMB 50-70K/m +回款提成，上不封顶 PS： 1、负责全球优质 AI 公司的商务拓展与创始人关系维护，重点对接 AI 项目创始人及市场、增长负责人，推动产品 Launch 与 X（Twitter）推广合作。 2、开拓全球 AI 客户资源，推动商务洽谈、签约及回款。 3、维护客户长期关系，负责首单合作、复购及持续业务拓展。 4、拓展 VC、孵化器及创始人社群渠道，挖掘优质 AI ",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
@@ -589,14 +623,14 @@
         "remote/outsource"
       ],
       "comments_count": 0,
-      "created_at": "2026-12-29T07:10:11+00:00",
-      "fetched_at": "2026-12-30T06:08:24+00:00",
+      "created_at": "2026-12-30T08:41:00+00:00",
+      "fetched_at": "2026-12-30T14:09:37+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
-        "+10 skill match (cloudflare, 自动化)"
+        "+10 skill match (ai, 远程)"
       ],
       "ai_triage": {
         "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
@@ -604,7 +638,7 @@
         "estimated_hours": "2-6h",
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「招聘：\r\nQuant 持牌机构：DevOps 工程师（AWS / Kubernetes）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "pitch_draft": "你好，看到你发布的「招聘：\r\nAI BD Director、硬件行业商务拓展总监、DevOps 工程师（AWS / Kubernetes）。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -720,43 +754,6 @@
       }
     },
     {
-      "id": "2c4aeddd37e5b905",
-      "source": "eleduck",
-      "title": "【志愿者发布】AI产品海外运营(支持远程)",
-      "url": "https://eleduck.com/posts/b2f4wR",
-      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "企业直招",
-        "运营"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-23T20:09:36.410+08:00",
-      "fetched_at": "2026-12-23T13:37:59+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「【志愿者发布】AI产品海外运营(支持远程)」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "6a4c32eef382ced0",
       "source": "eleduck",
       "title": "[远程] 海外 Web3 团队招技术负责人 / 全栈 / 后端 / 智能合约工程师，5000-12000 USD/月",
@@ -858,6 +855,34 @@
         "+20 posted <24h ago",
         "+12 low competition (1 comments)",
         "+15 skill match (外包, 远程, 兼职)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "4c680f9ed82fdcf6",
+      "source": "eleduck",
+      "title": "云端停车场系统开发私有云",
+      "url": "https://eleduck.com/posts/ARf45V",
+      "summary": "找一个云端停车场系统私有云部署和开发和运营的人。我 有50多个停车场",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "开发",
+        "线上兼职"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-30T22:01:53.987+08:00",
+      "fetched_at": "2026-12-30T14:09:39+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (兼职)"
       ],
       "ai_triage": null
     },
@@ -1041,40 +1066,6 @@
         "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
         "pitch_draft": "Hi! Regarding 'Frontend Engineer @ Airalo' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "74a5e3a6ce397bf9",
-      "source": "v2ex",
-      "title": "海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签",
-      "url": "https://www.v2ex.com/t/1267867",
-      "summary": "职位：测试（新增） 薪资待遇：30K - 40K 工作时间：月休 6 招聘人数：5 个 职位要求： 1、熟悉软件测试基本理论，软件测试流程； 2、熟悉黑盒测试的基本方法，等价类、边界值等。 3、熟悉测试方案、测试用例、测试报告、缺陷单的设计编写。 4、熟悉 Linux 基本命令，并能在 Linux 系统下搭建测试环境。 5、熟悉 MySQL、Oracle 的日常应用及基本的 SQL 语句的使用。 6、熟悉常用的测试工具的使用,如禅道、SVN 等。 7、熟悉自动化测试工具 selenium、接口测试工具 soapUI、性能测试工具 LoadRunner； Telegram（HR 直联）：@hr_John_work 更多海外正规技术岗汇",
-      "budget_text": "¥40,000",
-      "budget_usd_est": 5520.0,
-      "currency": "CNY",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 7,
-      "created_at": "2026-12-26T14:40:37+00:00",
-      "fetched_at": "2026-12-29T01:48:09+00:00",
-      "score": 47,
-      "score_reasons": [
-        "+35 high explicit budget (¥40,000)",
-        "+12 posted <72h ago",
-        "-10 crowded (7 comments)",
-        "+10 skill match (ai, 自动化)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 ¥40,000，当前评论 0 条，初筛评分 85/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "低风险",
         "provider": "rule-fallback"
       }
     }
