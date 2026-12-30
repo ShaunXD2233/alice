@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-30T14:09:39+00:00"
+    "generated_at": "2026-12-30T20:44:45+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -25,11 +25,11 @@
       "eleduck": 14,
       "remoteok": 1
     },
-    "updated_utc": "2026-12-30T14:09:39+00:00",
-    "updated_cst": "2026-12-30 22:09 CST",
-    "last_run_fetched": 47,
-    "last_run_new": 5,
-    "last_run_triaged": 2
+    "updated_utc": "2026-12-30T20:44:45+00:00",
+    "updated_cst": "2026-12-31 04:44 CST",
+    "last_run_fetched": 48,
+    "last_run_new": 3,
+    "last_run_triaged": 1
   },
   "items": [
     {
@@ -193,7 +193,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-30T07:41:49+00:00",
-      "fetched_at": "2026-12-30T14:09:37+00:00",
+      "fetched_at": "2026-12-30T20:44:43+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -411,7 +411,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-30T14:09:35+00:00",
+      "fetched_at": "2026-12-30T20:44:41+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -446,7 +446,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-28T16:38:45+00:00",
-      "fetched_at": "2026-12-30T14:09:37+00:00",
+      "fetched_at": "2026-12-30T20:44:43+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -520,14 +520,14 @@
         "开发",
         "广州"
       ],
-      "comments_count": 51,
+      "comments_count": 61,
       "created_at": "2026-12-28T11:20:07.992+08:00",
-      "fetched_at": "2026-12-30T14:09:39+00:00",
+      "fetched_at": "2026-12-30T20:44:45+00:00",
       "score": 55,
       "score_reasons": [
         "+28 solid budget (¥2,000)",
         "+12 posted <72h ago",
-        "-10 crowded (51 comments)",
+        "-10 crowded (61 comments)",
         "+25 skill match (ai, 外包, 远程, 兼职)"
       ],
       "ai_triage": {
@@ -538,40 +538,6 @@
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "d2bbec6364a89ba5",
-      "source": "v2ex",
-      "title": "[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧",
-      "url": "https://www.v2ex.com/t/1268620",
-      "summary": "最近看了不少简历，企业知识库 RAG、医疗问答 Agent 之类的项目看得有点麻了，想着来 V 站碰碰运气。 如果你平时自己就舍得花钱订阅各种 AI 产品，新模型出来喜欢第一时间跑跑实验，看到有意思的开源项目会去翻源码，有什么想法顺手就能自己做个产品出来，那应该挺聊得来的。 ## 我们在做什么 杭州，做 AI 短剧的。 从网文、海内外短剧数据分析，到非标剧本、漫画、短剧的理解解析，再到剧本创作、分镜、图像视频生成、自动剪辑等，都有自己的研发团队，已经有多条成熟的管线在规模化生产。 现在主要是继续往深了做，提升各个环节的效果，同时也在做很多新的尝试。希望每次行业里有真正好用的新模型、新技术出来，我们都能稳稳接住，尽快用到实际生产里。 ",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 4,
-      "created_at": "2026-12-29T15:38:04+00:00",
-      "fetched_at": "2026-12-30T14:09:37+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+5 moderate competition (4 comments)",
-        "+25 skill match (react, ai, agent, mcp)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -590,7 +556,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2026-12-30T14:09:37+00:00",
+      "fetched_at": "2026-12-30T20:44:43+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -624,7 +590,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-30T08:41:00+00:00",
-      "fetched_at": "2026-12-30T14:09:37+00:00",
+      "fetched_at": "2026-12-30T20:44:43+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -639,6 +605,44 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「招聘：\r\nAI BD Director、硬件行业商务拓展总监、DevOps 工程师（AWS / Kubernetes）。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "b99f2f56ee9d43e2",
+      "source": "remoteok",
+      "title": "Staff DevOps Eng @ Ad Hoc",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+      "summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining momen",
+      "budget_text": "$110,000-$165,000/yr",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "remoteok",
+        "remote",
+        "design",
+        "ansible",
+        "sys admin",
+        "infosec"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-29T16:00:59+00:00",
+      "fetched_at": "2026-12-30T20:44:43+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+18 explicit remote salary ($110,000-$165,000/yr)",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (ai)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 remoteok，预算 $110,000-$165,000/yr，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Medium",
+        "estimated_hours": "3-8h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
+        "pitch_draft": "Hi! Regarding 'Staff DevOps Eng @ Ad Hoc' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -828,6 +832,31 @@
         "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
         "provider": "rule-fallback"
       }
+    },
+    {
+      "id": "cb2910ccd3000663",
+      "source": "v2ex",
+      "title": "ai 视频制作大量要人了，纯线上办公\r\nAI 内容生成专员（视频剪辑）8-20k\r\nAI 内容编辑（AI 短剧生成师/ 画面生成方向）15-18k\r\nAI 短剧制作 8-22k",
+      "url": "https://www.v2ex.com/t/1268887",
+      "summary": "AI 内容生成专员 （视频剪辑） 岗位性质：全职 办公方式：远程办公 薪资范围：8-20K HC 数量：160 个 一、岗位职责 1、使用主流剪辑工具，独立完成短视频的剪辑、包装与成片输出； 2、熟练运用 AI 工具完成视频所需图片素材的生成，对人物细节、画面质感把控到位； 3、具备较强的提示词（Prompt）编写能力，能精准表达画面需求，高效产出符合要求的素材； 4、配合团队完成内容创意与成片交付，保障产出效率与质量。 二、任职要求 1、熟练使用剪映等剪辑工具，能独立完成视频剪辑； 2、有相关剪辑或视频作品，提供 30 秒以内的成片样片； 3、会使用 AI 进行生图，人物细节表现力好； 4、提示词使用能力较好，能够通过文字精准控制",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 2,
+      "created_at": "2026-12-30T14:46:30+00:00",
+      "fetched_at": "2026-12-30T20:44:43+00:00",
+      "score": 52,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (2 comments)",
+        "+15 skill match (ai, 远程, 脚本)"
+      ],
+      "ai_triage": null
     },
     {
       "id": "2d136fcb71772f50",
@@ -1033,41 +1062,6 @@
         "+5 skill match (兼职)"
       ],
       "ai_triage": null
-    },
-    {
-      "id": "27384bbab3b37420",
-      "source": "remoteok",
-      "title": "Frontend Engineer @ Airalo",
-      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
-      "summary": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, bu",
-      "budget_text": "$72,400-$108,600/yr",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "programming"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-21T17:40:07+00:00",
-      "fetched_at": "2026-12-25T13:36:23+00:00",
-      "score": 48,
-      "score_reasons": [
-        "+18 explicit remote salary ($72,400-$108,600/yr)",
-        "+5 posted <7d ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 remoteok，预算 $72,400-$108,600/yr，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Medium",
-        "estimated_hours": "3-8h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
-        "pitch_draft": "Hi! Regarding 'Frontend Engineer @ Airalo' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
     }
   ]
 }

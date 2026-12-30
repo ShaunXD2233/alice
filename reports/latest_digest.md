@@ -1,6 +1,6 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-30 22:09 CST` (`2026-12-30T14:09:39+00:00`)
+- 更新时间: `2026-12-31 04:44 CST` (`2026-12-30T20:44:45+00:00`)
 - 精选条数: **30** | 高胜率机会(>=60分): **8** | 估值资金池: **$62,087.47**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
@@ -223,7 +223,7 @@ Hi! I've reviewed `Two source-verification examples for the gig index; optional 
 ```
 
 ## 14. [55分 · ¥2,000] 【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）
-- **来源**: `eleduck` | **评论竞争度**: 51 | **直达链接**: https://eleduck.com/posts/DjfYbp
+- **来源**: `eleduck` | **评论竞争度**: 61 | **直达链接**: https://eleduck.com/posts/DjfYbp
 - **AI 摘要**: 来自 eleduck，预算 ¥2,000，当前评论 14 条，初筛评分 63/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
 - **风险提示**: 评论数较多，注意先确认是否已被其他人认领/接单
@@ -238,8 +238,8 @@ Hi! I've reviewed `Two source-verification examples for the gig index; optional 
 你好，看到你发布的「【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
-## 15. [55分 · Negotiable] [杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧
-- **来源**: `v2ex` | **评论竞争度**: 4 | **直达链接**: https://www.v2ex.com/t/1268620
+## 15. [55分 · Negotiable] 招聘：作品美化 Agent 工程师
+- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1267857
 - **AI 摘要**: 来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
 - **风险提示**: 未明确标注预算，沟通时需先确认报价区间避免白忙
@@ -251,5 +251,5 @@ Hi! I've reviewed `Two source-verification examples for the gig index; optional 
 ```
 - **自荐/认领话术**:
 ```text
-你好，看到你发布的「[杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
+你好，看到你发布的「招聘：作品美化 Agent 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
