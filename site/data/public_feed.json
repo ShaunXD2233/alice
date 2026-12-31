@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-31T12:13:14+00:00"
+    "generated_at": "2026-12-31T19:48:59+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,7 +17,7 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 11,
+    "high_score_count": 12,
     "estimated_pool_usd": 61811.47,
     "source_breakdown": {
       "github_bounty": 4,
@@ -25,11 +25,11 @@
       "eleduck": 11,
       "remoteok": 1
     },
-    "updated_utc": "2026-12-31T12:13:14+00:00",
-    "updated_cst": "2026-12-31 20:13 CST",
-    "last_run_fetched": 50,
-    "last_run_new": 7,
-    "last_run_triaged": 3
+    "updated_utc": "2026-12-31T19:48:59+00:00",
+    "updated_cst": "2027-01-01 03:48 CST",
+    "last_run_fetched": 52,
+    "last_run_new": 5,
+    "last_run_triaged": 2
   },
   "items": [
     {
@@ -179,40 +179,6 @@
       }
     },
     {
-      "id": "29796498ef5e629a",
-      "source": "v2ex",
-      "title": "[接单] TypeScript 全栈个人开发（Next.js / Hono / PG / Redis），附在线可体验后台与 OpenAPI 演示",
-      "url": "https://www.v2ex.com/t/1269093",
-      "summary": "你好，我是全栈独立开发者，目前有空档承接 Web 全栈、管理后台及后端 API 定制开发（支持国内外项目，可配合海外时区沟通）。 1. 在线演示（可直接验货） 演示站点：https://3r.vhjihuang.com 管理后台（只读演示）：https://3r.vhjihuang.com/admin/auth/login （登录页支持一键填入 demo / Demo@2026 体验完整后台模块与 RBAC 权限隔离） OpenAPI 接口文档：https://3r-api.vhjihuang.com/api-reference GitHub：https://github.com/vhjihuang 注：公开演示环境为防恶意篡改已开",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-31T07:43:15+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
-      "score": 70,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+25 skill match (typescript, react, ai, llm)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「[接单] TypeScript 全栈个人开发（Next.js / Hono / PG / Redis），附在线可体验后台与 OpenAPI 演示」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "35d08fac7631e63a",
       "source": "v2ex",
       "title": "全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）",
@@ -227,7 +193,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-31T04:18:11+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -281,6 +247,40 @@
       }
     },
     {
+      "id": "8efcda3979d9a5f5",
+      "source": "v2ex",
+      "title": "[求职] 4 年金融 IT 全栈（ Java +Vue/React），西安/可远程，期望 15-16k",
+      "url": "https://www.v2ex.com/t/1269163",
+      "summary": "### 个人情况 - 4 年+金融 IT 全栈开发经验，安硕信息背景，统招全日制本科（学信网可查）。 - 目前在西安，已离职，可随时到岗。 - 接受西安本地、混合办公或远程合作。 ### 技术栈 - 后端：Java、Spring Boot、Spring Cloud、MyBatis、Oracle/MySQL，接口校验、SQL 优化、前后端联调。 - 前端：Vue2/3、React、TinyMCE 深度定制、Jsoup DOM 清洗、docx 纯前端 Word 导出、Canvas/FileReader。 - 工程与移动端：移动端负责人，Git 分支管理、打 Tag 发版、生产上线保障；信雅达影像 SDK 集成。 ### 核心项目 **1",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-31T13:36:36+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
+      "score": 65,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+20 skill match (react, ai, 远程, 插件)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「[求职] 4 年金融 IT 全栈（ Java +Vue/React），西安/可远程，期望 15-16k」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "5a2d4c06148cb5e9",
       "source": "github_bounty",
       "title": "🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [",
@@ -316,6 +316,40 @@
         "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
         "pitch_draft": "Hi! I've reviewed `🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
         "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "29796498ef5e629a",
+      "source": "v2ex",
+      "title": "[接单] TypeScript 全栈个人开发（Next.js / Hono / PG / Redis），附在线可体验后台与 OpenAPI 演示",
+      "url": "https://www.v2ex.com/t/1269093",
+      "summary": "你好，我是全栈独立开发者，目前有空档承接 Web 全栈、管理后台及后端 API 定制开发（支持国内外项目，可配合海外时区沟通）。 1. 在线演示（可直接验货） 演示站点：https://3r.vhjihuang.com 管理后台（只读演示）：https://3r.vhjihuang.com/admin/auth/login （登录页支持一键填入 demo / Demo@2026 体验完整后台模块与 RBAC 权限隔离） OpenAPI 接口文档：https://3r-api.vhjihuang.com/api-reference GitHub：https://github.com/vhjihuang 注：公开演示环境为防恶意篡改已开",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 1,
+      "created_at": "2026-12-31T07:43:15+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
+      "score": 62,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+12 low competition (1 comments)",
+        "+25 skill match (typescript, react, ai, llm)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「[接单] TypeScript 全栈个人开发（Next.js / Hono / PG / Redis），附在线可体验后台与 OpenAPI 演示」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -402,7 +436,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-31T05:59:27+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
       "score": 60,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -513,7 +547,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-31T12:13:09+00:00",
+      "fetched_at": "2026-12-31T19:48:55+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -530,40 +564,6 @@
         "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
         "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
         "red_flags": "低风险",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "28d70835c358f037",
-      "source": "v2ex",
-      "title": "招聘：逆向风控自动化工程师",
-      "url": "https://www.v2ex.com/t/1268324",
-      "summary": "远程岗位，做正常业务推广 薪资标准：25-40K 岗位职责 各公域平台的协议与风控对抗，跟踪平台风控变更，维护签名服务与协议层的版本迭代机制 设备、环境与号池，群控底座+环境一致性设计 建立从曝光、点击、注册到付费的归因体系 持续维护升级风控策略 任职要求 3 年以上移动端逆向或自动化对抗经验，其中至少 1 年直接做账号存活相关的工作（群控、矩阵、引流、爬虫对抗均可）。 协议逆向能独立完成闭环：抓包 → 定位加密 → 脱壳/Hook → 还原算法 → 落地成服务。 熟悉设备指纹与反关联：改机、代理、指纹一致性 能写工程代码（Python 为主，Go/Node 任一可读），会做并发调度、任务队列、失败重试与降级 加分项 有过完整的规模",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-28T16:38:45+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
-      "score": 57,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+20 skill match (python, 远程, 爬虫, 自动化)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「招聘：逆向风控自动化工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
     },
@@ -606,6 +606,44 @@
       }
     },
     {
+      "id": "6808666f2ba84f0d",
+      "source": "eleduck",
+      "title": "[外包零活/项目制] OpenHarmony 定制开发｜BSP驱动联调 嵌入式软件开发|",
+      "url": "https://eleduck.com/posts/Ygfrxr",
+      "summary": "诚寻有 RK 平台导入或 OpenHarmony/Android 版本升级需求的方案商/ODM。我担任整机系统交付。擅长：瑞芯微 RK 系列 OH/Android BSP 集成、驱动适配、系统联调；不含 UI 应用开发。合作前提：原厂 BSP/SDK 与硬件资料齐套、参考板可启动。方式：资料评估（3～5 天）→ 里程碑验收。",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "外包零活",
+        "开发",
+        "全职远程",
+        "深圳"
+      ],
+      "comments_count": 0,
+      "created_at": "2027-01-01T02:03:09.956+08:00",
+      "fetched_at": "2026-12-31T19:48:59+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (外包, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 eleduck，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「[外包零活/项目制] OpenHarmony 定制开发｜BSP驱动联调 嵌入式软件开发|」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "3793846da7838aba",
       "source": "v2ex",
       "title": "招聘：作品美化 Agent 工程师",
@@ -620,7 +658,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -658,7 +696,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-29T16:00:59+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
       "score": 55,
       "score_reasons": [
         "+18 explicit remote salary ($110,000-$165,000/yr)",
@@ -692,7 +730,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-31T01:47:42+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -916,38 +954,13 @@
       ],
       "comments_count": 1,
       "created_at": "2026-12-31T10:55:13.010+08:00",
-      "fetched_at": "2026-12-31T12:13:14+00:00",
+      "fetched_at": "2026-12-31T19:48:59+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
         "+20 posted <24h ago",
         "+12 low competition (1 comments)",
         "+15 skill match (ai, 兼职, 脚本)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "cb2910ccd3000663",
-      "source": "v2ex",
-      "title": "ai 视频制作大量要人了，纯线上办公\r\nAI 内容生成专员（视频剪辑）8-20k\r\nAI 内容编辑（AI 短剧生成师/ 画面生成方向）15-18k\r\nAI 短剧制作 8-22k",
-      "url": "https://www.v2ex.com/t/1268887",
-      "summary": "AI 内容生成专员 （视频剪辑） 岗位性质：全职 办公方式：远程办公 薪资范围：8-20K HC 数量：160 个 一、岗位职责 1、使用主流剪辑工具，独立完成短视频的剪辑、包装与成片输出； 2、熟练运用 AI 工具完成视频所需图片素材的生成，对人物细节、画面质感把控到位； 3、具备较强的提示词（Prompt）编写能力，能精准表达画面需求，高效产出符合要求的素材； 4、配合团队完成内容创意与成片交付，保障产出效率与质量。 二、任职要求 1、熟练使用剪映等剪辑工具，能独立完成视频剪辑； 2、有相关剪辑或视频作品，提供 30 秒以内的成片样片； 3、会使用 AI 进行生图，人物细节表现力好； 4、提示词使用能力较好，能够通过文字精准控制",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 2,
-      "created_at": "2026-12-30T14:46:30+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
-      "score": 52,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+12 low competition (2 comments)",
-        "+15 skill match (ai, 远程, 脚本)"
       ],
       "ai_triage": null
     },
@@ -981,6 +994,40 @@
       "ai_triage": null
     },
     {
+      "id": "28d70835c358f037",
+      "source": "v2ex",
+      "title": "招聘：逆向风控自动化工程师",
+      "url": "https://www.v2ex.com/t/1268324",
+      "summary": "远程岗位，做正常业务推广 薪资标准：25-40K 岗位职责 各公域平台的协议与风控对抗，跟踪平台风控变更，维护签名服务与协议层的版本迭代机制 设备、环境与号池，群控底座+环境一致性设计 建立从曝光、点击、注册到付费的归因体系 持续维护升级风控策略 任职要求 3 年以上移动端逆向或自动化对抗经验，其中至少 1 年直接做账号存活相关的工作（群控、矩阵、引流、爬虫对抗均可）。 协议逆向能独立完成闭环：抓包 → 定位加密 → 脱壳/Hook → 还原算法 → 落地成服务。 熟悉设备指纹与反关联：改机、代理、指纹一致性 能写工程代码（Python 为主，Go/Node 任一可读），会做并发调度、任务队列、失败重试与降级 加分项 有过完整的规模",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-28T16:38:45+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+20 skill match (python, 远程, 爬虫, 自动化)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「招聘：逆向风控自动化工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "853abc6fd57ad783",
       "source": "v2ex",
       "title": "2026 最后一天工作日 token 还没花完",
@@ -995,7 +1042,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-31T09:02:07+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
+      "fetched_at": "2026-12-31T19:48:57+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1030,35 +1077,6 @@
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
         "+5 skill match (兼职)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "6e740c85019c20ed",
-      "source": "eleduck",
-      "title": "【远程合作】金融行业渠道商务（IB）｜底薪扶持＋佣金激励",
-      "url": "https://eleduck.com/posts/dDfa9G",
-      "summary": "【远程合作】金融行业渠道商务（IB）｜底薪扶持＋佣金激励 海外金融服务团队，现招募长期渠道合作伙伴，支持远程合作及灵活的时间安排。 合作内容 负责获准市场的商务渠道拓展及合作关系维护； 对接潜在合作伙伴，了解业务需求； 协助提供合规的产品信息及客户服务； 定期反馈渠道合作进展。 合作要求 有金融行业、商务拓展或客户关系维护经验者优先； 具备良好的沟通能力及独立工作能力；",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "企业直招",
-        "产品",
-        "区块链&Web3",
-        "金融/投资"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-30T10:34:18.623+08:00",
-      "fetched_at": "2026-12-30T06:08:26+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (远程)"
       ],
       "ai_triage": null
     }
