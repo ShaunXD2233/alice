@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-30T20:44:45+00:00"
+    "generated_at": "2026-12-31T02:35:30+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -21,15 +21,15 @@
     "estimated_pool_usd": 62087.47,
     "source_breakdown": {
       "github_bounty": 4,
-      "v2ex": 11,
-      "eleduck": 14,
+      "v2ex": 13,
+      "eleduck": 12,
       "remoteok": 1
     },
-    "updated_utc": "2026-12-30T20:44:45+00:00",
-    "updated_cst": "2026-12-31 04:44 CST",
+    "updated_utc": "2026-12-31T02:35:30+00:00",
+    "updated_cst": "2026-12-31 10:35 CST",
     "last_run_fetched": 48,
     "last_run_new": 3,
-    "last_run_triaged": 1
+    "last_run_triaged": 2
   },
   "items": [
     {
@@ -193,7 +193,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-30T07:41:49+00:00",
-      "fetched_at": "2026-12-30T20:44:43+00:00",
+      "fetched_at": "2026-12-31T02:35:27+00:00",
       "score": 70,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -411,7 +411,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2026-12-30T20:44:41+00:00",
+      "fetched_at": "2026-12-31T02:35:25+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -446,7 +446,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-28T16:38:45+00:00",
-      "fetched_at": "2026-12-30T20:44:43+00:00",
+      "fetched_at": "2026-12-31T02:35:27+00:00",
       "score": 57,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -520,14 +520,14 @@
         "开发",
         "广州"
       ],
-      "comments_count": 61,
+      "comments_count": 65,
       "created_at": "2026-12-28T11:20:07.992+08:00",
-      "fetched_at": "2026-12-30T20:44:45+00:00",
+      "fetched_at": "2026-12-31T02:35:29+00:00",
       "score": 55,
       "score_reasons": [
         "+28 solid budget (¥2,000)",
         "+12 posted <72h ago",
-        "-10 crowded (61 comments)",
+        "-10 crowded (65 comments)",
         "+25 skill match (ai, 外包, 远程, 兼职)"
       ],
       "ai_triage": {
@@ -556,7 +556,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2026-12-30T20:44:43+00:00",
+      "fetched_at": "2026-12-31T02:35:27+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -590,7 +590,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-30T08:41:00+00:00",
-      "fetched_at": "2026-12-30T20:44:43+00:00",
+      "fetched_at": "2026-12-31T02:35:27+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -628,7 +628,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-29T16:00:59+00:00",
-      "fetched_at": "2026-12-30T20:44:43+00:00",
+      "fetched_at": "2026-12-31T02:35:27+00:00",
       "score": 55,
       "score_reasons": [
         "+18 explicit remote salary ($110,000-$165,000/yr)",
@@ -643,6 +643,74 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
         "pitch_draft": "Hi! Regarding 'Staff DevOps Eng @ Ad Hoc' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "207ab9f025056fdb",
+      "source": "v2ex",
+      "title": "[杭州]Seazan 世赞招募 AI 全栈开发工程师",
+      "url": "https://www.v2ex.com/t/1268968",
+      "summary": "坐标杭州，传统制造业公司，招 AI 全栈研发工程师。 预算有限，月薪 15–20k，对应 3–5 年经验，技术栈不限； 10 年以上可以酌情申请薪资带宽，别被数字劝退，先聊聊。 ## 关于我们 公司在传统制造业做了些年头，规模不算大也不小，但该有的建制基本都有； 不过做事方式按互联网的路子来：讲逻辑、讲效率、讲用户体验，更看重能不能把问题真正解决掉。 这次想组一支“小而美”的团队，人不必多，但每个人都能独当一面；不画大饼，靠交付说话。 团队里有从全国各地来的伙伴，也有几位“双城记”的同事，大家聚在一起，就是想把一件事做成。公司业务遍布北美、日韩等境外电商，想了解更多关于我们的情况，可以看： - 公司门户：[世赞官网](https:/",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-31T02:21:47+00:00",
+      "fetched_at": "2026-12-31T02:35:27+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 外包)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「[杭州]Seazan 世赞招募 AI 全栈开发工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "8c2a12b6c9ad952f",
+      "source": "v2ex",
+      "title": "📋 在招岗位 141 个 ｜ 技术、AI 内容、运营方向",
+      "url": "https://www.v2ex.com/t/1268947",
+      "summary": "当前在招岗位已整理成招聘面板，可按岗位名称、技能和方向搜索。 🔗 招聘面板 https://job.yils.tech/ 截至 2026 年 12 月 30 日，面板显示 141 个在招岗位：AI 短剧 / 内容制作 58 个、运营 30 个、技术 17 个，其余分布在产品、商务渠道、管理、职能、设计等方向。岗位数量随招聘进度变化，请以面板实时展示为准。 面板可查看薪资、工作地点、职级及完整任职要求。 📩 投递：zcgs2149@gmail.com 📎 简历必附，备注意向岗位 #招聘 #远程 #AI 短剧 #技术 #运营",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-31T01:47:42+00:00",
+      "fetched_at": "2026-12-31T02:35:27+00:00",
+      "score": 55,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+10 skill match (ai, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「📋 在招岗位 141 个 ｜ 技术、AI 内容、运营方向」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -848,7 +916,7 @@
       ],
       "comments_count": 2,
       "created_at": "2026-12-30T14:46:30+00:00",
-      "fetched_at": "2026-12-30T20:44:43+00:00",
+      "fetched_at": "2026-12-31T02:35:27+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1003,63 +1071,6 @@
         "+20 posted <24h ago",
         "+20 zero comments (early mover)",
         "+5 skill match (远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "3ef70b07835963a1",
-      "source": "eleduck",
-      "title": "【远程】台湾游戏团队招聘产品经理 35k-60k",
-      "url": "https://eleduck.com/posts/qzfRXx",
-      "summary": "工作地点： 全球远程办公，不限国家及地区 岗位职责： 负责公司核心产品的整体规划与设计，根据业务发展目标制定产品战略、产品路线图及阶段性迭代计划。 深入分析市场趋势、用户需求及竞品动态，挖掘业务机会，推动产品创新与优化。 负责产品需求调研、需求分析、PRD文档编写、原型设计及产品流程梳理。 协调研发、设计、测试、运营等跨职能团队，推动产品从需求立项到开发上线的全流程落地。 持续跟踪产品核心数据指标",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "企业直招",
-        "产品",
-        "海外"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-25T00:00:28.580+08:00",
-      "fetched_at": "2026-12-25T00:08:54+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (远程)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "e8fcf4dfa15eed8b",
-      "source": "eleduck",
-      "title": "【志愿者发布】全球内容主创招募",
-      "url": "https://eleduck.com/posts/Vvfknj",
-      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
-        "线上兼职",
-        "企业直招",
-        "运营"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-24T11:54:41.816+08:00",
-      "fetched_at": "2026-12-24T06:03:28+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (兼职)"
       ],
       "ai_triage": null
     }

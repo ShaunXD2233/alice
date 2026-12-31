@@ -1,6 +1,6 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2026-12-31 04:44 CST` (`2026-12-30T20:44:45+00:00`)
+- 更新时间: `2026-12-31 10:35 CST` (`2026-12-31T02:35:30+00:00`)
 - 精选条数: **30** | 高胜率机会(>=60分): **8** | 估值资金池: **$62,087.47**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
@@ -223,7 +223,7 @@ Hi! I've reviewed `Two source-verification examples for the gig index; optional 
 ```
 
 ## 14. [55分 · ¥2,000] 【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）
-- **来源**: `eleduck` | **评论竞争度**: 61 | **直达链接**: https://eleduck.com/posts/DjfYbp
+- **来源**: `eleduck` | **评论竞争度**: 65 | **直达链接**: https://eleduck.com/posts/DjfYbp
 - **AI 摘要**: 来自 eleduck，预算 ¥2,000，当前评论 14 条，初筛评分 63/100。
 - **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
 - **风险提示**: 评论数较多，注意先确认是否已被其他人认领/接单
