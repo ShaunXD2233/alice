@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2027-01-01T01:22:22+00:00"
+    "generated_at": "2027-01-01T09:40:50+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,18 +17,18 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 12,
+    "high_score_count": 11,
     "estimated_pool_usd": 61811.47,
     "source_breakdown": {
       "github_bounty": 4,
-      "v2ex": 14,
-      "eleduck": 11,
+      "v2ex": 12,
+      "eleduck": 13,
       "remoteok": 1
     },
-    "updated_utc": "2027-01-01T01:22:22+00:00",
-    "updated_cst": "2027-01-01 09:22 CST",
-    "last_run_fetched": 32,
-    "last_run_new": 1,
+    "updated_utc": "2027-01-01T09:40:50+00:00",
+    "updated_cst": "2027-01-01 17:40 CST",
+    "last_run_fetched": 50,
+    "last_run_new": 4,
     "last_run_triaged": 0
   },
   "items": [
@@ -179,40 +179,6 @@
       }
     },
     {
-      "id": "35d08fac7631e63a",
-      "source": "v2ex",
-      "title": "全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）",
-      "url": "https://www.v2ex.com/t/1269031",
-      "summary": "全栈技术专家（成都） 职位简介 这不是纯深耕底层硬核技术的岗位。我们希望找到「AI 原生」的技术伙伴：懂业务、看得懂生意，擅长用大模型、AI 工具提效，把技术投入和业务结果绑定。 你可以是后端 / 全栈，前端 RN/Web 也可以；语言优先 Go，Java、Python 都接受。重点看你会不会借助 AI 降低开发成本、加速交付，同时具备产品判断力，能权衡自研和采购，为业务指标负责。作为储备人才，深度参与 ToC 业务线的架构、AI 工具链建设与业务落地。 岗位职责 1.负责核心系统架构设计，保障高可用、可扩展、安全；结合业务阶段规划技术路线，技术投入对齐业务目标，不为技术而技术。 2.深度理解产品逻辑与用户价值，参与产品定义和关键决",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-31T04:18:11+00:00",
-      "fetched_at": "2027-01-01T01:22:21+00:00",
-      "score": 70,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+25 skill match (python, ai, agent, api)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "3f695a2b59f96d6c",
       "source": "v2ex",
       "title": "[深圳/香港] 招后端/全栈工程师，4-8k USD/月，AI + 金融社区",
@@ -320,6 +286,74 @@
       }
     },
     {
+      "id": "35d08fac7631e63a",
+      "source": "v2ex",
+      "title": "全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）",
+      "url": "https://www.v2ex.com/t/1269031",
+      "summary": "全栈技术专家（成都） 职位简介 这不是纯深耕底层硬核技术的岗位。我们希望找到「AI 原生」的技术伙伴：懂业务、看得懂生意，擅长用大模型、AI 工具提效，把技术投入和业务结果绑定。 你可以是后端 / 全栈，前端 RN/Web 也可以；语言优先 Go，Java、Python 都接受。重点看你会不会借助 AI 降低开发成本、加速交付，同时具备产品判断力，能权衡自研和采购，为业务指标负责。作为储备人才，深度参与 ToC 业务线的架构、AI 工具链建设与业务落地。 岗位职责 1.负责核心系统架构设计，保障高可用、可扩展、安全；结合业务阶段规划技术路线，技术投入对齐业务目标，不为技术而技术。 2.深度理解产品逻辑与用户价值，参与产品定义和关键决",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-31T04:18:11+00:00",
+      "fetched_at": "2027-01-01T09:40:48+00:00",
+      "score": 62,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, ai, agent, api)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
+      "id": "09373d661cf151c7",
+      "source": "v2ex",
+      "title": "高级算法工程师，产品数据分析师",
+      "url": "https://www.v2ex.com/t/1268805",
+      "summary": "远程高级算法工程师 薪资范围：30-60K ------- 岗位职责 1.负责搜索、推荐或广告场景中召回、粗排、精排、重排、出价、策略等至少一个环节的算法设计与迭代； 2.独立完成“模型设计 → 离线训练 → 在线部署 → A/B 实验 → 指标提升”的完整闭环，推动算法在业务中落地； 3.基于大规模数据进行特征工程、模型训练与效果分析，持续优化核心业务指标； 4.独立设计并分析 A/B 实验，通过数据分析定位问题、提出优化方案并驱动迭代； 5.与工程、产品、数据等团队协作，保障算法服务稳定上线与持续优化。 任职要求 1.本科及以上学历，5 年以上搜索/推荐/广告算法相关经验； 2.熟练掌握 Python，并至少掌握 C++/Go ",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-30T07:41:49+00:00",
+      "fetched_at": "2027-01-01T09:40:48+00:00",
+      "score": 62,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, ai, agent, llm)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「高级算法工程师，产品数据分析师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "29796498ef5e629a",
       "source": "v2ex",
       "title": "[接单] TypeScript 全栈个人开发（Next.js / Hono / PG / Redis），附在线可体验后台与 OpenAPI 演示",
@@ -354,40 +388,6 @@
       }
     },
     {
-      "id": "09373d661cf151c7",
-      "source": "v2ex",
-      "title": "高级算法工程师，产品数据分析师",
-      "url": "https://www.v2ex.com/t/1268805",
-      "summary": "远程高级算法工程师 薪资范围：30-60K ------- 岗位职责 1.负责搜索、推荐或广告场景中召回、粗排、精排、重排、出价、策略等至少一个环节的算法设计与迭代； 2.独立完成“模型设计 → 离线训练 → 在线部署 → A/B 实验 → 指标提升”的完整闭环，推动算法在业务中落地； 3.基于大规模数据进行特征工程、模型训练与效果分析，持续优化核心业务指标； 4.独立设计并分析 A/B 实验，通过数据分析定位问题、提出优化方案并驱动迭代； 5.与工程、产品、数据等团队协作，保障算法服务稳定上线与持续优化。 任职要求 1.本科及以上学历，5 年以上搜索/推荐/广告算法相关经验； 2.熟练掌握 Python，并至少掌握 C++/Go ",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-30T07:41:49+00:00",
-      "fetched_at": "2026-12-31T12:13:12+00:00",
-      "score": 62,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+25 skill match (python, ai, agent, llm)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「高级算法工程师，产品数据分析师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "773e4a3a72c48b97",
       "source": "v2ex",
       "title": "招聘：\r\n资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全），\r\n高级安全工程师（数字资产平台安全运营 + 云基础设施防护），\r\n全球合规负责人（地点不限，远程），\r\n合规官（香港办公）",
@@ -417,40 +417,6 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「招聘：\r\n资深安全工程师（企业整体安全架构 + AI Agent / Web3 安全），\r\n高级安全工程师（数字资产平台安全运营 + 云基础设施防护），\r\n全球合规负责人（地点不限，远程），\r\n合规官（香港办公）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "4d5f0e1493433c53",
-      "source": "v2ex",
-      "title": "[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )",
-      "url": "https://www.v2ex.com/t/1269054",
-      "summary": "# Hello 呀～～ 2026 只剩最后一天啦，祝大家新年快乐！🎉🎉🎉 回头翻相册，这一年里最有画面感的，大概是上海办公室的圣诞那天： * 工位变成了小型圣诞市集 * 有华夫饼、水果、鸡翅，有热红酒和肉桂苹果茶 * 还有交换礼物、合影和一场小音乐会🎄 ![](https://files.mdnice.com/user/222236/12516ea3-0fdf-4521-b346-f55fb108665d.jpg) ![](https://files.mdnice.com/user/222236/7f96378b-56e4-456b-81c5-7599d3bcc879.jpg) ## 2026 年 我们做了很多事情，比如 * 参加了",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-31T05:59:27+00:00",
-      "fetched_at": "2027-01-01T01:22:21+00:00",
-      "score": 60,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+15 skill match (ai, agent, mcp)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -547,7 +513,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2027-01-01T01:22:19+00:00",
+      "fetched_at": "2027-01-01T09:40:45+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -620,7 +586,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2027-01-01T01:22:21+00:00",
+      "fetched_at": "2027-01-01T09:40:48+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -658,7 +624,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-29T16:00:59+00:00",
-      "fetched_at": "2027-01-01T01:22:21+00:00",
+      "fetched_at": "2027-01-01T09:40:48+00:00",
       "score": 55,
       "score_reasons": [
         "+18 explicit remote salary ($110,000-$165,000/yr)",
@@ -673,40 +639,6 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
         "pitch_draft": "Hi! Regarding 'Staff DevOps Eng @ Ad Hoc' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "8c2a12b6c9ad952f",
-      "source": "v2ex",
-      "title": "📋 在招岗位 141 个 ｜ 技术、AI 内容、运营方向",
-      "url": "https://www.v2ex.com/t/1268947",
-      "summary": "当前在招岗位已整理成招聘面板，可按岗位名称、技能和方向搜索。 🔗 招聘面板 https://job.yils.tech/ 截至 2026 年 12 月 30 日，面板显示 141 个在招岗位：AI 短剧 / 内容制作 58 个、运营 30 个、技术 17 个，其余分布在产品、商务渠道、管理、职能、设计等方向。岗位数量随招聘进度变化，请以面板实时展示为准。 面板可查看薪资、工作地点、职级及完整任职要求。 📩 投递：zcgs2149@gmail.com 📎 简历必附，备注意向岗位 #招聘 #远程 #AI 短剧 #技术 #运营",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-31T01:47:42+00:00",
-      "fetched_at": "2027-01-01T01:22:21+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 远程)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「📋 在招岗位 141 个 ｜ 技术、AI 内容、运营方向」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -826,40 +758,6 @@
       }
     },
     {
-      "id": "0db6e8e0b2b3d795",
-      "source": "v2ex",
-      "title": "有做 ai 算力方向的朋友看机会不。CTO 机会，有兴趣详聊啊。",
-      "url": "https://www.v2ex.com/t/1267069",
-      "summary": "链接资本方，太空算力国产算力方向，做算力体系搭建、稳定性、高可用系统研发。 过往云厂商、Maas 平台想转热门行业可以尝试。 有兴趣直接联系 15201197086 微信同。",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "v2ex",
-        "remote/outsource"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-23T11:12:20+00:00",
-      "fetched_at": "2026-12-24T00:14:08+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+20 zero comments (early mover)",
-        "+10 skill match (ai, 微信)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「有做 ai 算力方向的朋友看机会不。CTO 机会，有兴趣详聊啊。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "6a4c32eef382ced0",
       "source": "eleduck",
       "title": "[远程] 海外 Web3 团队招技术负责人 / 全栈 / 后端 / 智能合约工程师，5000-12000 USD/月",
@@ -936,6 +834,40 @@
       }
     },
     {
+      "id": "4d5f0e1493433c53",
+      "source": "v2ex",
+      "title": "[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )",
+      "url": "https://www.v2ex.com/t/1269054",
+      "summary": "# Hello 呀～～ 2026 只剩最后一天啦，祝大家新年快乐！🎉🎉🎉 回头翻相册，这一年里最有画面感的，大概是上海办公室的圣诞那天： * 工位变成了小型圣诞市集 * 有华夫饼、水果、鸡翅，有热红酒和肉桂苹果茶 * 还有交换礼物、合影和一场小音乐会🎄 ![](https://files.mdnice.com/user/222236/12516ea3-0fdf-4521-b346-f55fb108665d.jpg) ![](https://files.mdnice.com/user/222236/7f96378b-56e4-456b-81c5-7599d3bcc879.jpg) ## 2026 年 我们做了很多事情，比如 * 参加了",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-31T05:59:27+00:00",
+      "fetched_at": "2027-01-01T09:40:48+00:00",
+      "score": 52,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+12 posted <72h ago",
+        "+20 zero comments (early mover)",
+        "+15 skill match (ai, agent, mcp)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
+    },
+    {
       "id": "a65b96f4b3d6ec9f",
       "source": "eleduck",
       "title": "[线上兼职/组队合伙] 技术小团队寻 1 位本地生活 / 实体门店业务运营合伙人",
@@ -994,6 +926,64 @@
       "ai_triage": null
     },
     {
+      "id": "01021f40f813d6ad",
+      "source": "eleduck",
+      "title": "【外包零活】HTML5 Canvas 小游戏基础版开发（原生 JS，预算 4–6k）",
+      "url": "https://eleduck.com/posts/pqfybj",
+      "summary": "项目：赶海拾光基础版 V1.0 做一个可运行的 HTML5 Canvas 小游戏基础版，用于软著申请及后续迭代，不是完整商业版。 技术栈： 原生 JavaScript + ES Modules + Canvas 2D，不用 React、Vue、Cocos；界面全部 Canvas 绘制，不依赖 DOM 按钮。 本期功能： 启动页、开始游戏、重置存档 沙滩场景点击收集，每局 10 次点击",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "线上兼职",
+        "外包零活",
+        "开发",
+        "其他"
+      ],
+      "comments_count": 3,
+      "created_at": "2027-01-01T16:14:17.324+08:00",
+      "fetched_at": "2027-01-01T09:40:49+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+5 moderate competition (3 comments)",
+        "+20 skill match (javascript, react, 外包, 兼职)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "fa3baba1a96976ae",
+      "source": "eleduck",
+      "title": "[可远程] 产品经理（类闲鱼电商规划/原型精进优化） - 15K/月",
+      "url": "https://eleduck.com/posts/5Bfxkl",
+      "summary": "我们正在做一款类似闲鱼的多边撮合与交易电商平台，目前初版产品原型已就绪，需要一位有电商规划经验的产品老兵接手，在现有基础上进行深度精进、优化完善并推动研发落地。 主要职责 原型精进与优化完善：基于现有初版原型，结合电商行业经验优化交互体验与核心业务流程，补齐边界场景、完善产品细节，完成高质量 PRD 输出到上线迭代； 交易与后台设计：主导管理后台与商户端优化完善（发布审核、订单流转、售后维",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "产品",
+        "电商/消费",
+        "混合办公"
+      ],
+      "comments_count": 0,
+      "created_at": "2027-01-01T17:28:27.573+08:00",
+      "fetched_at": "2027-01-01T09:40:49+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (远程)"
+      ],
+      "ai_triage": null
+    },
+    {
       "id": "28d70835c358f037",
       "source": "v2ex",
       "title": "招聘：逆向风控自动化工程师",
@@ -1008,7 +998,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-28T16:38:45+00:00",
-      "fetched_at": "2027-01-01T01:22:21+00:00",
+      "fetched_at": "2027-01-01T09:40:48+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
