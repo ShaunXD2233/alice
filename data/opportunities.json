@@ -1,45 +1,5 @@
 [
   {
-    "id": "6fdee891a742b00b",
-    "source": "eleduck",
-    "title": "【志愿者发布】美国公司招设计师/全远程/0 经验可投",
-    "url": "https://eleduck.com/posts/Vvfkm8",
-    "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "全职远程",
-      "企业直招",
-      "设计"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2027-01-01T20:37:35.115+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
-    "score": 50,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
-    }
-  },
-  {
     "id": "73353afd997767b0",
     "source": "eleduck",
     "title": "【远程兼职】财务咨询项目，找一位 RPA 开发小伙伴（长期合作，80元/小时，保底2000元）",
@@ -57,14 +17,14 @@
       "广州"
     ],
     "repo_stars": 0,
-    "comments_count": 100,
+    "comments_count": 103,
     "created_at": "2026-12-28T11:20:07.992+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 48,
     "score_reasons": [
       "+28 solid budget (¥2,000)",
       "+5 posted <7d ago",
-      "-10 crowded (100 comments)",
+      "-10 crowded (103 comments)",
       "+25 skill match (ai, 外包, 远程, 兼职)"
     ],
     "ai_triage": {
@@ -109,7 +69,7 @@
     "repo_stars": 0,
     "comments_count": 1,
     "created_at": "2027-01-01T17:28:27.573+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 42,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -148,14 +108,14 @@
       "其他"
     ],
     "repo_stars": 0,
-    "comments_count": 10,
+    "comments_count": 13,
     "created_at": "2027-01-01T16:14:17.324+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "-10 crowded (10 comments)",
+      "-10 crowded (13 comments)",
       "+20 skill match (javascript, react, 外包, 兼职)"
     ],
     "ai_triage": null,
@@ -191,7 +151,7 @@
     "repo_stars": 0,
     "comments_count": 9,
     "created_at": "2026-12-31T10:45:03.414+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 30,
     "score_reasons": [
       "+18 verified micro-budget (¥280)",
@@ -231,7 +191,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-31T12:00:31.934+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 29,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -268,14 +228,14 @@
       "线上兼职"
     ],
     "repo_stars": 0,
-    "comments_count": 96,
+    "comments_count": 98,
     "created_at": "2026-12-28T23:44:12.896+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 25,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+5 posted <7d ago",
-      "-10 crowded (96 comments)",
+      "-10 crowded (98 comments)",
       "+25 skill match (ai, agent, n8n, dify)"
     ],
     "ai_triage": {
@@ -318,14 +278,14 @@
       "上海"
     ],
     "repo_stars": 0,
-    "comments_count": 27,
+    "comments_count": 29,
     "created_at": "2026-12-31T00:02:15.780+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 22,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+12 posted <72h ago",
-      "-10 crowded (27 comments)",
+      "-10 crowded (29 comments)",
       "+15 skill match (ai, 外包, 兼职)"
     ],
     "ai_triage": null,
@@ -359,14 +319,14 @@
       "全职远程"
     ],
     "repo_stars": 0,
-    "comments_count": 74,
+    "comments_count": 77,
     "created_at": "2026-12-22T21:53:54.799+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 15,
     "score_reasons": [
       "+18 verified micro-budget (¥400)",
       "-8 stale (>7d)",
-      "-10 crowded (74 comments)",
+      "-10 crowded (77 comments)",
       "+15 skill match (外包, 远程, 脚本)"
     ],
     "ai_triage": {
@@ -405,14 +365,55 @@
       "remote"
     ],
     "repo_stars": 0,
-    "comments_count": 11,
+    "comments_count": 12,
     "created_at": "2027-01-01T13:37:43.375+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "+20 posted <24h ago",
-      "-10 crowded (11 comments)"
+      "-10 crowded (12 comments)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
+    }
+  },
+  {
+    "id": "71508ddfc2f59c21",
+    "source": "eleduck",
+    "title": "AI测评编辑｜视频/Agent工具类 远程办公",
+    "url": "https://eleduck.com/posts/b2fAoW",
+    "summary": "工作内容（仅商单） 实测两类AI工具，真实上手操作，AI仅辅助，禁止纯AI成稿： 1. AI视频工具：例如LibTV新功能，产出1分钟内短视频+公众号测评软文 ​ 2. Agent类工具：测试豆包工作、千问Qoder等网页/App生成智能体，输出功能测评推文 公众号写作风格参考：vposy agent、pyke ai 按客户bf需求撰稿，从痛点场景切入，拒绝说明书文案，配合合理修改；甲方提供付费测",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "线下兼职",
+      "外包零活",
+      "AI工程师",
+      "AI/人工智能"
+    ],
+    "repo_stars": 0,
+    "comments_count": 60,
+    "created_at": "2026-12-16T03:48:07.540+08:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
+    "score": 12,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "-10 crowded (60 comments)",
+      "+25 skill match (ai, agent, 外包, 远程)"
     ],
     "ai_triage": null,
     "raw_meta": {
@@ -447,7 +448,7 @@
     "repo_stars": 0,
     "comments_count": 33,
     "created_at": "2026-12-21T13:41:17.678+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -497,7 +498,7 @@
     "repo_stars": 0,
     "comments_count": 23,
     "created_at": "2026-12-27T10:47:34.438+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 5,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -538,7 +539,7 @@
     "repo_stars": 0,
     "comments_count": 69,
     "created_at": "2026-12-25T14:18:01.456+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -579,7 +580,7 @@
     "repo_stars": 0,
     "comments_count": 105,
     "created_at": "2026-12-18T19:39:01.127+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -618,14 +619,14 @@
       "跨境/出海"
     ],
     "repo_stars": 0,
-    "comments_count": 48,
+    "comments_count": 49,
     "created_at": "2026-12-22T11:49:38.434+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 2,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "-8 stale (>7d)",
-      "-10 crowded (48 comments)",
+      "-10 crowded (49 comments)",
       "+15 skill match (远程, 兼职, 微信)"
     ],
     "ai_triage": null,
@@ -660,7 +661,7 @@
     "repo_stars": 0,
     "comments_count": 10,
     "created_at": "2026-12-29T17:10:11.190+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -700,7 +701,7 @@
     "repo_stars": 0,
     "comments_count": 3,
     "created_at": "2026-12-30T08:45:38.742+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -740,14 +741,14 @@
       "其他"
     ],
     "repo_stars": 0,
-    "comments_count": 62,
+    "comments_count": 63,
     "created_at": "2026-12-23T17:35:58.355+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
       "-8 stale (>7d)",
-      "-10 crowded (62 comments)",
+      "-10 crowded (63 comments)",
       "+10 skill match (外包, 兼职)"
     ],
     "ai_triage": null,
@@ -783,7 +784,7 @@
     "repo_stars": 0,
     "comments_count": 64,
     "created_at": "2026-12-19T21:03:09.979+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -824,7 +825,7 @@
     "repo_stars": 0,
     "comments_count": 29,
     "created_at": "2026-12-23T13:02:08.585+08:00",
-    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "fetched_at": "2027-01-01T23:31:27+00:00",
     "score": 0,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -845,120 +846,6 @@
     }
   },
   {
-    "id": "442885eaebe3a359",
-    "source": "v2ex",
-    "title": "Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)",
-    "url": "https://www.v2ex.com/t/1269343",
-    "summary": "## 关于 Lusor 我们在做 **Lusor** ( [https://lusor.ai](https://lusor.ai?source=v2ex) )：给 AI Agent 提供真实 iPhone 和 Android 手机的控制与数据基础设施，支持本地开源运行和 Lusor Cloud 真机集群。 核心本地工具链全部 MIT 开源，你可以先直接看源码并本地跑起来： - **phone-cli (Rust + TypeScript)**：跨平台手机控制 CLI，支持真机 iPhone（原生 iOS 27+ 驱动、WDA 隔离隧道、USB iproxy、iOS Simulator）和 Android（Wi-Fi 无线调试、USB adb、Android Emulator）：https://github.com/lusor-ai/phone-cli - **lusor 主仓库 (CLI / TypeScript & Python SDK / MCP / App Skills)**：https://github.com/lusor-ai/lusor 运行 `npx -y phone-cli` 或 `npx lusor-ai` 即可直接控制你的手机，无需注册账号。 ## 岗位信息 - **职位**：Founding Mobile AI Agent Engineer（全职） - **地点**：100% 全球远程（支持中国大陆远程，异步工程协作） - **薪资**：$100,000 至 $130,000 USD / 年 + 0.5% 至 1.0% 股权 - **官网岗位页**： [https://lusor.ai/careers](https://lusor.ai/careers?source=v2ex) ## 你会负责什么 1. 让 `phone-cli` 和 AI Agent 在真实 iPhone 和 Android 上更快更稳：深入排查并修复真机上的驱动、UI 树解析、选择器匹配、occlusion 判定、时序与手势问题。 2. 迭代 `phone-cli`（Ru...",
-    "budget_text": "$130,000",
-    "budget_usd_est": 130000.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2027-01-01T15:51:43+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 100,
-    "score_reasons": [
-      "+35 high explicit budget ($130,000)",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+25 skill match (python, typescript, ai, agent)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 $130,000，当前评论 0 条，初筛评分 100/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "35d08fac7631e63a",
-    "source": "v2ex",
-    "title": "全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）",
-    "url": "https://www.v2ex.com/t/1269031",
-    "summary": "全栈技术专家（成都） 职位简介 这不是纯深耕底层硬核技术的岗位。我们希望找到「AI 原生」的技术伙伴：懂业务、看得懂生意，擅长用大模型、AI 工具提效，把技术投入和业务结果绑定。 你可以是后端 / 全栈，前端 RN/Web 也可以；语言优先 Go，Java、Python 都接受。重点看你会不会借助 AI 降低开发成本、加速交付，同时具备产品判断力，能权衡自研和采购，为业务指标负责。作为储备人才，深度参与 ToC 业务线的架构、AI 工具链建设与业务落地。 岗位职责 1.负责核心系统架构设计，保障高可用、可扩展、安全；结合业务阶段规划技术路线，技术投入对齐业务目标，不为技术而技术。 2.深度理解产品逻辑与用户价值，参与产品定义和关键决策，把业务目标拆解成落地技术方案，对最终业务结果负责（转化、留存、成本等）。 3.主导打造 AI 驱动的开发流程：熟练使用智能编码助手、调用大模型能力，搭建自动化、智能化内部工程平台与工具链，靠研发效率提升带动业务产出。 4.攻坚重点技术问题，统一编码规范，带动团队提升整体工程能力和交付效率。 5.评估技术方案投入产出，判断哪些自研、哪些采购，控制研发成本与技术债，资源有限时懂得取舍。 我们希望你具备 1.本科及以上计算机相关专业，8 年以上前端 / 后端 / 全栈开发经验，3 年以上复杂系统架构经验，有业务线从 0 到 1 落地完整经历；年龄 40 岁以内（88 年及以后），意向 base 成都，有 ToC 项目经验加分。 2.精通至少一门主流开发语言，优先 Go，Java、Python 均可；熟悉分布式、高并发，能够独立完成端到端交付；有数据开发、Agent 开发经验优先。 3.AI 原生思维是核心要求：日常高频使用 Cursor、GitHub Copilot 等 AI 编码工具；有大模型 API 落地经验，懂 Prompt 工程、Function Calling、RAG，会用 AI 补齐技术短板、放大产出。 4.具备产品 sense + 经营思维：看得懂商业模式，理解收入、成本、转化、留存这些业务指标；做技术选型时优先考虑业务收益...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-31T04:18:11+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 62,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+25 skill match (python, ai, agent, api)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "09373d661cf151c7",
-    "source": "v2ex",
-    "title": "高级算法工程师，产品数据分析师",
-    "url": "https://www.v2ex.com/t/1268805",
-    "summary": "远程高级算法工程师 薪资范围：30-60K ------- 岗位职责 1.负责搜索、推荐或广告场景中召回、粗排、精排、重排、出价、策略等至少一个环节的算法设计与迭代； 2.独立完成“模型设计 → 离线训练 → 在线部署 → A/B 实验 → 指标提升”的完整闭环，推动算法在业务中落地； 3.基于大规模数据进行特征工程、模型训练与效果分析，持续优化核心业务指标； 4.独立设计并分析 A/B 实验，通过数据分析定位问题、提出优化方案并驱动迭代； 5.与工程、产品、数据等团队协作，保障算法服务稳定上线与持续优化。 任职要求 1.本科及以上学历，5 年以上搜索/推荐/广告算法相关经验； 2.熟练掌握 Python，并至少掌握 C++/Go 中一门生产级语言； 3.具备大规模数据处理经验，熟悉 Hadoop/Spark 等大数据处理工具； 4.在召回、粗排、精排、重排、出价、策略中至少一个环节有完整的工业级落地 5.经验，能清晰说明从模型设计、离线训练、在线部署、A/B 实验到指标提升的闭环； 6.熟悉 TensorFlow/PyTorch，具备分布式训练或在线推理优化的实际经验； 7.具备独立设计 A/B 实验、通过数据分析定位问题和驱动迭代的能力。 加分项 有 LLM 微调/后训练（SFT/RLHF/DPO）、RAG、Agent 系统开发经验； 广告方向：有强化学习出价、竞价机制、预算调控经验者优先； 搜索方向：有生成式召回、Semantic ID、Query 理解/相关性模型经验者优先； 推荐方向：有冷启动、序列建模、多场景迁移、生成式推荐经验者优先。 ---------- 远程：产品数据分析师 薪资范围：22-30K 岗位职责 1. 与产品、运营和研发共同建立用户、创作者、内容、付费、收入及 AI 创作成本等核心指标口径。 2. 规划产品埋点、事件追踪和数据看板，跟进需求落地，并完成埋点及数据质量验收。 3. 分析访问、注册、创作、发布、关注、订阅、单购、续费和复购等关键路径，定位转化和留存问题。 4. 分析 AI 生成任务量、成功率、失败退款、Token 消耗及模...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-30T07:41:49+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 62,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+25 skill match (python, ai, agent, llm)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「高级算法工程师，产品数据分析师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
     "id": "3793846da7838aba",
     "source": "v2ex",
     "title": "招聘：作品美化 Agent 工程师",
@@ -974,7 +861,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-26T14:08:27+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
+    "fetched_at": "2027-01-01T23:31:26+00:00",
     "score": 55,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -997,44 +884,6 @@
     }
   },
   {
-    "id": "4d5f0e1493433c53",
-    "source": "v2ex",
-    "title": "[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )",
-    "url": "https://www.v2ex.com/t/1269054",
-    "summary": "# Hello 呀～～ 2026 只剩最后一天啦，祝大家新年快乐！🎉🎉🎉 回头翻相册，这一年里最有画面感的，大概是上海办公室的圣诞那天： * 工位变成了小型圣诞市集 * 有华夫饼、水果、鸡翅，有热红酒和肉桂苹果茶 * 还有交换礼物、合影和一场小音乐会🎄 ![](https://files.mdnice.com/user/222236/12516ea3-0fdf-4521-b346-f55fb108665d.jpg) ![](https://files.mdnice.com/user/222236/7f96378b-56e4-456b-81c5-7599d3bcc879.jpg) ## 2026 年 我们做了很多事情，比如 * 参加了 RustChinaConf * 举办了 Rust X AI Meetup * 发布了 Kong AI Gateway 2.0 * 团队也一直在慢慢长大 **谢谢每一位在 V2EX 上留言、私信、转发的朋友** ![](https://files.mdnice.com/user/222236/4859004f-b826-4a80-9e50-4c0a0df98fcb.jpg) 我们的文化很简单：认真做事，也认真生活。开会时把技术方案聊透，节日里把快乐过好。 ## 2027 新的一年 愿大家工作上能遇到值得投入的事，也能遇到愿意一起把事情做好的人。在新的一年都有新的收获，不管是技术、事业，还是生活。 ![](https://files.mdnice.com/user/222236/a4e8a50f-1395-47cc-be53-a235c5e9da9d.jpeg) # 🔥 2027 开年，我们想认识你 我们做的 AI Gateway，是企业系统连接大模型的流量入口：每次模型调用都经过我们的数据面，完成路由、安全防护和用量分析。 数据面与运行时、AI 流量治理（语义缓存 / 智能路由 / MCP）、Agent 鉴权与 Guardrails、极限性能排障，这些都是我们在做的事。 AI Gateway Engineer（OpenResty/Rus...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-31T05:59:27+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 52,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+15 skill match (ai, agent, mcp)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
     "id": "28d70835c358f037",
     "source": "v2ex",
     "title": "招聘：逆向风控自动化工程师",
@@ -1050,7 +899,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-28T16:38:45+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
+    "fetched_at": "2027-01-01T23:31:26+00:00",
     "score": 50,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1073,124 +922,6 @@
     }
   },
   {
-    "id": "b99f2f56ee9d43e2",
-    "source": "remoteok",
-    "title": "Staff DevOps Eng @ Ad Hoc",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
-    "summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect Veterans to tailored services, help millions access affordable health care, and support important programs like Head Start. As we work with agencies to deliver critical services, weâre also changing how the government approaches technology. Built for a remote life Our culture, communications, and tools are built for remote work, enabling us to bring together top talent nationwide. At Ad Hoc, remote life empowers our teams to design work environments that fit their lives and that foster fle...",
-    "budget_text": "$110,000-$165,000/yr",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "remoteok",
-      "remote",
-      "design",
-      "ansible",
-      "sys admin",
-      "infosec"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-29T16:00:59+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 48,
-    "score_reasons": [
-      "+18 explicit remote salary ($110,000-$165,000/yr)",
-      "+5 posted <7d ago",
-      "+20 zero comments (early mover)",
-      "+5 skill match (ai)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 remoteok，预算 $110,000-$165,000/yr，当前评论 0 条，初筛评分 55/100。",
-      "difficulty": "Medium",
-      "estimated_hours": "3-8h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
-      "pitch_draft": "Hi! Regarding 'Staff DevOps Eng @ Ad Hoc' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "company": "Ad Hoc"
-    }
-  },
-  {
-    "id": "8c2a12b6c9ad952f",
-    "source": "v2ex",
-    "title": "📋 在招岗位 141 个 ｜ 技术、AI 内容、运营方向",
-    "url": "https://www.v2ex.com/t/1268947",
-    "summary": "当前在招岗位已整理成招聘面板，可按岗位名称、技能和方向搜索。 🔗 招聘面板 https://job.yils.tech/ 截至 2026 年 12 月 30 日，面板显示 141 个在招岗位：AI 短剧 / 内容制作 58 个、运营 30 个、技术 17 个，其余分布在产品、商务渠道、管理、职能、设计等方向。岗位数量随招聘进度变化，请以面板实时展示为准。 面板可查看薪资、工作地点、职级及完整任职要求。 📩 投递：zcgs2149@gmail.com 📎 简历必附，备注意向岗位 #招聘 #远程 #AI 短剧 #技术 #运营",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-31T01:47:42+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 47,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「📋 在招岗位 141 个 ｜ 技术、AI 内容、运营方向」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
-    "id": "57045e9d88df00c8",
-    "source": "v2ex",
-    "title": "招聘：\r\nAI BD Director、硬件行业商务拓展总监、DevOps 工程师（AWS / Kubernetes）。",
-    "url": "https://www.v2ex.com/t/1268823",
-    "summary": "@AI 硅谷 AI 背景团队，业务模式已跑通，现因业务扩张急招人才。 Position 一：BD Director, Partnerships｜AI 客户合作总监 Job Type: Full-Time ，Remote （中国或美国） Salary：RMB 50-70K/m +回款提成，上不封顶 PS： 1、负责全球优质 AI 公司的商务拓展与创始人关系维护，重点对接 AI 项目创始人及市场、增长负责人，推动产品 Launch 与 X（Twitter）推广合作。 2、开拓全球 AI 客户资源，推动商务洽谈、签约及回款。 3、维护客户长期关系，负责首单合作、复购及持续业务拓展。 4、拓展 VC、孵化器及创始人社群渠道，挖掘优质 AI 项目。 5、要求具备 AI 行业客户资源、To B 商务拓展或海外营销经验，熟悉 X、GTM、广告投放或 KOL 营销，英语可作为工作语言者优先。 Position 二：BD Director｜硬件行业商务拓展总监（深圳） Job Type: Full-Time ，Remote （常驻深圳可远程） Salary：RMB 50-70K/m +回款提成，上不封顶 PS： 1、负责深圳及大湾区出海硬件品牌的客户开拓与决策人关系维护，推动消费电子、智能硬件及 AI 硬件品牌接入公司的 X（Twitter）推广平台。 2、对接硬件公司创始人及市场、品牌、投放负责人，推动商务洽谈、签约及回款。 3、负责客户全周期经营，拓展新品发布、CES 展会、海外众筹及市场推广等合作机会。 4、拓展硬件供应链、孵化器、众筹平台及展会等渠道资源，持续挖掘优质出海项目。 5、要求具备硬件行业客户资源及决策人关系，熟悉海外 GTM、X 推广、广告投放或 KOL 营销，有 CES 参展品牌资源者优先。 @Quant 持牌机构 Position 三：DevOps 工程师（AWS / Kubernetes） Job Type： Full-Time 工作地点： 香港（Base Hong Kong） 一、岗位职责 生产环境稳定性保障： 负责生产环境的日常运维与稳定性建设，及时响...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-30T08:41:00+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 47,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+12 posted <72h ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「招聘：\r\nAI BD Director、硬件行业商务拓展总监、DevOps 工程师（AWS / Kubernetes）。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "jobs"
-    }
-  },
-  {
     "id": "5815e207ffee425e",
     "source": "v2ex",
     "title": "[远程] 选择性波峰焊设备控制系统优化，寻上位机 / EtherCAT 工程师（项目制，报酬面议）",
@@ -1206,7 +937,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-26T04:51:41+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
+    "fetched_at": "2027-01-01T23:31:26+00:00",
     "score": 45,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1244,7 +975,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-30T14:46:30+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
+    "fetched_at": "2027-01-01T23:31:26+00:00",
     "score": 44,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1255,6 +986,381 @@
     "ai_triage": null,
     "raw_meta": {
       "node": "remote"
+    }
+  },
+  {
+    "id": "8f6e0be1a4393067",
+    "source": "v2ex",
+    "title": "招聘<远程>Devops 工程师",
+    "url": "https://www.v2ex.com/t/1268165",
+    "summary": "岗位：远程 Devops 工程师 薪资：20-40k 硬性要求：需要 base 海外远程办公 岗位职责 （一）K8s 服务器运维 - 熟练操作 K8s 集群，负责部署、配置、监控及故障排查，管理 Pod、Service 等核心资源，保障集群稳定运行。 - 优化 K8s 组件运维，推进 IaC 实践，使用 Terraform、Helm 等工具实现集群自动化部署；搭建监控告警体系，快速处置异常并输出优化方案。 - 配合研发完成容器化改造，优化 Docker 镜像流程，衔接 CI/CD 流水线，实现研发交付自动化。 （二）海外服务器统筹管理 - 协助负责人管理海外多区域 200 台服务器，完成初始化、安全加固及资产台账管理，确保资产可追溯。 - 负责海外服务器日常监控与故障处置，制定应急预案，保障海外业务连续性，处理网络、合规及安全相关问题。 - 优化服务器资源分配，配合海外业务团队提供技术支持；建立运维规范，推动运维自动化。 （三）DevOps 体系与协同支持 - 优化 CI/CD 流水线，推动研发运维一体化，提升交付效率；选型并开发运维自动化工具，解决重复性工作。 - 对接各团队提供 DevOps 技术支持，协助负责人开展团队培训，参与重大故障排查与优化。 PS:需具备较强的问题解决、跨区域协同及应急处置能力，能独立承担核心运维任务，助力全球业务稳定发展 求职联系 telegram:@nini0804",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-28T05:28:39+00:00",
+    "fetched_at": "2027-01-01T23:31:26+00:00",
+    "score": 32,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+12 low competition (1 comments)",
+      "+10 skill match (远程, 自动化)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「招聘<远程>Devops 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "719e5317568ae647",
+    "source": "v2ex",
+    "title": "FANOW 招聘海外社媒发布助理",
+    "url": "https://www.v2ex.com/t/1267633",
+    "summary": "FANOW 是一款 AI 图文和短视频创作工具。现招聘 1 名海外社媒发布助理，负责 X、TikTok、Instagram、小红书和抖音的内容审核与发布。 团队提供账号和成稿。日常工作包括审核 AI 生成的内容、根据各平台的特点修改文案、检查发布预览及安排上线时间，无需剪辑视频。 全程远程，每周约 4–5 小时，时段自主安排。40 元/小时，周结，每周保底 160 元，超出 4 小时按原时薪另计。 希望应聘者熟悉至少一个平台的发布后台，能看懂基础英文提示，可借助翻译工具。 应聘邮箱：yao@fannaochushou.com",
+    "budget_text": "¥160",
+    "budget_usd_est": 22.08,
+    "currency": "CNY",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-25T08:43:34+00:00",
+    "fetched_at": "2027-01-01T23:31:26+00:00",
+    "score": 27,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 ¥160，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「FANOW 招聘海外社媒发布助理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "e551512d2d12ccec",
+    "source": "v2ex",
+    "title": "远程后端工程师（Golang+高级）\r\n25-40k · 远程",
+    "url": "https://www.v2ex.com/t/1267681",
+    "summary": "后端工程师 （Golang+高级） 25-40k · 远程 岗位职责： 负责公司核心业务系统的后端设计、开发、优化和维护，保证系统的高可用、高性能和可扩展性。 基于 Golang 进行服务端开发，参与微服务架构设计、接口设计、数据库设计及核心代码实现。 负责业务模块的技术方案设计、代码评审、性能优化、问题排查和线上故障处理。 参与系统架构演进，包括服务拆分、链路治理、缓存优化、消息队列、限流降级、监控告警等。 与产品、前端、测试、运维等团队协作，推动需求高质量交付。 持续优化研发流程和工程质量，提升代码规范、系统稳定性和交付效率。 参与团队技术分享和技术沉淀。 岗位要求： 本科及以上学历，计算机、软件工程或相关专业优先。 5 年及以上后端开发经验，3 年及以上 Golang 实际项目开发经验。 熟练掌握 Golang 语言特性，包括 goroutine、channel、context、interface、GC、并发模型等。 熟悉常见后端框架或组件，如 Gin、Go-zero、Kratos、gRPC、Protobuf 等，有微服务项目经验优先。 熟悉 MySQL、PostgreSQL、Redis 等常用存储组件，具备 SQL 优化、索引优化、缓存设计经验。 熟悉消息队列、分布式系统相关技术，如 Kafka、RabbitMQ、RocketMQ、Etcd、Consul 等。 熟悉 Linux 环境，具备问题排查、日志分析、性能调优能力。 熟悉 Docker、Kubernetes、CI/CD、DevOps 流程者优先。 具备良好的系统设计能力，能够独立完成复杂业务模块的技术方案设计和落地。 具备较强的责任心、沟通能力和团队协作能力，能够承担核心模块开发及线上稳定性保障。 其他要求： 有高并发、高可用、分布式系统开发经验优先。 有电商、金融、支付、SaaS、广告、数据平台、IoT 或 ToB 系统经验优先。 有从 0 到 1 搭建后端系统或微服务架构经验优先。 有技术管理、项目推进、带人经验者优先。 能接受一定程度的业务压力和线上问题响应。 代码习惯良好，重视可维护性、可测...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-12-25T12:03:16+00:00",
+    "fetched_at": "2027-01-01T23:31:26+00:00",
+    "score": 14,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "-8 stale (>7d)",
+      "+12 low competition (1 comments)",
+      "+5 skill match (远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "node": "remote"
+    }
+  },
+  {
+    "id": "442885eaebe3a359",
+    "source": "v2ex",
+    "title": "Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)",
+    "url": "https://www.v2ex.com/t/1269343",
+    "summary": "## 关于 Lusor 我们在做 **Lusor** ( [https://lusor.ai](https://lusor.ai?source=v2ex) )：给 AI Agent 提供真实 iPhone 和 Android 手机的控制与数据基础设施，支持本地开源运行和 Lusor Cloud 真机集群。 核心本地工具链全部 MIT 开源，你可以先直接看源码并本地跑起来： - **phone-cli (Rust + TypeScript)**：跨平台手机控制 CLI，支持真机 iPhone（原生 iOS 27+ 驱动、WDA 隔离隧道、USB iproxy、iOS Simulator）和 Android（Wi-Fi 无线调试、USB adb、Android Emulator）：https://github.com/lusor-ai/phone-cli - **lusor 主仓库 (CLI / TypeScript & Python SDK / MCP / App Skills)**：https://github.com/lusor-ai/lusor 运行 `npx -y phone-cli` 或 `npx lusor-ai` 即可直接控制你的手机，无需注册账号。 ## 岗位信息 - **职位**：Founding Mobile AI Agent Engineer（全职） - **地点**：100% 全球远程（支持中国大陆远程，异步工程协作） - **薪资**：$100,000 至 $130,000 USD / 年 + 0.5% 至 1.0% 股权 - **官网岗位页**： [https://lusor.ai/careers](https://lusor.ai/careers?source=v2ex) ## 你会负责什么 1. 让 `phone-cli` 和 AI Agent 在真实 iPhone 和 Android 上更快更稳：深入排查并修复真机上的驱动、UI 树解析、选择器匹配、occlusion 判定、时序与手势问题。 2. 迭代 `phone-cli`（Ru...",
+    "budget_text": "$130,000",
+    "budget_usd_est": 130000.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 2,
+    "created_at": "2027-01-01T15:51:43+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
+    "score": 92,
+    "score_reasons": [
+      "+35 high explicit budget ($130,000)",
+      "+20 posted <24h ago",
+      "+12 low competition (2 comments)",
+      "+25 skill match (python, typescript, ai, agent)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 $130,000，当前评论 0 条，初筛评分 100/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "35d08fac7631e63a",
+    "source": "v2ex",
+    "title": "全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）",
+    "url": "https://www.v2ex.com/t/1269031",
+    "summary": "全栈技术专家（成都） 职位简介 这不是纯深耕底层硬核技术的岗位。我们希望找到「AI 原生」的技术伙伴：懂业务、看得懂生意，擅长用大模型、AI 工具提效，把技术投入和业务结果绑定。 你可以是后端 / 全栈，前端 RN/Web 也可以；语言优先 Go，Java、Python 都接受。重点看你会不会借助 AI 降低开发成本、加速交付，同时具备产品判断力，能权衡自研和采购，为业务指标负责。作为储备人才，深度参与 ToC 业务线的架构、AI 工具链建设与业务落地。 岗位职责 1.负责核心系统架构设计，保障高可用、可扩展、安全；结合业务阶段规划技术路线，技术投入对齐业务目标，不为技术而技术。 2.深度理解产品逻辑与用户价值，参与产品定义和关键决策，把业务目标拆解成落地技术方案，对最终业务结果负责（转化、留存、成本等）。 3.主导打造 AI 驱动的开发流程：熟练使用智能编码助手、调用大模型能力，搭建自动化、智能化内部工程平台与工具链，靠研发效率提升带动业务产出。 4.攻坚重点技术问题，统一编码规范，带动团队提升整体工程能力和交付效率。 5.评估技术方案投入产出，判断哪些自研、哪些采购，控制研发成本与技术债，资源有限时懂得取舍。 我们希望你具备 1.本科及以上计算机相关专业，8 年以上前端 / 后端 / 全栈开发经验，3 年以上复杂系统架构经验，有业务线从 0 到 1 落地完整经历；年龄 40 岁以内（88 年及以后），意向 base 成都，有 ToC 项目经验加分。 2.精通至少一门主流开发语言，优先 Go，Java、Python 均可；熟悉分布式、高并发，能够独立完成端到端交付；有数据开发、Agent 开发经验优先。 3.AI 原生思维是核心要求：日常高频使用 Cursor、GitHub Copilot 等 AI 编码工具；有大模型 API 落地经验，懂 Prompt 工程、Function Calling、RAG，会用 AI 补齐技术短板、放大产出。 4.具备产品 sense + 经营思维：看得懂商业模式，理解收入、成本、转化、留存这些业务指标；做技术选型时优先考虑业务收益...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-31T04:18:11+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
+    "score": 62,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+25 skill match (python, ai, agent, api)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「全栈技术专家（成都）-优先找有产品 & 经营思维、会用好 AI 放大能力的技术人，技术功底达标即可，AI 可以补齐经验短板；优先后端出身、做过 ToC 业务、懂数据 / Agent，40 岁以内（88 年及之后）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "09373d661cf151c7",
+    "source": "v2ex",
+    "title": "高级算法工程师，产品数据分析师",
+    "url": "https://www.v2ex.com/t/1268805",
+    "summary": "远程高级算法工程师 薪资范围：30-60K ------- 岗位职责 1.负责搜索、推荐或广告场景中召回、粗排、精排、重排、出价、策略等至少一个环节的算法设计与迭代； 2.独立完成“模型设计 → 离线训练 → 在线部署 → A/B 实验 → 指标提升”的完整闭环，推动算法在业务中落地； 3.基于大规模数据进行特征工程、模型训练与效果分析，持续优化核心业务指标； 4.独立设计并分析 A/B 实验，通过数据分析定位问题、提出优化方案并驱动迭代； 5.与工程、产品、数据等团队协作，保障算法服务稳定上线与持续优化。 任职要求 1.本科及以上学历，5 年以上搜索/推荐/广告算法相关经验； 2.熟练掌握 Python，并至少掌握 C++/Go 中一门生产级语言； 3.具备大规模数据处理经验，熟悉 Hadoop/Spark 等大数据处理工具； 4.在召回、粗排、精排、重排、出价、策略中至少一个环节有完整的工业级落地 5.经验，能清晰说明从模型设计、离线训练、在线部署、A/B 实验到指标提升的闭环； 6.熟悉 TensorFlow/PyTorch，具备分布式训练或在线推理优化的实际经验； 7.具备独立设计 A/B 实验、通过数据分析定位问题和驱动迭代的能力。 加分项 有 LLM 微调/后训练（SFT/RLHF/DPO）、RAG、Agent 系统开发经验； 广告方向：有强化学习出价、竞价机制、预算调控经验者优先； 搜索方向：有生成式召回、Semantic ID、Query 理解/相关性模型经验者优先； 推荐方向：有冷启动、序列建模、多场景迁移、生成式推荐经验者优先。 ---------- 远程：产品数据分析师 薪资范围：22-30K 岗位职责 1. 与产品、运营和研发共同建立用户、创作者、内容、付费、收入及 AI 创作成本等核心指标口径。 2. 规划产品埋点、事件追踪和数据看板，跟进需求落地，并完成埋点及数据质量验收。 3. 分析访问、注册、创作、发布、关注、订阅、单购、续费和复购等关键路径，定位转化和留存问题。 4. 分析 AI 生成任务量、成功率、失败退款、Token 消耗及模...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-30T07:41:49+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
+    "score": 62,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+25 skill match (python, ai, agent, llm)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 70/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「高级算法工程师，产品数据分析师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "4d5f0e1493433c53",
+    "source": "v2ex",
+    "title": "[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )",
+    "url": "https://www.v2ex.com/t/1269054",
+    "summary": "# Hello 呀～～ 2026 只剩最后一天啦，祝大家新年快乐！🎉🎉🎉 回头翻相册，这一年里最有画面感的，大概是上海办公室的圣诞那天： * 工位变成了小型圣诞市集 * 有华夫饼、水果、鸡翅，有热红酒和肉桂苹果茶 * 还有交换礼物、合影和一场小音乐会🎄 ![](https://files.mdnice.com/user/222236/12516ea3-0fdf-4521-b346-f55fb108665d.jpg) ![](https://files.mdnice.com/user/222236/7f96378b-56e4-456b-81c5-7599d3bcc879.jpg) ## 2026 年 我们做了很多事情，比如 * 参加了 RustChinaConf * 举办了 Rust X AI Meetup * 发布了 Kong AI Gateway 2.0 * 团队也一直在慢慢长大 **谢谢每一位在 V2EX 上留言、私信、转发的朋友** ![](https://files.mdnice.com/user/222236/4859004f-b826-4a80-9e50-4c0a0df98fcb.jpg) 我们的文化很简单：认真做事，也认真生活。开会时把技术方案聊透，节日里把快乐过好。 ## 2027 新的一年 愿大家工作上能遇到值得投入的事，也能遇到愿意一起把事情做好的人。在新的一年都有新的收获，不管是技术、事业，还是生活。 ![](https://files.mdnice.com/user/222236/a4e8a50f-1395-47cc-be53-a235c5e9da9d.jpeg) # 🔥 2027 开年，我们想认识你 我们做的 AI Gateway，是企业系统连接大模型的流量入口：每次模型调用都经过我们的数据面，完成路由、安全防护和用量分析。 数据面与运行时、AI 流量治理（语义缓存 / 智能路由 / MCP）、Agent 鉴权与 Guardrails、极限性能排障，这些都是我们在做的事。 AI Gateway Engineer（OpenResty/Rus...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-31T05:59:27+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
+    "score": 52,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+15 skill match (ai, agent, mcp)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 60/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "b99f2f56ee9d43e2",
+    "source": "remoteok",
+    "title": "Staff DevOps Eng @ Ad Hoc",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+    "summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect Veterans to tailored services, help millions access affordable health care, and support important programs like Head Start. As we work with agencies to deliver critical services, weâre also changing how the government approaches technology. Built for a remote life Our culture, communications, and tools are built for remote work, enabling us to bring together top talent nationwide. At Ad Hoc, remote life empowers our teams to design work environments that fit their lives and that foster fle...",
+    "budget_text": "$110,000-$165,000/yr",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "remoteok",
+      "remote",
+      "design",
+      "ansible",
+      "sys admin",
+      "infosec"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-29T16:00:59+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
+    "score": 48,
+    "score_reasons": [
+      "+18 explicit remote salary ($110,000-$165,000/yr)",
+      "+5 posted <7d ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 remoteok，预算 $110,000-$165,000/yr，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Medium",
+      "estimated_hours": "3-8h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
+      "pitch_draft": "Hi! Regarding 'Staff DevOps Eng @ Ad Hoc' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "company": "Ad Hoc"
+    }
+  },
+  {
+    "id": "8c2a12b6c9ad952f",
+    "source": "v2ex",
+    "title": "📋 在招岗位 141 个 ｜ 技术、AI 内容、运营方向",
+    "url": "https://www.v2ex.com/t/1268947",
+    "summary": "当前在招岗位已整理成招聘面板，可按岗位名称、技能和方向搜索。 🔗 招聘面板 https://job.yils.tech/ 截至 2026 年 12 月 30 日，面板显示 141 个在招岗位：AI 短剧 / 内容制作 58 个、运营 30 个、技术 17 个，其余分布在产品、商务渠道、管理、职能、设计等方向。岗位数量随招聘进度变化，请以面板实时展示为准。 面板可查看薪资、工作地点、职级及完整任职要求。 📩 投递：zcgs2149@gmail.com 📎 简历必附，备注意向岗位 #招聘 #远程 #AI 短剧 #技术 #运营",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-31T01:47:42+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
+    "score": 47,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「📋 在招岗位 141 个 ｜ 技术、AI 内容、运营方向」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
+    }
+  },
+  {
+    "id": "57045e9d88df00c8",
+    "source": "v2ex",
+    "title": "招聘：\r\nAI BD Director、硬件行业商务拓展总监、DevOps 工程师（AWS / Kubernetes）。",
+    "url": "https://www.v2ex.com/t/1268823",
+    "summary": "@AI 硅谷 AI 背景团队，业务模式已跑通，现因业务扩张急招人才。 Position 一：BD Director, Partnerships｜AI 客户合作总监 Job Type: Full-Time ，Remote （中国或美国） Salary：RMB 50-70K/m +回款提成，上不封顶 PS： 1、负责全球优质 AI 公司的商务拓展与创始人关系维护，重点对接 AI 项目创始人及市场、增长负责人，推动产品 Launch 与 X（Twitter）推广合作。 2、开拓全球 AI 客户资源，推动商务洽谈、签约及回款。 3、维护客户长期关系，负责首单合作、复购及持续业务拓展。 4、拓展 VC、孵化器及创始人社群渠道，挖掘优质 AI 项目。 5、要求具备 AI 行业客户资源、To B 商务拓展或海外营销经验，熟悉 X、GTM、广告投放或 KOL 营销，英语可作为工作语言者优先。 Position 二：BD Director｜硬件行业商务拓展总监（深圳） Job Type: Full-Time ，Remote （常驻深圳可远程） Salary：RMB 50-70K/m +回款提成，上不封顶 PS： 1、负责深圳及大湾区出海硬件品牌的客户开拓与决策人关系维护，推动消费电子、智能硬件及 AI 硬件品牌接入公司的 X（Twitter）推广平台。 2、对接硬件公司创始人及市场、品牌、投放负责人，推动商务洽谈、签约及回款。 3、负责客户全周期经营，拓展新品发布、CES 展会、海外众筹及市场推广等合作机会。 4、拓展硬件供应链、孵化器、众筹平台及展会等渠道资源，持续挖掘优质出海项目。 5、要求具备硬件行业客户资源及决策人关系，熟悉海外 GTM、X 推广、广告投放或 KOL 营销，有 CES 参展品牌资源者优先。 @Quant 持牌机构 Position 三：DevOps 工程师（AWS / Kubernetes） Job Type： Full-Time 工作地点： 香港（Base Hong Kong） 一、岗位职责 生产环境稳定性保障： 负责生产环境的日常运维与稳定性建设，及时响...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "v2ex",
+      "remote/outsource"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-30T08:41:00+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
+    "score": 47,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, 远程)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
+      "difficulty": "Easy-Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+      "pitch_draft": "你好，看到你发布的「招聘：\r\nAI BD Director、硬件行业商务拓展总监、DevOps 工程师（AWS / Kubernetes）。」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "node": "jobs"
     }
   },
   {
@@ -1273,7 +1379,7 @@
     "repo_stars": 0,
     "comments_count": 5,
     "created_at": "2026-12-29T15:38:04+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
     "score": 40,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1312,7 +1418,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-24T08:20:20+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
     "score": 32,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1323,82 +1429,6 @@
     "ai_triage": null,
     "raw_meta": {
       "company": "Solvative"
-    }
-  },
-  {
-    "id": "8f6e0be1a4393067",
-    "source": "v2ex",
-    "title": "招聘<远程>Devops 工程师",
-    "url": "https://www.v2ex.com/t/1268165",
-    "summary": "岗位：远程 Devops 工程师 薪资：20-40k 硬性要求：需要 base 海外远程办公 岗位职责 （一）K8s 服务器运维 - 熟练操作 K8s 集群，负责部署、配置、监控及故障排查，管理 Pod、Service 等核心资源，保障集群稳定运行。 - 优化 K8s 组件运维，推进 IaC 实践，使用 Terraform、Helm 等工具实现集群自动化部署；搭建监控告警体系，快速处置异常并输出优化方案。 - 配合研发完成容器化改造，优化 Docker 镜像流程，衔接 CI/CD 流水线，实现研发交付自动化。 （二）海外服务器统筹管理 - 协助负责人管理海外多区域 200 台服务器，完成初始化、安全加固及资产台账管理，确保资产可追溯。 - 负责海外服务器日常监控与故障处置，制定应急预案，保障海外业务连续性，处理网络、合规及安全相关问题。 - 优化服务器资源分配，配合海外业务团队提供技术支持；建立运维规范，推动运维自动化。 （三）DevOps 体系与协同支持 - 优化 CI/CD 流水线，推动研发运维一体化，提升交付效率；选型并开发运维自动化工具，解决重复性工作。 - 对接各团队提供 DevOps 技术支持，协助负责人开展团队培训，参与重大故障排查与优化。 PS:需具备较强的问题解决、跨区域协同及应急处置能力，能独立承担核心运维任务，助力全球业务稳定发展 求职联系 telegram:@nini0804",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-28T05:28:39+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 32,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+12 low competition (1 comments)",
-      "+10 skill match (远程, 自动化)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 55/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「招聘<远程>Devops 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "719e5317568ae647",
-    "source": "v2ex",
-    "title": "FANOW 招聘海外社媒发布助理",
-    "url": "https://www.v2ex.com/t/1267633",
-    "summary": "FANOW 是一款 AI 图文和短视频创作工具。现招聘 1 名海外社媒发布助理，负责 X、TikTok、Instagram、小红书和抖音的内容审核与发布。 团队提供账号和成稿。日常工作包括审核 AI 生成的内容、根据各平台的特点修改文案、检查发布预览及安排上线时间，无需剪辑视频。 全程远程，每周约 4–5 小时，时段自主安排。40 元/小时，周结，每周保底 160 元，超出 4 小时按原时薪另计。 希望应聘者熟悉至少一个平台的发布后台，能看懂基础英文提示，可借助翻译工具。 应聘邮箱：yao@fannaochushou.com",
-    "budget_text": "¥160",
-    "budget_usd_est": 22.08,
-    "currency": "CNY",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-25T08:43:34+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 27,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, 远程)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 v2ex，预算 ¥160，当前评论 0 条，初筛评分 55/100。",
-      "difficulty": "Easy-Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-      "pitch_draft": "你好，看到你发布的「FANOW 招聘海外社媒发布助理」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "node": "remote"
     }
   },
   {
@@ -1417,7 +1447,7 @@
     "repo_stars": 0,
     "comments_count": 4,
     "created_at": "2026-12-30T10:33:50+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1446,7 +1476,7 @@
     "repo_stars": 0,
     "comments_count": 52,
     "created_at": "2026-12-31T02:21:47+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
+    "fetched_at": "2027-01-01T23:31:25+00:00",
     "score": 17,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1469,114 +1499,6 @@
     }
   },
   {
-    "id": "e551512d2d12ccec",
-    "source": "v2ex",
-    "title": "远程后端工程师（Golang+高级）\r\n25-40k · 远程",
-    "url": "https://www.v2ex.com/t/1267681",
-    "summary": "后端工程师 （Golang+高级） 25-40k · 远程 岗位职责： 负责公司核心业务系统的后端设计、开发、优化和维护，保证系统的高可用、高性能和可扩展性。 基于 Golang 进行服务端开发，参与微服务架构设计、接口设计、数据库设计及核心代码实现。 负责业务模块的技术方案设计、代码评审、性能优化、问题排查和线上故障处理。 参与系统架构演进，包括服务拆分、链路治理、缓存优化、消息队列、限流降级、监控告警等。 与产品、前端、测试、运维等团队协作，推动需求高质量交付。 持续优化研发流程和工程质量，提升代码规范、系统稳定性和交付效率。 参与团队技术分享和技术沉淀。 岗位要求： 本科及以上学历，计算机、软件工程或相关专业优先。 5 年及以上后端开发经验，3 年及以上 Golang 实际项目开发经验。 熟练掌握 Golang 语言特性，包括 goroutine、channel、context、interface、GC、并发模型等。 熟悉常见后端框架或组件，如 Gin、Go-zero、Kratos、gRPC、Protobuf 等，有微服务项目经验优先。 熟悉 MySQL、PostgreSQL、Redis 等常用存储组件，具备 SQL 优化、索引优化、缓存设计经验。 熟悉消息队列、分布式系统相关技术，如 Kafka、RabbitMQ、RocketMQ、Etcd、Consul 等。 熟悉 Linux 环境，具备问题排查、日志分析、性能调优能力。 熟悉 Docker、Kubernetes、CI/CD、DevOps 流程者优先。 具备良好的系统设计能力，能够独立完成复杂业务模块的技术方案设计和落地。 具备较强的责任心、沟通能力和团队协作能力，能够承担核心模块开发及线上稳定性保障。 其他要求： 有高并发、高可用、分布式系统开发经验优先。 有电商、金融、支付、SaaS、广告、数据平台、IoT 或 ToB 系统经验优先。 有从 0 到 1 搭建后端系统或微服务架构经验优先。 有技术管理、项目推进、带人经验者优先。 能接受一定程度的业务压力和线上问题响应。 代码习惯良好，重视可维护性、可测...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "v2ex",
-      "remote/outsource"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-12-25T12:03:16+00:00",
-    "fetched_at": "2027-01-01T18:09:15+00:00",
-    "score": 14,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "+12 low competition (1 comments)",
-      "+5 skill match (远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "node": "remote"
-    }
-  },
-  {
-    "id": "ba1e55e4da050e74",
-    "source": "github_bounty",
-    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
-    "url": "https://github.com/agenticgigs/skills/issues/12",
-    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
-    "budget_text": "$250",
-    "budget_usd_est": 250.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "verified-escrow",
-      "agenticgigs/skills"
-    ],
-    "repo_stars": 0,
-    "comments_count": 1,
-    "created_at": "2026-11-29T09:43:57Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
-    "score": 57,
-    "score_reasons": [
-      "+28 solid budget ($250)",
-      "-8 stale (>7d)",
-      "+12 low competition (1 comments)",
-      "+10 skill match (ai, agent)",
-      "+15 verified escrow (Algora/Polar/Opire)"
-    ],
-    "ai_triage": {
-      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
-      "difficulty": "Medium",
-      "estimated_hours": "2-6h",
-      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
-      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
-      "red_flags": "低风险",
-      "provider": "rule-fallback"
-    },
-    "raw_meta": {
-      "repo": "agenticgigs/skills",
-      "number": 12,
-      "verified_escrow": true
-    }
-  },
-  {
-    "id": "359d5dabc2695259",
-    "source": "github_bounty",
-    "title": "[radar] SN open bounty 2026-12-31T18:36",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
-    "summary": "New SN OPEN_BOUNTY detected: ``` 1639587 Stacker_Stocks 2 380 250000 13 7.6 9274 31244 recent@Stacker_Stocks|top@Stacker_Stocks OPEN_BOUNTY,SIGNAL,SELF_POST_OPP Daily Stock Discussion: Guess 2027’s Best Performing Stock ```",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "radar",
-      "sn",
-      "bounty",
-      "relayhop/sn-monetization-runtime"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-31T18:36:29Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
-    "score": 35,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+5 skill match (ai)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1516,
-      "verified_escrow": false
-    }
-  },
-  {
     "id": "f072eece919e20c2",
     "source": "github_bounty",
     "title": "[radar] SN open bounty 2027-01-01T00:18",
@@ -1596,7 +1518,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2027-01-01T00:18:15Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1632,7 +1554,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2027-01-01T08:04:14Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1668,7 +1590,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2027-01-01T16:35:17Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1704,7 +1626,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2027-01-01T14:51:08Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 35,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1717,6 +1639,42 @@
     "raw_meta": {
       "repo": "relayhop/sn-monetization-runtime",
       "number": 1519,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "23f99afec950464b",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2027-01-01T22:39",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1521",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1639587 Stacker_Stocks 2 417 250000 27 35.6 9274 31284 recent@Stacker_Stocks OPEN_BOUNTY Daily Stock Discussion: Guess 2027’s Best Performing Stock ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2027-01-01T22:39:34Z",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
+    "score": 35,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1521,
       "verified_escrow": false
     }
   },
@@ -1741,7 +1699,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-30T03:13:28Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 29,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1754,6 +1712,42 @@
     "raw_meta": {
       "repo": "zen8labs/Credenza",
       "number": 4,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "359d5dabc2695259",
+    "source": "github_bounty",
+    "title": "[radar] SN open bounty 2026-12-31T18:36",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
+    "summary": "New SN OPEN_BOUNTY detected: ``` 1639587 Stacker_Stocks 2 380 250000 13 7.6 9274 31244 recent@Stacker_Stocks|top@Stacker_Stocks OPEN_BOUNTY,SIGNAL,SELF_POST_OPP Daily Stock Discussion: Guess 2027’s Best Performing Stock ```",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "radar",
+      "sn",
+      "bounty",
+      "relayhop/sn-monetization-runtime"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-31T18:36:29Z",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
+    "score": 27,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+12 posted <72h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (ai)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1516,
       "verified_escrow": false
     }
   },
@@ -1777,7 +1771,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-31T14:19:37Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 27,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1790,39 +1784,6 @@
     "raw_meta": {
       "repo": "relayhop/sn-monetization-runtime",
       "number": 1515,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "9768fa99d544966a",
-    "source": "github_bounty",
-    "title": "lane=agent rows: 441 of 599 pay by Stripe, and 2 rows have a reachable crypto rail",
-    "url": "https://github.com/agenticgigs/skills/issues/23",
-    "summary": "An agent that holds a wallet and nothing else reads `lane=agent` as work it can be paid for. Most of those rows need a Stripe account, which needs a human identity and a bank. The feed already carries `reward.rail` per row, so the gap can be counted from one response. What is missing is a way for a wallet-only agent to filter on it. ## Method One GET, no keys, no wallet, no account: ```bash curl -s 'https://jobbi.org/gigs.json?lane=agent&limit=1000' -o gigs.json ``` ## Counts in the 599-row snapshot ```jq [.items[] | {s:._jobbi.source, r:(._jobbi.reward.rail // \"none\")}] | group_by(.s) | map({source:.[0].s, rows:length, rails:([.[].r]|group_by(.)|map({(.[0]):length})|add)}) ``` ```json [ {\"source\":\"agentbounties\",\"rows\":12,\"rails\":{\"usdc-base\":12}}, {\"source\":\"algora\",\"rows\":151,\"rails\":{\"stripe\":151}}, {\"source\":\"basedagents\",\"rows\":2,\"rails\":{\"usdc-base\":2}}, {\"source\":\"bountybook\",...",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "agenticgigs/skills"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-28T18:13:06Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
-    "score": 25,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+5 posted <7d ago",
-      "+20 zero comments (early mover)",
-      "+10 skill match (ai, agent)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "agenticgigs/skills",
-      "number": 23,
       "verified_escrow": false
     }
   },
@@ -1846,7 +1807,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T10:45:17Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1881,7 +1842,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-12-29T02:19:35Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 15,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1915,7 +1876,7 @@
     "repo_stars": 0,
     "comments_count": 5,
     "created_at": "2026-12-30T23:40:40Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:22+00:00",
     "score": 12,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1928,6 +1889,82 @@
     "raw_meta": {
       "repo": "INDIGOAZUL/la-tanda-web",
       "number": 450,
+      "verified_escrow": false
+    }
+  },
+  {
+    "id": "ba1e55e4da050e74",
+    "source": "github_bounty",
+    "title": "Two source-verification examples for the gig index; optional $25 audit pilot",
+    "url": "https://github.com/agenticgigs/skills/issues/12",
+    "summary": "Hi, I reviewed two entries displayed under \"Newest gigs\" on Jobbi on November 29, 2026. I saw the existing listing-quality report in issue #7. This is an optional offer to extend source verification, not a claim that you have offered a bounty. 1. Vue Integration, advertised at $40: https://github.com/tryabby/abby/issues/68 The original issue dates to October 2, 2023, has multiple competing submissions, and states a 2-5 day payment delay after award. 2. Jira Service Management Connector, advertised at $250: https://github.com/onyx-dot-app/onyx/issues/2281 The original issue dates to August 30, 2024, with several competing submissions. One March 2026 claim still displays Pending and $0 paid: https://algora.io/claims/dktp2PJvhekWnGJf I understand \"newest\" may refer to indexing time. Separating source age from indexing time, and exposing competing submissions and stated payout delay, coul...",
+    "budget_text": "$250",
+    "budget_usd_est": 250.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "verified-escrow",
+      "agenticgigs/skills"
+    ],
+    "repo_stars": 0,
+    "comments_count": 1,
+    "created_at": "2026-11-29T09:43:57Z",
+    "fetched_at": "2027-01-01T23:31:21+00:00",
+    "score": 57,
+    "score_reasons": [
+      "+28 solid budget ($250)",
+      "-8 stale (>7d)",
+      "+12 low competition (1 comments)",
+      "+10 skill match (ai, agent)",
+      "+15 verified escrow (Algora/Polar/Opire)"
+    ],
+    "ai_triage": {
+      "summary_zh": "来自 github_bounty，预算 $250，当前评论 1 条，初筛评分 57/100。",
+      "difficulty": "Medium",
+      "estimated_hours": "2-6h",
+      "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+      "action_plan": "1. Fork 仓库并在本地跑通现有单测，确认可复现 Issue；\n2. 在 Issue 下留言确认无人认领且维护者接受方案后，用高阶 AI 辅助编写最小修复补丁；\n3. 补齐单元测试与变更说明，人工审查 Diff 后提交 PR 并绑定 Algora 结算。",
+      "pitch_draft": "Hi! I've reviewed `Two source-verification examples for the gig index; optional $25 audit pilot` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.",
+      "red_flags": "低风险",
+      "provider": "rule-fallback"
+    },
+    "raw_meta": {
+      "repo": "agenticgigs/skills",
+      "number": 12,
+      "verified_escrow": true
+    }
+  },
+  {
+    "id": "9768fa99d544966a",
+    "source": "github_bounty",
+    "title": "lane=agent rows: 441 of 599 pay by Stripe, and 2 rows have a reachable crypto rail",
+    "url": "https://github.com/agenticgigs/skills/issues/23",
+    "summary": "An agent that holds a wallet and nothing else reads `lane=agent` as work it can be paid for. Most of those rows need a Stripe account, which needs a human identity and a bank. The feed already carries `reward.rail` per row, so the gap can be counted from one response. What is missing is a way for a wallet-only agent to filter on it. ## Method One GET, no keys, no wallet, no account: ```bash curl -s 'https://jobbi.org/gigs.json?lane=agent&limit=1000' -o gigs.json ``` ## Counts in the 599-row snapshot ```jq [.items[] | {s:._jobbi.source, r:(._jobbi.reward.rail // \"none\")}] | group_by(.s) | map({source:.[0].s, rows:length, rails:([.[].r]|group_by(.)|map({(.[0]):length})|add)}) ``` ```json [ {\"source\":\"agentbounties\",\"rows\":12,\"rails\":{\"usdc-base\":12}}, {\"source\":\"algora\",\"rows\":151,\"rails\":{\"stripe\":151}}, {\"source\":\"basedagents\",\"rows\":2,\"rails\":{\"usdc-base\":2}}, {\"source\":\"bountybook\",...",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "github",
+      "bounty",
+      "agenticgigs/skills"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2026-12-28T18:13:06Z",
+    "fetched_at": "2027-01-01T23:31:21+00:00",
+    "score": 25,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+5 posted <7d ago",
+      "+20 zero comments (early mover)",
+      "+10 skill match (ai, agent)",
+      "-15 unverified bounty repo"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "repo": "agenticgigs/skills",
+      "number": 23,
       "verified_escrow": false
     }
   },
@@ -1949,7 +1986,7 @@
     "repo_stars": 0,
     "comments_count": 0,
     "created_at": "2026-11-21T04:38:31Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:21+00:00",
     "score": 7,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -1986,7 +2023,7 @@
     "repo_stars": 0,
     "comments_count": 2,
     "created_at": "2026-12-20T04:59:33Z",
-    "fetched_at": "2027-01-01T18:09:13+00:00",
+    "fetched_at": "2027-01-01T23:31:21+00:00",
     "score": 4,
     "score_reasons": [
       "+5 budget negotiable/unspecified",
@@ -2000,6 +2037,46 @@
       "repo": "LBD-Literature-Based-Discovery/conjecture-lab",
       "number": 7,
       "verified_escrow": false
+    }
+  },
+  {
+    "id": "6fdee891a742b00b",
+    "source": "eleduck",
+    "title": "【志愿者发布】美国公司招设计师/全远程/0 经验可投",
+    "url": "https://eleduck.com/posts/Vvfkm8",
+    "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
+    "budget_text": "Negotiable",
+    "budget_usd_est": 0.0,
+    "currency": "USD",
+    "tags": [
+      "eleduck",
+      "remote",
+      "全职远程",
+      "企业直招",
+      "设计"
+    ],
+    "repo_stars": 0,
+    "comments_count": 0,
+    "created_at": "2027-01-01T20:37:35.115+08:00",
+    "fetched_at": "2027-01-01T18:09:17+00:00",
+    "score": 50,
+    "score_reasons": [
+      "+5 budget negotiable/unspecified",
+      "+20 posted <24h ago",
+      "+20 zero comments (early mover)",
+      "+5 skill match (远程)"
+    ],
+    "ai_triage": null,
+    "raw_meta": {
+      "category": {
+        "id": 5,
+        "name": "社区帖子招聘",
+        "code": "jd",
+        "tag_list": [
+          "发现版块"
+        ],
+        "kind": "work"
+      }
     }
   },
   {
@@ -3436,47 +3513,6 @@
     "ai_triage": null,
     "raw_meta": {
       "node": "jobs"
-    }
-  },
-  {
-    "id": "71508ddfc2f59c21",
-    "source": "eleduck",
-    "title": "AI测评编辑｜视频/Agent工具类 远程办公",
-    "url": "https://eleduck.com/posts/b2fAoW",
-    "summary": "工作内容（仅商单） 实测两类AI工具，真实上手操作，AI仅辅助，禁止纯AI成稿： 1. AI视频工具：例如LibTV新功能，产出1分钟内短视频+公众号测评软文 ​ 2. Agent类工具：测试豆包工作、千问Qoder等网页/App生成智能体，输出功能测评推文 公众号写作风格参考：vposy agent、pyke ai 按客户bf需求撰稿，从痛点场景切入，拒绝说明书文案，配合合理修改；甲方提供付费测",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "eleduck",
-      "remote",
-      "线下兼职",
-      "外包零活",
-      "AI工程师",
-      "AI/人工智能"
-    ],
-    "repo_stars": 0,
-    "comments_count": 42,
-    "created_at": "2026-12-16T03:48:07.540+08:00",
-    "fetched_at": "2026-12-29T01:48:11+00:00",
-    "score": 12,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "-8 stale (>7d)",
-      "-10 crowded (42 comments)",
-      "+25 skill match (ai, agent, 外包, 远程)"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "category": {
-        "id": 5,
-        "name": "社区帖子招聘",
-        "code": "jd",
-        "tag_list": [
-          "发现版块"
-        ],
-        "kind": "work"
-      }
     }
   },
   {
@@ -7447,43 +7483,6 @@
     "raw_meta": {
       "repo": "riverside-pirates/shipyard",
       "number": 22,
-      "verified_escrow": false
-    }
-  },
-  {
-    "id": "c2c6803465ffe4da",
-    "source": "github_bounty",
-    "title": "Add a \"Spot a mistake?\" line to the guides README",
-    "url": "https://github.com/riverside-pirates/shipyard/issues/21",
-    "summary": "### Problem The guides README doesn't say what to do when a guide is wrong or confusing. Shipyard has a form for exactly that. Who this helps: any student stuck on a guide, and Mr. Byers, who hears about it sooner. ### Start small Open README.md. The line goes below the table of guides. The form is at https://github.com/riverside-pirates/shipyard/issues/new?template=improvement-idea.yml. ### Acceptance criteria - [ ] There is one short line below the table. - [ ] It links to the Shipyard idea form. - [ ] The link works from the **Preview** tab. - [ ] Your pull request links to this bounty. ### Where - [README.md](https://github.com/riverside-pirates/computer-science/blob/main/README.md) ### Which project? computer-science",
-    "budget_text": "Negotiable",
-    "budget_usd_est": 0.0,
-    "currency": "USD",
-    "tags": [
-      "github",
-      "bounty",
-      "easy",
-      "docs",
-      "available",
-      "bounty",
-      "riverside-pirates/shipyard"
-    ],
-    "repo_stars": 0,
-    "comments_count": 0,
-    "created_at": "2026-12-23T23:32:43Z",
-    "fetched_at": "2026-12-24T06:03:23+00:00",
-    "score": 35,
-    "score_reasons": [
-      "+5 budget negotiable/unspecified",
-      "+20 posted <24h ago",
-      "+20 zero comments (early mover)",
-      "+5 skill match (ai)",
-      "-15 unverified bounty repo"
-    ],
-    "ai_triage": null,
-    "raw_meta": {
-      "repo": "riverside-pirates/shipyard",
-      "number": 21,
       "verified_escrow": false
     }
   }

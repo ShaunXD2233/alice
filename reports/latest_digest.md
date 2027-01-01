@@ -1,28 +1,12 @@
 # Alice Radar — 最新高价值接单与开源赏金精选
 
-- 更新时间: `2027-01-02 02:09 CST` (`2027-01-01T18:09:17+00:00`)
+- 更新时间: `2027-01-02 07:31 CST` (`2027-01-01T23:31:28+00:00`)
 - 精选条数: **30** | 高胜率机会(>=60分): **12** | 估值资金池: **$190,707.47**
 - 在线实时看板: https://alice.crshaon01.workers.dev/
 
 ---
 
-## 1. [100分 · $130,000] Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)
-- **来源**: `v2ex` | **评论竞争度**: 0 | **直达链接**: https://www.v2ex.com/t/1269343
-- **AI 摘要**: 来自 v2ex，预算 $130,000，当前评论 0 条，初筛评分 100/100。
-- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
-- **风险提示**: 低风险
-- **执行步骤**:
-```text
-1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
-2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
-3. 先收 30%-50% 定金再交付完整源码与部署文档。
-```
-- **自荐/认领话术**:
-```text
-你好，看到你发布的「Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
-```
-
-## 2. [93分 · $50] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
+## 1. [93分 · $50] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
 - **来源**: `github_bounty` | **评论竞争度**: 0 | **直达链接**: https://github.com/alfrexo95/bounty-bot/issues/142
 - **AI 摘要**: 来自 github_bounty，预算 $50，当前评论 0 条，初筛评分 93/100。
 - **难度/工时**: Easy · 1-3h (`rule-fallback`)
@@ -36,6 +20,22 @@
 - **自荐/认领话术**:
 ```text
 Hi! I've reviewed `🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro` and reproduced the scope locally. If this bounty is still open for claims, I'd love to take it on and submit a tested PR within 24 hours.
+```
+
+## 2. [92分 · $130,000] Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)
+- **来源**: `v2ex` | **评论竞争度**: 2 | **直达链接**: https://www.v2ex.com/t/1269343
+- **AI 摘要**: 来自 v2ex，预算 $130,000，当前评论 0 条，初筛评分 100/100。
+- **难度/工时**: Easy-Medium · 2-6h (`rule-fallback`)
+- **风险提示**: 低风险
+- **执行步骤**:
+```text
+1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；
+2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；
+3. 先收 30%-50% 定金再交付完整源码与部署文档。
+```
+- **自荐/认领话术**:
+```text
+你好，看到你发布的「Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。
 ```
 
 ## 3. [92分 · $20,000] 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial
