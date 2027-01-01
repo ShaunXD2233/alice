@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2027-01-01T09:40:50+00:00"
+    "generated_at": "2027-01-01T18:09:17+00:00"
   },
   "monetization": {
     "site_title": "Alice Radar",
@@ -17,21 +17,54 @@
   },
   "stats": {
     "total_items": 30,
-    "high_score_count": 11,
-    "estimated_pool_usd": 61811.47,
+    "high_score_count": 12,
+    "estimated_pool_usd": 190707.47,
     "source_breakdown": {
+      "v2ex": 14,
       "github_bounty": 4,
-      "v2ex": 12,
-      "eleduck": 13,
-      "remoteok": 1
+      "eleduck": 12
     },
-    "updated_utc": "2027-01-01T09:40:50+00:00",
-    "updated_cst": "2027-01-01 17:40 CST",
-    "last_run_fetched": 50,
+    "updated_utc": "2027-01-01T18:09:17+00:00",
+    "updated_cst": "2027-01-02 02:09 CST",
+    "last_run_fetched": 52,
     "last_run_new": 4,
-    "last_run_triaged": 0
+    "last_run_triaged": 1
   },
   "items": [
+    {
+      "id": "442885eaebe3a359",
+      "source": "v2ex",
+      "title": "Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)",
+      "url": "https://www.v2ex.com/t/1269343",
+      "summary": "## 关于 Lusor 我们在做 **Lusor** ( [https://lusor.ai](https://lusor.ai?source=v2ex) )：给 AI Agent 提供真实 iPhone 和 Android 手机的控制与数据基础设施，支持本地开源运行和 Lusor Cloud 真机集群。 核心本地工具链全部 MIT 开源，你可以先直接看源码并本地跑起来： - **phone-cli (Rust + TypeScript)**：跨平台手机控制 CLI，支持真机 iPhone（原生 iOS 27+ 驱动、WDA 隔离隧道、USB iproxy、iOS Simulator）和 Android（Wi-Fi 无线调试、USB",
+      "budget_text": "$130,000",
+      "budget_usd_est": 130000.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2027-01-01T15:51:43+00:00",
+      "fetched_at": "2027-01-01T18:09:15+00:00",
+      "score": 100,
+      "score_reasons": [
+        "+35 high explicit budget ($130,000)",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+25 skill match (python, typescript, ai, agent)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 $130,000，当前评论 0 条，初筛评分 100/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「Founding Mobile AI Agent Engineer (phone-cli, AI agent phone control)」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "低风险",
+        "provider": "rule-fallback"
+      }
+    },
     {
       "id": "f000f7527e63958f",
       "source": "github_bounty",
@@ -300,7 +333,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-31T04:18:11+00:00",
-      "fetched_at": "2027-01-01T09:40:48+00:00",
+      "fetched_at": "2027-01-01T18:09:15+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -334,7 +367,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-30T07:41:49+00:00",
-      "fetched_at": "2027-01-01T09:40:48+00:00",
+      "fetched_at": "2027-01-01T18:09:15+00:00",
       "score": 62,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -513,7 +546,7 @@
       ],
       "comments_count": 1,
       "created_at": "2026-11-29T09:43:57Z",
-      "fetched_at": "2027-01-01T09:40:45+00:00",
+      "fetched_at": "2027-01-01T18:09:13+00:00",
       "score": 57,
       "score_reasons": [
         "+28 solid budget ($250)",
@@ -586,7 +619,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-26T14:08:27+00:00",
-      "fetched_at": "2027-01-01T09:40:48+00:00",
+      "fetched_at": "2027-01-01T18:09:15+00:00",
       "score": 55,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -601,44 +634,6 @@
         "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
         "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
         "pitch_draft": "你好，看到你发布的「招聘：作品美化 Agent 工程师」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
-        "provider": "rule-fallback"
-      }
-    },
-    {
-      "id": "b99f2f56ee9d43e2",
-      "source": "remoteok",
-      "title": "Staff DevOps Eng @ Ad Hoc",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
-      "summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining momen",
-      "budget_text": "$110,000-$165,000/yr",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "remoteok",
-        "remote",
-        "design",
-        "ansible",
-        "sys admin",
-        "infosec"
-      ],
-      "comments_count": 0,
-      "created_at": "2026-12-29T16:00:59+00:00",
-      "fetched_at": "2027-01-01T09:40:48+00:00",
-      "score": 55,
-      "score_reasons": [
-        "+18 explicit remote salary ($110,000-$165,000/yr)",
-        "+12 posted <72h ago",
-        "+20 zero comments (early mover)",
-        "+5 skill match (ai)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 remoteok，预算 $110,000-$165,000/yr，当前评论 0 条，初筛评分 55/100。",
-        "difficulty": "Medium",
-        "estimated_hours": "3-8h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 拆解帖子核心交付物，用静态原型/Demo 模板先搭出 60% 骨架截图；\n2. 私信/评论发送过往类似自动化案例 + 明确工期与里程碑报价；\n3. 确认 30%-50% 定金（Stripe Link / PayPal HK / Wise）后开始交付。",
-        "pitch_draft": "Hi! Regarding 'Staff DevOps Eng @ Ad Hoc' — I'm a remote Python/TypeScript engineer focused on AI agents, automation workflows, and fast serverless MVPs (Cloudflare/Vercel). I can build a working prototype in 24-48h with clean tests and fixed milestone pricing. Happy to share relevant repos!",
         "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
         "provider": "rule-fallback"
       }
@@ -796,44 +791,6 @@
       }
     },
     {
-      "id": "3a42dcea3c35c0b5",
-      "source": "eleduck",
-      "title": "美国电商公司招聘｜AI运营助理｜8K起｜全职远程｜双休",
-      "url": "https://eleduck.com/posts/kRfr5l",
-      "summary": "关于我们 [链接] 是一家美国电商公司，目前正在推进企业内部 AI 项目。现招聘 1 名 AI Operations Assistant（人工智能运营助理），在 AI Director 的指导下参与 AI 项目和自动化实践。 岗位信息 薪资：人民币 8,000 元/月起，按月计算；具体签约和付款方式面试时沟通。 工作地点：中国境内居家远程办公，双休。 工作时间使用计时软件记录。 欢迎应届毕业生及具",
-      "budget_text": "¥8,000",
-      "budget_usd_est": 1104.0,
-      "currency": "CNY",
-      "tags": [
-        "eleduck",
-        "remote",
-        "全职远程",
-        "企业直招",
-        "运营",
-        "AI/人工智能"
-      ],
-      "comments_count": 19,
-      "created_at": "2026-12-21T17:01:21.110+08:00",
-      "fetched_at": "2026-12-24T00:14:10+00:00",
-      "score": 52,
-      "score_reasons": [
-        "+35 high explicit budget (¥8,000)",
-        "+12 posted <72h ago",
-        "-10 crowded (19 comments)",
-        "+15 skill match (ai, 远程, 自动化)"
-      ],
-      "ai_triage": {
-        "summary_zh": "来自 eleduck，预算 ¥8,000，当前评论 6 条，初筛评分 60/100。",
-        "difficulty": "Easy-Medium",
-        "estimated_hours": "2-6h",
-        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
-        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
-        "pitch_draft": "你好，看到你发布的「美国电商公司招聘｜AI运营助理｜8K起｜全职远程｜双休」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
-        "red_flags": "评论数较多，注意先确认是否已被其他人认领/接单",
-        "provider": "rule-fallback"
-      }
-    },
-    {
       "id": "4d5f0e1493433c53",
       "source": "v2ex",
       "title": "[上海] 外企 Kong｜2026 最后一天：圣诞市集、年度小结，和 2027 想认识的 AI Gateway 工程师 (OpenResty/Rust/Lua/ Linux )",
@@ -848,7 +805,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-31T05:59:27+00:00",
-      "fetched_at": "2027-01-01T09:40:48+00:00",
+      "fetched_at": "2027-01-01T18:09:15+00:00",
       "score": 52,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -926,54 +883,24 @@
       "ai_triage": null
     },
     {
-      "id": "01021f40f813d6ad",
+      "id": "6fdee891a742b00b",
       "source": "eleduck",
-      "title": "【外包零活】HTML5 Canvas 小游戏基础版开发（原生 JS，预算 4–6k）",
-      "url": "https://eleduck.com/posts/pqfybj",
-      "summary": "项目：赶海拾光基础版 V1.0 做一个可运行的 HTML5 Canvas 小游戏基础版，用于软著申请及后续迭代，不是完整商业版。 技术栈： 原生 JavaScript + ES Modules + Canvas 2D，不用 React、Vue、Cocos；界面全部 Canvas 绘制，不依赖 DOM 按钮。 本期功能： 启动页、开始游戏、重置存档 沙滩场景点击收集，每局 10 次点击",
+      "title": "【志愿者发布】美国公司招设计师/全远程/0 经验可投",
+      "url": "https://eleduck.com/posts/Vvfkm8",
+      "summary": "⚠️ ⚠️⚠️ 此信息是社区志愿者的友情搜集发布，旨在帮助大家看到更多的工作机会。 联系时请如实向招聘方说明是在“电鸭社区”看到的，尊重志愿者为此付出的时间； 互联网信息鱼龙混杂，志愿者已按经验尽力作出筛选；但无法100%保证每个职位信息的真实性、实效性并承担相应责任，需要大家自行识别判断，谢谢理解：） 如果沟通后觉得职位已过期或者有问题，也欢迎点击“举报”；我们核实后会退还并额外",
       "budget_text": "Negotiable",
       "budget_usd_est": 0.0,
       "currency": "USD",
       "tags": [
         "eleduck",
         "remote",
-        "线上兼职",
-        "外包零活",
-        "开发",
-        "其他"
-      ],
-      "comments_count": 3,
-      "created_at": "2027-01-01T16:14:17.324+08:00",
-      "fetched_at": "2027-01-01T09:40:49+00:00",
-      "score": 50,
-      "score_reasons": [
-        "+5 budget negotiable/unspecified",
-        "+20 posted <24h ago",
-        "+5 moderate competition (3 comments)",
-        "+20 skill match (javascript, react, 外包, 兼职)"
-      ],
-      "ai_triage": null
-    },
-    {
-      "id": "fa3baba1a96976ae",
-      "source": "eleduck",
-      "title": "[可远程] 产品经理（类闲鱼电商规划/原型精进优化） - 15K/月",
-      "url": "https://eleduck.com/posts/5Bfxkl",
-      "summary": "我们正在做一款类似闲鱼的多边撮合与交易电商平台，目前初版产品原型已就绪，需要一位有电商规划经验的产品老兵接手，在现有基础上进行深度精进、优化完善并推动研发落地。 主要职责 原型精进与优化完善：基于现有初版原型，结合电商行业经验优化交互体验与核心业务流程，补齐边界场景、完善产品细节，完成高质量 PRD 输出到上线迭代； 交易与后台设计：主导管理后台与商户端优化完善（发布审核、订单流转、售后维",
-      "budget_text": "Negotiable",
-      "budget_usd_est": 0.0,
-      "currency": "USD",
-      "tags": [
-        "eleduck",
-        "remote",
+        "全职远程",
         "企业直招",
-        "产品",
-        "电商/消费",
-        "混合办公"
+        "设计"
       ],
       "comments_count": 0,
-      "created_at": "2027-01-01T17:28:27.573+08:00",
-      "fetched_at": "2027-01-01T09:40:49+00:00",
+      "created_at": "2027-01-01T20:37:35.115+08:00",
+      "fetched_at": "2027-01-01T18:09:17+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -998,7 +925,7 @@
       ],
       "comments_count": 0,
       "created_at": "2026-12-28T16:38:45+00:00",
-      "fetched_at": "2027-01-01T09:40:48+00:00",
+      "fetched_at": "2027-01-01T18:09:15+00:00",
       "score": 50,
       "score_reasons": [
         "+5 budget negotiable/unspecified",
@@ -1069,6 +996,69 @@
         "+5 skill match (兼职)"
       ],
       "ai_triage": null
+    },
+    {
+      "id": "6e740c85019c20ed",
+      "source": "eleduck",
+      "title": "【远程合作】金融行业渠道商务（IB）｜底薪扶持＋佣金激励",
+      "url": "https://eleduck.com/posts/dDfa9G",
+      "summary": "【远程合作】金融行业渠道商务（IB）｜底薪扶持＋佣金激励 海外金融服务团队，现招募长期渠道合作伙伴，支持远程合作及灵活的时间安排。 合作内容 负责获准市场的商务渠道拓展及合作关系维护； 对接潜在合作伙伴，了解业务需求； 协助提供合规的产品信息及客户服务； 定期反馈渠道合作进展。 合作要求 有金融行业、商务拓展或客户关系维护经验者优先； 具备良好的沟通能力及独立工作能力；",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "eleduck",
+        "remote",
+        "企业直招",
+        "产品",
+        "区块链&Web3",
+        "金融/投资"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-30T10:34:18.623+08:00",
+      "fetched_at": "2026-12-30T06:08:26+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+20 posted <24h ago",
+        "+20 zero comments (early mover)",
+        "+5 skill match (远程)"
+      ],
+      "ai_triage": null
+    },
+    {
+      "id": "f0717061ff8ac9c5",
+      "source": "v2ex",
+      "title": "高级前端开发工程师（PWA / Web 播放器方向）",
+      "url": "https://www.v2ex.com/t/1267357",
+      "summary": "远程岗位：高级前端开发工程师（PWA / Web 播放器方向） 薪资范围：30-40K 一、岗位职责 1 负责基于 Web 技术的播放器 App、Web 站点的架构设计、功能开发及迭代维护。 2 负责 PWA 技术方案设计及持续优化，提升应用首屏加载速度、二次启动速度、缓存效率及版本更新体验。 3 负责 Web 播放器的开发、封装及优化，提升视频加载速度、播放流畅度及稳定性。 4 负责产品 UI、样式及交互体验优化，提升页面切换、动画过渡、手势操作及滚动体验，使产品具备接近原生 App 的使用体验。 5 负责公共组件及组件库的设计与开发，提升代码复用性、扩展性及可维护性。 6 负责多端适配、性能监控、线上问题排查及异常处理，保障产品",
+      "budget_text": "Negotiable",
+      "budget_usd_est": 0.0,
+      "currency": "USD",
+      "tags": [
+        "v2ex",
+        "remote/outsource"
+      ],
+      "comments_count": 0,
+      "created_at": "2026-12-24T10:08:31+00:00",
+      "fetched_at": "2026-12-29T01:48:09+00:00",
+      "score": 50,
+      "score_reasons": [
+        "+5 budget negotiable/unspecified",
+        "+5 posted <7d ago",
+        "+20 zero comments (early mover)",
+        "+20 skill match (typescript, javascript, react, 远程)"
+      ],
+      "ai_triage": {
+        "summary_zh": "来自 v2ex，预算 Negotiable，当前评论 0 条，初筛评分 65/100。",
+        "difficulty": "Easy-Medium",
+        "estimated_hours": "2-6h",
+        "fit_reason": "匹配自动化/AI/全栈技术栈，可用 AI 辅助高杠杆交付。",
+        "action_plan": "1. 核对帖子预算、结算方式（优先微信/支付宝分段或平台担保）与交付边界；\n2. 复用现有脚本/自动化模板，快速给出需求拆解与交付排期；\n3. 先收 30%-50% 定金再交付完整源码与部署文档。",
+        "pitch_draft": "你好，看到你发布的「高级前端开发工程师（PWA / Web 播放器方向）」。我长期做 Python/TypeScript 自动化脚本、AI Agent 与无服务器轻量化工具开发，这类需求有现成成熟模板，可快速出原型并按节点交付，方便加微信详聊需求细节与报价。",
+        "red_flags": "未明确标注预算，沟通时需先确认报价区间避免白忙",
+        "provider": "rule-fallback"
+      }
     }
   ]
 }
